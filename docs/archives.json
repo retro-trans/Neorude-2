@@ -1,0 +1,461 @@
+{
+ "BATTLE/BATTLE01.PAC": {
+  "PLM": 1,
+  "PMC": 241,
+  "TIM": 129,
+  "MOC": 9
+ },
+ "BATTLE/BATTLE02.PAC": {
+  "PLM": 1,
+  "PMC": 259,
+  "TIM": 171,
+  "MOC": 13
+ },
+ "BATTLE/BATTLE03.PAC": {
+  "PLM": 1,
+  "PMC": 259,
+  "TIM": 141,
+  "MOC": 10
+ },
+ "BATTLE/BATTLE04.PAC": {
+  "PLM": 1,
+  "PMC": 268,
+  "TIM": 137,
+  "MOC": 11
+ },
+ "BATTLE/BATTLE05.PAC": {
+  "PLM": 1,
+  "PMC": 256,
+  "TIM": 148,
+  "MOC": 11
+ },
+ "BATTLE/BATTLE06.PAC": {
+  "PLM": 1,
+  "PMC": 282,
+  "TIM": 182,
+  "MOC": 13
+ },
+ "BATTLE/BATTLE07.PAC": {
+  "PLM": 1,
+  "PMC": 280,
+  "TIM": 174,
+  "MOC": 12
+ },
+ "BATTLE/BATTLEB0.PAC": {
+  "PLM": 1,
+  "PMC": 40,
+  "TIM": 31,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB1.PAC": {
+  "PLM": 1,
+  "PMC": 151,
+  "TIM": 111,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB2.PAC": {
+  "PLM": 1,
+  "PMC": 159,
+  "TIM": 138,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB3.PAC": {
+  "PLM": 1,
+  "PMC": 159,
+  "TIM": 117,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB4.PAC": {
+  "PLM": 1,
+  "PMC": 157,
+  "TIM": 117,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB5.PAC": {
+  "PLM": 1,
+  "PMC": 154,
+  "TIM": 127,
+  "MOC": 2
+ },
+ "BATTLE/BATTLEB6.PAC": {
+  "PLM": 1,
+  "PMC": 145,
+  "TIM": 112,
+  "MOC": 1
+ },
+ "BATTLE/BATTLEB7.PAC": {
+  "TIM": 164,
+  "PMC": 181,
+  "MOC": 4,
+  "PLM": 1
+ },
+ "BATTLE/BATTLEB8.PAC": {
+  "PLM": 1,
+  "PMC": 51,
+  "TIM": 77,
+  "MOC": 3
+ },
+ "BATTLE/BTLSOUND.PAC": {
+  "VH": 1,
+  "VB": 1
+ },
+ "BATTLE/EFFECT.PAC": {
+  "BIN": 70,
+  "PMC": 71,
+  "MOC": 8,
+  "TIM": 178
+ },
+ "BATTLE/EFFECTAT.PAC": {
+  "VH": 1,
+  "VB": 1,
+  "PMC": 13,
+  "BIN": 10,
+  "TIM": 45
+ },
+ "BATTLE/EFFECTBS.PAC": {
+  "BIN": 70,
+  "PMC": 77,
+  "MOC": 8,
+  "TIM": 183
+ },
+ "DEMO/CARDVIEW.PAC": {
+  "TIM": 13
+ },
+ "DEMO/WORLDMAP.PAC": {
+  "TIM": 53,
+  "PMC": 63,
+  "MOC": 4
+ },
+ "ENDING/T_LOGO.PAC": {
+  "TIM": 3
+ },
+ "MAINGAME/AREA0A.PAC": {
+  "TIM": 82,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 187,
+  "MOC": 4,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA1A.PAC": {
+  "TIM": 98,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 156,
+  "MOC": 7,
+  "SUP": 1,
+  "VH": 1,
+  "VB": 1
+ },
+ "MAINGAME/AREA1B.PAC": {
+  "TIM": 62,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 127,
+  "MOC": 5,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA1C.PAC": {
+  "TIM": 124,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 192,
+  "MOC": 14,
+  "SUP": 1,
+  "VH": 1,
+  "VB": 1
+ },
+ "MAINGAME/AREA1D.PAC": {
+  "TIM": 68,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 109,
+  "MOC": 6,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA1E.PAC": {
+  "TIM": 125,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 198,
+  "MOC": 10,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA2A.PAC": {
+  "TIM": 146,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 216,
+  "MOC": 11,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA3A.PAC": {
+  "TIM": 79,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 201,
+  "MOC": 7,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA3B.PAC": {
+  "TIM": 79,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 172,
+  "MOC": 9,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA3C.PAC": {
+  "TIM": 34,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 100,
+  "MOC": 6,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA4A.PAC": {
+  "TIM": 53,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 172,
+  "MOC": 11,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA4B.PAC": {
+  "TIM": 34,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 82,
+  "MOC": 5,
+  "SUP": 1
+ },
+ "MAINGAME/AREA4C.PAC": {
+  "TIM": 29,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 45,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA5A.PAC": {
+  "TIM": 73,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 116,
+  "MOC": 7,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA5B.PAC": {
+  "TIM": 58,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 116,
+  "MOC": 6,
+  "VH": 1,
+  "VB": 1,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6A.PAC": {
+  "TIM": 119,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 145,
+  "MOC": 6,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6B.PAC": {
+  "TIM": 112,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 158,
+  "MOC": 8,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6C.PAC": {
+  "TIM": 66,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 95,
+  "MOC": 5,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6D.PAC": {
+  "TIM": 58,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 68,
+  "MOC": 3,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6E.PAC": {
+  "TIM": 23,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 22,
+  "SUP": 1
+ },
+ "MAINGAME/AREA6F.PAC": {
+  "TIM": 158,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 196,
+  "MOC": 7,
+  "SUP": 1
+ },
+ "MAINGAME/AREA7A.PAC": {
+  "TIM": 79,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 107,
+  "MOC": 3,
+  "SUP": 1
+ },
+ "MAINGAME/AREA7B.PAC": {
+  "TIM": 50,
+  "NRS": 1,
+  "timed": 0,
+  "PLB": 1,
+  "PMC": 47,
+  "SUP": 1
+ },
+ "MAINGAME/CONFIG.PAC": {
+  "TIM": 60
+ },
+ "MAINGAME/GAMEBASE.PAC": {
+  "MOC": 7,
+  "PMC": 94,
+  "TIM": 59
+ },
+ "MEMORY/A1EM9P_0.PAC": {
+  "TIM": 4
+ },
+ "MEMORY/A1EM9P_1.PAC": {
+  "TIM": 4
+ },
+ "MEMORY/A6M4PIC.PAC": {
+  "TIM": 16,
+  "SUP": 1
+ },
+ "MEMORY/MEMORY.PAC": {
+  "TIM": 1
+ },
+ "MEMORY/MEMORY1.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY2.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY3.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY4.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY5.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY6.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY7.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/MEMORY8.PAC": {
+  "TIM": 16
+ },
+ "MEMORY/RIMFIRE.PAC": {
+  "TIM": 16
+ },
+ "SCENE/NR2SC1.PAC": {
+  "VH": 1,
+  "VB": 1
+ },
+ "SCENE/NR2SC23.PAC": {
+  "VH": 1,
+  "VB": 1
+ },
+ "SCENE/SCN_34.PAC": {
+  "TIM": 75,
+  "PMC": 72,
+  "NRS": 1,
+  "timed": 24,
+  "MOC": 4,
+  "PLB": 1
+ },
+ "SCENE/SCN_36.PAC": {
+  "TIM": 64,
+  "PMC": 51,
+  "NRS": 1,
+  "timed": 1,
+  "MOC": 6,
+  "PLB": 1
+ },
+ "SCENE/SCN_42.PAC": {
+  "TIM": 109,
+  "PMC": 109,
+  "NRS": 1,
+  "timed": 15,
+  "MOC": 8,
+  "PLB": 1
+ },
+ "SCENE/SCN_64.PAC": {
+  "TIM": 106,
+  "PMC": 133,
+  "NRS": 1,
+  "timed": 19,
+  "MOC": 5,
+  "PLB": 1
+ },
+ "STARTUP.PAC": {
+  "TIM": 257,
+  "VH": 1,
+  "VB": 1
+ },
+ "TITLE/TITLE2.PAC": {
+  "PMC": 8,
+  "TIM": 29
+ }
+}

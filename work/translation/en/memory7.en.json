@@ -1,0 +1,17 @@
+{
+ "memory7.00": {
+  "en": "%\"Calling...?\"||\"Someone's... calling.\"|||\"I have to go.\"",
+  "source_sha256": "c839570d68261e3df24847dfe049a6284c316b5000da6769e9268fe2e8f5134a",
+  "status": "draft"
+ },
+ "memory7.01": {
+  "en": "\"Take me there, Til.|There, to that tower.\"||\"Tower?|You mean... the Tower of Chaos?\"||\"Please...\"|",
+  "source_sha256": "8bc3449d20b3830e22ba30193a5da549e59c41145f67bcacf30f1cd96b9df1dc",
+  "status": "draft"
+ },
+ "memory7.02": {
+  "en": "#",
+  "source_sha256": "220f02cfd45c48fdb3ced756e465318f54ce0cce068e0a9b29e8cfd6191c9fb0",
+  "status": "draft"
+ }
+}

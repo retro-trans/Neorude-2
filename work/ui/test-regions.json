@@ -1,0 +1,109 @@
+{
+ "screen": [
+  512,
+  384
+ ],
+ "units": "x y width height in screenshot pixels",
+ "regions": [
+  {
+   "image": "dock-0.2.13.png",
+   "id": "DEMO/WORLDMAP:16",
+   "box": [
+    32,
+    332,
+    130,
+    46
+   ]
+  },
+  {
+   "image": "scene42-rufrain-0.2.12.png",
+   "id": "SCN_42-2784",
+   "box": [
+    0,
+    289,
+    512,
+    95
+   ]
+  },
+  {
+   "image": "options-0.2.12.png",
+   "id": "MAINGAME/CONFIG:25",
+   "box": [
+    181,
+    10,
+    311,
+    76
+   ]
+  },
+  {
+   "image": "load-freemel-0.2.13.png",
+   "id": "DEMO.OVR:0003ec",
+   "box": [
+    302,
+    45,
+    113,
+    30
+   ]
+  },
+  {
+   "image": "prologue-0.2.11.png",
+   "id": "BATTLE/EFFECTAT:27",
+   "box": [
+    222,
+    177,
+    136,
+    28
+   ]
+  },
+  {
+   "image": "battle-surpass-0.2.13.png",
+   "id": "ATBATTLE.OVR:00030c",
+   "box": [
+    125,
+    274,
+    195,
+    26
+   ]
+  },
+  {
+   "image": "scene34-0.2.13.png",
+   "id": "SCN_34-2334",
+   "box": [
+    1,
+    289,
+    510,
+    94
+   ]
+  },
+  {
+   "image": "scene36-0.2.13.png",
+   "id": "SCN_36-17A4",
+   "box": [
+    1,
+    289,
+    510,
+    94
+   ]
+  },
+  {
+   "image": "scene64-0.2.13.png",
+   "id": "SCN_64-1D08",
+   "box": [
+    1,
+    289,
+    510,
+    94
+   ]
+  },
+  {
+   "image": "opening-0.2.13.png",
+   "id": "NR2OP:0-53",
+   "box": [
+    0,
+    315,
+    512,
+    69
+   ]
+  }
+ ]
+}

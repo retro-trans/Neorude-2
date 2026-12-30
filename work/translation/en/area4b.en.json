@@ -1,0 +1,494 @@
+{
+ "AREA4B.OVR:006182": {
+  "en": "Wow... Look at that!|Everything's frozen solid!",
+  "source_sha256": "d8587576a8e41762b34cb373ef84c252688ebe183e5176c0ef64dfd94bef0786",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0061af": {
+  "en": "Brr...|No wonder it's so cold.",
+  "source_sha256": "2e55427c118fcb9bf94e5e0a75af83b5e1a40f73c556a1fb72174417d043658a",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0061d0": {
+  "en": "More ice here.|Up we... Whoa...",
+  "source_sha256": "26bae07dc379d4d59cff76e274569f8ba2014cc567122109e30aa452fb415961",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0061ed": {
+  "en": "Aaah!",
+  "source_sha256": "0b2bdc8ed61388c54b9675b03da24f47423fe72c24a24d5a3a3c9022af2f6e6f",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0061fa": {
+  "en": "Ow, ow...",
+  "source_sha256": "fdf2afdfaeb775885246d82b3b5ad4e5aaab3622afe942da6428d670459f8503",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006207": {
+  "en": "Til... Are you okay?",
+  "source_sha256": "155df575a8cec7bfac001e406e3274a1d671ba32f0f32e2a3a3e954067485882",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006222": {
+  "en": "Does it hurt?",
+  "source_sha256": "7ed90539aa910d2a1f7347f1a24aa3c07b2d9d19ce6b6c65a9d9ab554e47c88a",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00622f": {
+  "en": "It hurts...|but I'm okay.",
+  "source_sha256": "a9814aa4456fd241ea2db20ed06ce6a1616f5af4fb43eae0cad4a33e4f3e31fe",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00624c": {
+  "en": "Probably.",
+  "source_sha256": "c17277b63273a6c7299ee28d6c69d582de4d8f8a6b34f1e5f41d0ff0a6687054",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006255": {
+  "en": "Oh...",
+  "source_sha256": "d8f8bc7adc5982deb007184aca466f027650545ac72562f724b4377c60d37de7",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006260": {
+  "en": "Be careful... okay?",
+  "source_sha256": "9689b5d4023ca3563e2dd87dc4b8bdb8f5fda9be15c7a0a172957130fdb1fd3b",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006275": {
+  "en": "...Okay.",
+  "source_sha256": "d8c5c174466e887ed63c1c662f80ce5db3e9d19bf589e08c3ed4cd450a38cdbc",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006280": {
+  "en": "Wow... What a maze of ice!",
+  "source_sha256": "88aa3c7e91a2adcf3021de9d105e6f8255aa1b8a407a5f963441479b04cbb14f",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00629d": {
+  "en": "It's beautiful, but...|it's freezing in here!",
+  "source_sha256": "96a40bc63dba5b20a111e163422db6db62503d72520a440e7ed95e8787b79b9a",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0062c4": {
+  "en": "Even the stairs are frozen. I'd better be careful.",
+  "source_sha256": "91db8c8afb5e529a21b82531eb7ab76cf85c27b2b0db854d26c530285e54eaec",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0062ef": {
+  "en": "...Whoa!",
+  "source_sha256": "6b382dda3f3d44196625a58b39820f8e17596a8ac9ef494fb907674ec77d6178",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0062fc": {
+  "en": "Well, shall we get going?",
+  "source_sha256": "2eee6e922a9dbe7fe04bae422ca8ab61b9776b507f97e5d96727a3a5e75cd865",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006311": {
+  "en": "Brr... So cold...",
+  "source_sha256": "8ddb3608353c134bf1ff2f22e09ac697ac42470a34063e85fb59e8d789238c3b",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006324": {
+  "en": "Whoa...|What is this place?",
+  "source_sha256": "b7ddd23092ec8d0b40fa25a0e8faa27f0aff87c7665e822124f9999540a6c004",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00633f": {
+  "en": "An ice dungeon? You've got to be kidding me.",
+  "source_sha256": "69c3d1344b5da723f4853577fb1debc5697311bbcb02deadffdc75d27067fdd3",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006366": {
+  "en": "Brr! Standing around won't warm me up.",
+  "source_sha256": "49dac7d44f8209f60373eb741af594f2020c3b06bf97a2f4f73b154c558c468a",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006387": {
+  "en": "All right, let's go!",
+  "source_sha256": "a02fd0ff22d2c4d0d72c444720c3ad1e68b62c90a5330644e4352bfef0f49624",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00639a": {
+  "en": "Brr... It's freezing.|I've always been sensitive to the cold...",
+  "source_sha256": "c7f749a46f3061d11e4e862c19619b3376ccc5fc8f4d7683ccda197db2a8ca55",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006519": {
+  "en": "Huh?",
+  "source_sha256": "1fdd15121f40630aadd15f29eab929dfe4f387ba6ec36e07cafc3022c856cbb8",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006522": {
+  "en": "This wall...",
+  "source_sha256": "1655cecb86a29dda01a60dceced0a119d7f094475a0718fbb2335c279be40e70",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006531": {
+  "en": "I knew it♪",
+  "source_sha256": "972b655fa2e18a801881e1b7100f2b31cdddd8e9109d6b5368fbc07b4e097661",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006540": {
+  "en": "The wall was an illusion!",
+  "source_sha256": "78ece867da5e20943cc2c0a12e40f95b393206fae58fb7fd1d81c547567d3cc4",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006557": {
+  "en": "Oh?|Something feels strange...",
+  "source_sha256": "2a9a64d2dc119937e0565ff37aaeca0b174f5a74830d7c94eff8e8990ec834b8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006578": {
+  "en": "I sense magic in this wall... Which means...",
+  "source_sha256": "3d56a55fdbae19db7da42072a4a05080f7ebbacebe0c133ea238cd8458cfa110",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0065a1": {
+  "en": "So the wall itself was an illusion!",
+  "source_sha256": "15b14df40feaf94598cafa97b69fae80893b4bb091ab2803444f0082c305b3ef",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0065c0": {
+  "en": "Hmm?",
+  "source_sha256": "b428edff5425216a5a7bbfbe7f9e96f281e8e8bbdb781dfe742c9738534486ce",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0065c9": {
+  "en": "My hand goes right through this wall.",
+  "source_sha256": "80447c1612735d5718f64118ed080d93e9f88004bbd771835f3e1c7d75f929ea",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0065e6": {
+  "en": "Heh. An illusion, huh?",
+  "source_sha256": "beca1d398296d0a67bc55b6b15c083dea9b2275d943d8adcffec39475113dac1",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006601": {
+  "en": "That won't work on me.",
+  "source_sha256": "1610099d8f8c0fce6cb7e0c05e5bd32644b320227446224782bb9d167e8c76a8",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006647": {
+  "en": "It looks like magic is keeping this shut...",
+  "source_sha256": "97ce9090783cf63ec62c7ac2fb5280f2d43b57546c1ff4b561b7633bd142ec50",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006691": {
+  "en": "Huh...?",
+  "source_sha256": "9846cd5b28bf9c7756fabd1a4f2cb1a3d7fb7219cef77bde4a4906a5a7d9be17",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00669c": {
+  "en": "What's this presence...?",
+  "source_sha256": "aefac23e9f113c4239ecadf3c229ecc8cf0a1aafd08dfb33232d6237443e59b0",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0066b3": {
+  "en": "It's cold...|Is that chill coming from ice?!",
+  "source_sha256": "527bb43b1a98acd235bf358f7096778f6636aa2a18b3522459e8e8fe7a546458",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0066ce": {
+  "en": "Watch out!|Something's coming out!",
+  "source_sha256": "c797a4e98d93e16131b2392bd03214dec50b976989823137a113a3d1fa601669",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0066f7": {
+  "en": "Whew... We won!",
+  "source_sha256": "f35538b40156f20dd33e1eb4a325a1cb21ce292263698fc2a1798826cc33cf1c",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00670e": {
+  "en": "It looks like they used this magic circle|and the chest to seal it away.",
+  "source_sha256": "d509b46b436da23219fccee0512e52e1816b83a0de57d810d47f304216490d16",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00673d": {
+  "en": "Let's see... Here it is!",
+  "source_sha256": "e34904b45fa1f661ebc81d48f9ada27df74902afdc339548f04fc22e51df9631",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006754": {
+  "en": "Do you suppose it's an ice spirit|because we're in the Sea of Blizzards?",
+  "source_sha256": "124734ef0d68c596a9e4e2c6a36c4e832f974bfae0041a4e0d398721b4cfd174",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:00678f": {
+  "en": "I dunno...|Do you think it's that simple?",
+  "source_sha256": "c860d9df01f196c89cfb156f5ee63b705898000d885cbba14a2e5a661aac149f",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0067b6": {
+  "en": "The ice spirit was in this chest.",
+  "source_sha256": "910d1a3cd56cbebe6febbc0c3e1527eb0557224ec1577cb3233dfdc77f6bf0b7",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0067d5": {
+  "en": "That's the chest the ice spirit was sealed in.",
+  "source_sha256": "9d297901196f1f981b912135c25c622c3c6afbf7ff31932abd1dc345c6c39ba8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0067f6": {
+  "en": "That's where the ice spirit was.",
+  "source_sha256": "b0e31f742ae461c6ed12040aca2ebbf237e92e2d199ad45a3666e792e44f7cc5",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:00680d": {
+  "en": "There's some sort of spell on it.",
+  "source_sha256": "0e68fcc6b16d5de023df5bd8bd9e007f0e516b4aa505a3f6d943cec34e6857b2",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006828": {
+  "en": "Cut",
+  "source_sha256": "bb12c4f6cc1a7b470809c30b40f62b5b6d43f4b7ba2f14b1f01b8acdbf3c7886",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA4B.OVR:00682d": {
+  "en": "It looks like there's a spell on it.",
+  "source_sha256": "2c4ae8fb157b4319688f2d4895aa8718127072ee5e8afd36f8ecbd8558986a7b",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:0069df": {
+  "en": "What?!",
+  "source_sha256": "83ac87dc066b637a04808dce2fa70f8ae2bb8e790ed8537f65b99a6bae71c69b",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:0069ea": {
+  "en": "Wh-what IS that?!",
+  "source_sha256": "e7ce76b7baf7bac688f0d250b8c115418e1558cf9d2e8a37a099b84b7805c6b9",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006a07": {
+  "en": "Here it comes!|Look out!",
+  "source_sha256": "35affc9a20e7aaef0351a62ee748f16dde0a64a18b7af96fa3b56c26e6cfcbf4",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006a22": {
+  "en": "Ngh...!",
+  "source_sha256": "ac134b4b5555ce0d2d29e6e81f920d6bf1fb1a6a22d48d1f35276f431e521591",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006a90": {
+  "en": "It's empty, just as I thought.",
+  "source_sha256": "58636bcd8b56d0cc10c92793c301957c823baba42f55420f1579098533648b7f",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006aa7": {
+  "en": "Just as I thought.|There's nothing inside.",
+  "source_sha256": "61d781f3d405cd528ff5b23553bcddd05e91a70c30d06fc6a2fa6e3b9278b0c8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006aca": {
+  "en": "I knew it'd be empty.",
+  "source_sha256": "a038819366e2509156ae265e1bf3fe126e648a38c7a6a26b5239b3e92f51e2a3",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006c2a": {
+  "en": "It won't move.",
+  "source_sha256": "a4c329df1f3b37563f062eb4ba9fe3b67701898a6c92220029e832127ace5b40",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006c37": {
+  "en": "I think this one's broken too.",
+  "source_sha256": "39abf5df3e352b6647b90745cba71725d6e50b1f3a300c6f07a833c6689bfc18",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006c52": {
+  "en": "This one looks broken too...",
+  "source_sha256": "842785257ac822114dd15e4d6b6e85d0028389632314bca454a23f2b3399255b",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006c6f": {
+  "en": "Would it work again if I fixed it?",
+  "source_sha256": "71bac52e2052fcbb1afae185a8f7dbc69f179122ace54e6c74169a9dc14fd1c0",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006c92": {
+  "en": "This one's busted too.",
+  "source_sha256": "1114859e0acfaf84a879291bc4fd6dda0c96e003dc9c37ac78ba20db6e8f08a8",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006ca7": {
+  "en": "Something hit it hard enough to shut it down.",
+  "source_sha256": "d396c642ecbe2c2502a201ad70217749bcabd6135abc01fc1d7f5ad6f790a398",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006cc0": {
+  "en": "This one's broken too...|Take that! Kick, kick, kick!",
+  "source_sha256": "ddc6b003141e2db363dc81d9f7300e7ac6beb2c56dfeb78338b895ad50c1a691",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006cf5": {
+  "en": "...Now it's even more broken.",
+  "source_sha256": "8d088a430c99e25f7c9b1bdea8617da125bd541049412412f415abd4d79b4292",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006d0c": {
+  "en": "Another broken sonic soldier.|Maybe a healing spell could bring it back...",
+  "source_sha256": "d23922230ba9cbd849eb4b24cb2df5ce5efc78ed065dae49167fc748123f74e8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006d4b": {
+  "en": "Of course not. It's a machine.",
+  "source_sha256": "908690addc0de44c44a112ece57b0587b1b9387df6a128d50e359edcb149a8fa",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006d6e": {
+  "en": "This one won't move either.",
+  "source_sha256": "f946bb5484a6741742bef3dc0cb27fa5dc61583e010468557dc10b2830bde819",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006d83": {
+  "en": "Maybe I should take it apart and sell the pieces.",
+  "source_sha256": "9bc68950945e16c108498132215d18e1b90050596ce732a1802868075de9044d",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006da6": {
+  "en": "This one's broken too. Click, clack...",
+  "source_sha256": "267d4d1d8d50f6ac36e05bc049e2fffd683b5498b55fd0a14c97124bc60ac504",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006dcb": {
+  "en": "I guess I can't fix it after all.",
+  "source_sha256": "f9ee30ab0320ff2d18bfd951ef0af90aa35173f3469aa88c77819751be8cd4dd",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006de2": {
+  "en": "A broken sonic soldier...",
+  "source_sha256": "1de9f03da6827fc18ef79e10137878efb7803b87b2ba8f831a2cccc9b0c653d5",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006df7": {
+  "en": "Nothing more, nothing less.",
+  "source_sha256": "2d250b6b39130b8d4a9f038953ba9609c462201f74c4c8ae270bb0a0c181aa21",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006e1a": {
+  "en": "Another dead sonic soldier...|We saw plenty in the other dungeons too.",
+  "source_sha256": "bc703e84ff1ca7236a6aad607cc19358e32798579a63d0d1ed05556099828223",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006e55": {
+  "en": "Sheesh.|Who came up with these things?",
+  "source_sha256": "6915a2d9ce3fd0d8152bed42a5cb754d12f3dde48bc9a6b544b5d46780f0d5b6",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006e7c": {
+  "en": "I found something good!",
+  "source_sha256": "0f822813d8c71d5276bd9c5dc633cf787b9ec791fdde18f80e2900275ad54750",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006e8f": {
+  "en": "Here's something.",
+  "source_sha256": "a95222cea6d4962a87fa29d71ad282b4c328c704052d1a01a3d8752a1322cd1a",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006ea0": {
+  "en": "Well, well!",
+  "source_sha256": "474653860d94dbe61d2e8b294d7efa3476d92661e8550b824b92db87bd8b1ca8",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA4B.OVR:006ea9": {
+  "en": "Heh... We meet again.",
+  "source_sha256": "8def9122cd9ea35b29f6e81fc5310c5355a54d3f8e143cdc54f42ca96f6f4dad",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006ec0": {
+  "en": "I'd have been happy|never to see you again...",
+  "source_sha256": "6ef1bae1c342b5275948b3cf1aeea29e31bb92e31cbf1590ac8f19ab97b37d0e",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006eef": {
+  "en": "I won't lose this time!",
+  "source_sha256": "e8aaa1f18365993a29b4bfbf8f21525719ddf4559e351ec2cc5595ec4a99099c",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA4B.OVR:006f06": {
+  "en": "All right, let's go!",
+  "source_sha256": "94e7bb4bf7780c92bf17119c4064a9448b909fd40a9aaed994722dbff90d6ca2",
+  "speaker_id": 4,
+  "status": "draft"
+ }
+}

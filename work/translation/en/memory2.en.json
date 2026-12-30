@@ -1,0 +1,12 @@
+{
+ "memory2.00": {
+  "en": "%\"Hey!|Wait up, Shee...\"|||\"...Ouch.\"||\"...Does it hurt?\"|",
+  "source_sha256": "203c669eea1a38b3beaca6b0cf81c0ab574669af0ce22eea9ecbd00ca61740f6",
+  "status": "draft"
+ },
+ "memory2.01": {
+  "en": "#",
+  "source_sha256": "220f02cfd45c48fdb3ced756e465318f54ce0cce068e0a9b29e8cfd6191c9fb0",
+  "status": "draft"
+ }
+}

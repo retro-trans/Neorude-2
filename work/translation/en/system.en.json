@@ -1,0 +1,230 @@
+{
+ "SLPS_011.12:0024a4": {
+  "en": "Movie 2",
+  "source_sha256": "b324b05b8eb2df78243ec8ba81100f0228f0cc5a3cf8145a0e0380205304dce2"
+ },
+ "SLPS_011.12:0024b4": {
+  "en": "Movie 1",
+  "source_sha256": "098a5f56e89e1bdbb86f0590fe07f3e13aa3ce24cfbafe72e90e9b83707b5631"
+ },
+ "SLPS_011.12:0024c4": {
+  "en": "Scene 7",
+  "source_sha256": "361b3f38fe292ee353c06ef01ad74808e4f8b20b97da5a34c59ae8abf5e1e22b"
+ },
+ "SLPS_011.12:0024d0": {
+  "en": "Scene 6",
+  "source_sha256": "6f1742228642ece7eaf4ffa42ba7499ce70a0cb1105a1d6d6b69cac187bb1d4d"
+ },
+ "SLPS_011.12:0024dc": {
+  "en": "Scene 5",
+  "source_sha256": "a9d3993ca99ee8bb8646c4c64eb842598daa4c0f8ca70276fff50e97440821ba"
+ },
+ "SLPS_011.12:0024e8": {
+  "en": "Scene 4",
+  "source_sha256": "afb7fa048c323caef1b791da40101f447ce4b04ab0b478cb207e5b0909aa5659"
+ },
+ "SLPS_011.12:0024f4": {
+  "en": "Scene 3",
+  "source_sha256": "bb0f8f9a1f42a7213007d7f9d3c608f5aa8190e28dde3e4be62b47ec86032bc5"
+ },
+ "SLPS_011.12:002500": {
+  "en": "Scene 2",
+  "source_sha256": "33a847550668cda91ae29ade181d30ee25e61b3166811becd0767145591542a9"
+ },
+ "SLPS_011.12:00250c": {
+  "en": "Scene 1",
+  "source_sha256": "fb4e56a2022b33ff4a5c3a56a303707ce695607fd60de8c6e142568eda6f4832"
+ },
+ "SLPS_011.12:002518": {
+  "en": "Scene 0",
+  "source_sha256": "aa9e5103c0f6c0ded2de9150d9da6ecc6d183f4250c0d8aaa4cee03a230be758"
+ },
+ "SLPS_011.12:002524": {
+  "en": "9 Scenes",
+  "source_sha256": "2e46ad793ac6df05c312267edbf6c29e0050a078c71da2826584765ad735b7eb"
+ },
+ "SLPS_011.12:002534": {
+  "en": "8 XA",
+  "source_sha256": "3488d31c8944b558f19330b302dd0497a65c29b4ce2fddc9c13c8be53c4e8281"
+ },
+ "SLPS_011.12:002548": {
+  "en": "7 Movies",
+  "source_sha256": "0f148076158d33ba4a746fca62c9e5793be7e3d70f254be3bbd7501e3fbebac1"
+ },
+ "SLPS_011.12:002558": {
+  "en": "6 Dumpling tasting",
+  "source_sha256": "cb5e7ace66b8c63041c87a825d66f23c1f15002fc346fea112f1360e663f95e7"
+ },
+ "SLPS_011.12:002570": {
+  "en": "5 Yumimi's World",
+  "source_sha256": "d198e3932b8dc1613551c0e60bbe5e7a706da40ad10cf3947d9ad98318e87942"
+ },
+ "SLPS_011.12:002584": {
+  "en": "4 Hirose Apt. 1F",
+  "source_sha256": "7e3307db54d4ff44bb8ffbcd6ac7ead36e09fc578dab787a002aad54f9222e3a"
+ },
+ "SLPS_011.12:00259c": {
+  "en": "3 Nomiyama Dojo",
+  "source_sha256": "4a63dce8a94d8ebb7d1781caa9c68188e7706c2628f82fe08ea32413af1d4340"
+ },
+ "SLPS_011.12:0025b0": {
+  "en": "2 Furin's Room",
+  "source_sha256": "3868b0f9a38401f5e2f3b1df39693f6ce1990fa7299eccff7a98068863055552"
+ },
+ "SLPS_011.12:0025c8": {
+  "en": "1 Nagata Lab",
+  "source_sha256": "37fd731de939b96bceeea9c7577bb61b3860e33bcc20c4df81a286d3ebb27466"
+ },
+ "SLPS_011.12:0025dc": {
+  "en": "0 Test Map",
+  "source_sha256": "a52dbb1656e1cdabb9fc27b419e1388e5f9ddae3c9a68012e3579455739ec1d9"
+ },
+ "SLPS_011.12:002608": {
+  "en": "Begin",
+  "source_sha256": "42d6ff6d92f3776e0a27fc63156549364196da87b36be0e3156464d40ed278e1"
+ },
+ "SLPS_011.12:002614": {
+  "en": "Parameter",
+  "source_sha256": "33197f0178d7fe596f974f408b4a9fcd49940d09db9f16e4a6398bcbfb964f6f"
+ },
+ "SLPS_011.12:002624": {
+  "en": "Parameter",
+  "source_sha256": "0d50c3493c63d70bc6ea96643c6baea71ecb5f11b26e74eb3b13b718935ffeb4"
+ },
+ "SLPS_011.12:002634": {
+  "en": "Program",
+  "source_sha256": "eb8605c1a1559f5e052c5c47a2ccc97204272c506340654baf4efea271ffaa9b"
+ },
+ "SLPS_011.12:00289c": {
+  "en": "then turn power off.",
+  "source_sha256": "738d5221762370111104a796e210b8b001b8d6b4b6286a0764172d7d445f4a71"
+ },
+ "SLPS_011.12:0028b4": {
+  "en": "Open the disc cover",
+  "source_sha256": "5870bf19a85539a05a07f9adf08c35d6df0975385ae5bd66ea3553cd91fb48ae"
+ },
+ "SLPS_011.12:0028cc": {
+  "en": "playing?",
+  "source_sha256": "1634f2a2384b63c583129bdb473462f17e0a0c321686428c6cbe9857d337670c"
+ },
+ "SLPS_011.12:0028dc": {
+  "en": "Keep",
+  "source_sha256": "3a5521f09794c6a05a547d939a3196c66c99abd4b9acfd52e34762e63ddf1df2"
+ },
+ "SLPS_011.12:002aa0": {
+  "en": "Rufrain",
+  "source_sha256": "581027c37506ad87de2e5ec14d1f9afb22098ae83d4cd55ac98b45188c9677e9"
+ },
+ "SLPS_011.12:002abe": {
+  "en": " and friends|have failed.",
+  "source_sha256": "704be13fb3fd0999a42b11f1c2a27c7531cd1b676c67addbc2b14b93f2f56137"
+ },
+ "SLPS_011.12:002ff4": {
+  "en": "Got an item!",
+  "source_sha256": "1400dbf85346876bed3fd02c855063046cea70830f8318cc5bef86597d28eb8a"
+ },
+ "SLPS_011.12:003090": {
+  "en": "{i000} spent.",
+  "source_sha256": "8443072f8d858508b85dc2afd78662434232578d6879e7c5d19adfa19ea0730d"
+ },
+ "SLPS_011.12:003124": {
+  "en": "Neorude 2 Save",
+  "source_sha256": "21c6a5aad4c6b74112f212cb7387d20f4d569e566753e7c48d43d068d2caeb22"
+ },
+ "SLPS_011.12:004974": {
+  "en": "Rufrain's party escaped!",
+  "source_sha256": "682a4cfa170110a6022cd3171c972c7e8641482d8a33c507faa0635e46f69c2e"
+ },
+ "SLPS_011.12:004990": {
+  "en": "Aria's party escaped!",
+  "source_sha256": "975fa555154d52e80d2d01adc258c13c8516ad142555426f5356eb0db130b9bd"
+ },
+ "SLPS_011.12:0049ac": {
+  "en": "Til's party escaped!",
+  "source_sha256": "dd58f83b5367f76f5cdf568cd7cd7444a324781874aeb2c55883eabe59f513d6"
+ },
+ "SLPS_011.12:0049c8": {
+  "en": "Tch! Let's split!",
+  "source_sha256": "f5ec009e2b886480bad72336d7f2455446894087f5b0e01826a70d9a8a27d910"
+ },
+ "SLPS_011.12:0049dc": {
+  "en": "We're leaving!",
+  "source_sha256": "bf2abcd71c0c8e634881236930fff614b17d92d820bf3511657308ba5bbb0bd8"
+ },
+ "SLPS_011.12:0049f0": {
+  "en": "No good! Run!",
+  "source_sha256": "70a6e3fcf19ced529ba73c59a7d62694868639d3c747a5c19cac1e3aa0e32ea9"
+ },
+ "SLPS_011.12:090334": {
+  "en": "{i000} obtained!",
+  "source_sha256": "84c3a52f1ece5a998dc172569ad5a304933ca741ce40d29e0b5ef28e205a3e54"
+ },
+ "SLPS_011.12:090348": {
+  "en": "{i000} spotted!",
+  "source_sha256": "976f98d1daee1114399fabe8cc2acbbc4b669d11400943416c374fdfd3889309"
+ },
+ "SLPS_011.12:0927fc": {
+  "en": "Character ID",
+  "source_sha256": "652c9155f308a3d021f3e3c90160e52648278eabb9b0064ad288445574585729"
+ },
+ "SLPS_011.12:092810": {
+  "en": " Flag",
+  "source_sha256": "1d50e3f65bf8cbd2d8cf7d4ac6d700f30d574d43ae0f97071349fbb9918b9a6a"
+ },
+ "SLPS_011.12:092d0c": {
+  "en": "EXP earned|Bonus|Total EXP",
+  "source_sha256": "3577d696b20803ed9b531d1cc7374b9945cd143de562298ec339f426af7ebdcb"
+ },
+ "SLPS_011.12:092d6c": {
+  "en": "leveled up!",
+  "source_sha256": "78a846a528e1517257a43391964d9c3edc1ae02d8341a5dc9af24db7539e37fb"
+ },
+ "SLPS_011.12:0932d4": {
+  "en": "Floating Isle Temple",
+  "source_sha256": "cccf41b78a5eb9d168a518a93a098b8381dd02ed3714cf8b4eb1edcff7a2975f"
+ },
+ "SLPS_011.12:0932ea": {
+  "en": "Tower of Chaos",
+  "source_sha256": "eabce008aeb87914669721301f24eaf6fd089fad7634893a0f2cbcd54100856c"
+ },
+ "SLPS_011.12:093300": {
+  "en": "Trick Mansion",
+  "source_sha256": "684b4b7f5cfd08161e897c031d89fdb551b7c3b82c0b887cdf70ce3c4cf637b4"
+ },
+ "SLPS_011.12:093316": {
+  "en": "Smoke Mt. Mine",
+  "source_sha256": "487e0b82f494fa21b5045e7604a5d1fa411a8b5d3720b1a38339ae85fe9ed068"
+ },
+ "SLPS_011.12:09332c": {
+  "en": "Sea of Blizzards",
+  "source_sha256": "1dc51d445ce1d69c3f2118c59fbb523db57104aa8c1ac008f746da368e553e03"
+ },
+ "SLPS_011.12:093342": {
+  "en": "Abyss Fort",
+  "source_sha256": "eea422a988ccb4a6bedb9399bf934ed351621f890835c6d674eb081422c9e621"
+ },
+ "SLPS_011.12:093358": {
+  "en": "Alfau",
+  "source_sha256": "4ecdf8f80f788ef4c1b89b084ef94232b9fa9b320a7726bd1497dab55e5c3bad"
+ },
+ "SLPS_011.12:095980": {
+  "en": "Live",
+  "source_sha256": "4e257cf94e6e3ebac8a826c3221b031e5c5f213ffc4a36224eeb370a15b35b74"
+ },
+ "SLPS_011.12:095a78": {
+  "en": "No",
+  "source_sha256": "994caed121f428d33bb71973ea63274c195a077b15e1d3474004dc01ef30b6cd"
+ },
+ "SLPS_011.12:095a80": {
+  "en": "Yes",
+  "source_sha256": "7017897ce9b520fe6fbec52fbf8b4c692ae6871232252e47b889f376848d823c"
+ },
+ "SLPS_011.12:095b14": {
+  "en": "Til",
+  "source_sha256": "e848f0edeaeff745a92e282609ef0cf450647c0c3934aa227895e106088b7519"
+ },
+ "SLPS_011.12:095b1c": {
+  "en": "Aria",
+  "source_sha256": "ad942958107da6e3d2db63bab9894ed669548470928422de8301fedbf72521a7"
+ }
+}

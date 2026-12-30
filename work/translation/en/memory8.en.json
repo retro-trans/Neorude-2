@@ -1,0 +1,22 @@
+{
+ "memory8.00": {
+  "en": "%\"Hee hee...|To think you'd take over the sealer...|Sheel's body!\"||\"I...\"||\"Sheel?!\"||\"Hee hee... You remember, don't you?!|You remember!!\"",
+  "source_sha256": "da2213a9680655d81c1141ea0009974aaf45e6555c521555d4105d4c4299d670",
+  "status": "draft"
+ },
+ "memory8.01": {
+  "en": "\"I...|I am...\"",
+  "source_sha256": "f01986518f24734d3d97309c2f4e725c516317d919dbd75581316cd059f4e5ce",
+  "status": "draft"
+ },
+ "memory8.02": {
+  "en": "\"Remember!!|God of Chaos!!!\"|",
+  "source_sha256": "74fedc08f346e7be26122c6c6592dcd084db4323872ed0e45d3826bd63803d15",
+  "status": "draft"
+ },
+ "memory8.03": {
+  "en": "#",
+  "source_sha256": "220f02cfd45c48fdb3ced756e465318f54ce0cce068e0a9b29e8cfd6191c9fb0",
+  "status": "draft"
+ }
+}

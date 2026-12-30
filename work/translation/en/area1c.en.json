@@ -1,0 +1,812 @@
+{
+ "AREA1C.OVR:003b2e": {
+  "en": "An arrow...?",
+  "source_sha256": "0f13f8cdcac5e6cbd5401b8b5d73c42fdaa2ab3fcba175c4ad27f49df177145c",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003b3b": {
+  "en": "Am I supposed to go|where it points?",
+  "source_sha256": "db4dbc27da06fc00b27799198f056f852b9df993fd906398475669150edd98fe",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003b68": {
+  "en": "All right, let's try it!",
+  "source_sha256": "bfc08e5a2eba3a53635a8078b38027c744db3ffae9db61017819c4cecb3863f0",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003b7f": {
+  "en": "What's this arrow for...?",
+  "source_sha256": "7c6f2097d9b23dc4094dc8a0583380e8c4784537d0dafc96c374072a429cd6eb",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003b94": {
+  "en": "Surely it doesn't|expect me to go|that way...",
+  "source_sha256": "f2760c8ea7f161faf9b584871112c8f964c6fbdcf9a3831691990e381c9844f9",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003bcf": {
+  "en": "What a joke of a trap.",
+  "source_sha256": "cb61ccef06441d9df0f02c10c98cbab3bed8c3a3cdbe7e80b21a004a4b4fe759",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003bee": {
+  "en": "Who in the world would fall|for a trick like that these days...?",
+  "source_sha256": "8bb2a9243e4dd36aa01a6b60eef59b863d9db7ca62ddd0f3ee86da3286982318",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003c29": {
+  "en": "Oh, right...|I know someone|who'd fall for it.",
+  "source_sha256": "de2b167f2deea6e1d9eec9894efb9b622ddff6c0bdccc46a26e38f4d51d8afc4",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003c58": {
+  "en": "Whatever. Let's go.",
+  "source_sha256": "a13ea212ddd680df333f82700638f356d6279aaa1db593d7d36f0d1dfa54c975",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003c6b": {
+  "en": "A healing circle!",
+  "source_sha256": "710af63e057d17d804c7b72b27c0a6bf46be3ff36f38371616461a49a3e053ff",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003c7a": {
+  "en": "Whew...|Now we can catch our breath.",
+  "source_sha256": "58bf90dc484f1725c75a9fe35c4540caacfa3042f61bcfe565d1c20662c28c8e",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003c99": {
+  "en": "We've sure walked a long way|since we came in here...",
+  "source_sha256": "8c42d2ddb6470d14bc23c1bea569eeabd8334b355cb72e00120f1acf84c892dd",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003cd2": {
+  "en": "I wonder how far Sheel's gone.",
+  "source_sha256": "3de8870d723dd31e72a04330c9f0b9ee9add61491675ad15a438880faef22ce0",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003cf5": {
+  "en": "A magic circle...|Now I can catch my breath.",
+  "source_sha256": "2c2c8343356e2f69dfc70fe6a00d49d8aaa52bb3741e056a10e0e5f4c0a6fa99",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003d18": {
+  "en": "Still...|We're pretty deep inside now.|I hope Sheel's all right.",
+  "source_sha256": "d8e376e37feb81b42edba25637af76e14b350b1ed781108343fcfbab46147c74",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003d5f": {
+  "en": "I hope she hasn't stumbled|into some nasty trap.",
+  "source_sha256": "a58e2f91dd991bb36a97dccd16b7fbbc2e70ed50a9f0aa61eae18c345e1e5a02",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003d88": {
+  "en": "A healing circle, huh...?",
+  "source_sha256": "1d502d39f724d4ffa4d062f10357fe743d55a2904b8341315aa67cfdf23bca0b",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003d9b": {
+  "en": "Whew...|Let's take a breather.",
+  "source_sha256": "9f64ca6772eb4edd4c731412b8758cd55a00d4ce8f5d9b85143e274381df4437",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003dbc": {
+  "en": "Great, a healing circle!",
+  "source_sha256": "78073def533ad2e56fd8ade9876e560c72af5c030564a1ac29835d24170eea5d",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003dd3": {
+  "en": "Oh... A healing circle.",
+  "source_sha256": "6e16c30ed0f005b8a515185d07d83d016e70f77aecbe1d984a0843637f9d4158",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003dea": {
+  "en": "Hey, now that's a welcome sight!",
+  "source_sha256": "808f83b7a7b839d5042f4f2af459a51c057db426c2b88edd35a091f7c2931dac",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e07": {
+  "en": "It's pitch black...",
+  "source_sha256": "d71a4c8478e9c937da5b2cbb579160e2678aecc8321108a5c50f731d53ac9429",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e16": {
+  "en": "What's this hole for?",
+  "source_sha256": "6a4598e430cbfd1e0c867b35e01b6e7589dcc952a739ed3af168d85d22d4ff7d",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e2d": {
+  "en": "It's a pitfall.",
+  "source_sha256": "a9d497d9e72259c8a5bc97e78b3d98011e22cc483134614df92bb64bb1015614",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e3a": {
+  "en": "Til, watch your step.|Don't fall in.",
+  "source_sha256": "793532bc5555bb74a48df9f3206f2c9501cd4ffbd1d363f3a25184e44c535163",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e63": {
+  "en": "I bet there's something here,|but it looks a bit risky.",
+  "source_sha256": "5940d2b49bbc3898bb5341a19e4160672aeac842cb832eb7b6f380fc8778c6f4",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003e98": {
+  "en": "Let's try somewhere else.",
+  "source_sha256": "06f3c2bf2420e39d6d38ff7f24bf14d2ffcbc60c65ec2ff3e7a2fe6b85c740a2",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003ea9": {
+  "en": "It's just a pitfall.",
+  "source_sha256": "c97fcbd431ff22c22c9bc2f41d94432b728374505be6086c7aaed0e55f6866ac",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003ebe": {
+  "en": "I know that for a fact,|thanks to a certain someone|who tried it out for us.",
+  "source_sha256": "9dfad1577ae64b302eaa51b0a1dbd6a3bb319b63ec893d0b9a23a73024cf33fe",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003ef5": {
+  "en": "Hooray, a treasure chest♪",
+  "source_sha256": "16dce9cce0de65727782db2b94b8e5c72dc1167b81d66808636bb08ffff2e12c",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003f08": {
+  "en": "Hey, a treasure chest!",
+  "source_sha256": "c1f1b8ff0f5442d0778c6ec9f46869b5e7830fa8e5dc27ea8666fe470e49d73c",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003f1b": {
+  "en": "A treasure chest?!|Why did it fall from above?",
+  "source_sha256": "b8aeea9538951a61dee3260154a016c94d5995c0d20eb2f6e166f8ed852e64cf",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003f40": {
+  "en": "This lever...|I've got a bad feeling about it.",
+  "source_sha256": "b2c9e730e22f55d14f5453b504c707447a49edeee4672356f0ae6d7677ce85ae",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003f69": {
+  "en": "Come to think of it,|isn't this floor a little shaky?",
+  "source_sha256": "085f4e9c1302594544cba53f0b6379731b50e7ded004e48c66dca61cbdf89ce1",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003fa0": {
+  "en": "Whoa!|What the heck?!",
+  "source_sha256": "6da0c7e263b8dede644e72e4125f75a985aa906391d857a6ce554a2cf75904ad",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003fbf": {
+  "en": "It's no use...|I can't break this mechanism.",
+  "source_sha256": "0c7f8f7914e35ad2c2a9659774f45f0b7fb00e6bc2241fca8cde9e76c57eaacc",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:003fe8": {
+  "en": "That gave me a fright!|I wonder if I can disable it.",
+  "source_sha256": "c98e0f0dca9d861b240502b6ff722c5d2a28d9259e8eee3cc4aa1c2f166cf30f",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004021": {
+  "en": "Let's see how this thing works...",
+  "source_sha256": "b32daf48f32b3f9727bd431eb0971476b2a6c9dd9974bbccdb6573e1c2806417",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004044": {
+  "en": "All right, it's disarmed!",
+  "source_sha256": "8a73ea333602fb6a08bd9ea18cebede27318ba26e526631f3047a31c914cf94d",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004059": {
+  "en": "Huh?!|What's wrong, Sheel?",
+  "source_sha256": "4102b53dc9b90e32168d222c1567641c26968b0298cac0af27899c053e9ed0b4",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004074": {
+  "en": "That sound...",
+  "source_sha256": "fc44171446e802443e4bd1e0ab0f5a553199b976e623c0b996f8ae4f616a2507",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004081": {
+  "en": "Sound?",
+  "source_sha256": "b513b70f6a47264e070ae8f86fd8387ac2c0dbb0dc9026fafbcfb8bb4239646f",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004088": {
+  "en": "This feeling...|No... Ugh...",
+  "source_sha256": "1fae920fa3f8fcd6457e8c3c7b5d02081325d7b17223244bd86cdf155089c394",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0040a5": {
+  "en": "Hey, what's going on?",
+  "source_sha256": "d00122ea884c0a11b931a7bd13aae69594961ce9eb1b03ad85f39efeecaa9841",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0040c2": {
+  "en": "I don't know... I can't sense anything.",
+  "source_sha256": "8e4cfb4343b702df8b5bd2f66fb51376622b43ea1b30dadde5ea830765e015f6",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0040e1": {
+  "en": "It hurts...",
+  "source_sha256": "05565ecb3aaa81aaea745e02a3f2cb51c1aae0cc68976db7840cfea3cb7be7b9",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0040f0": {
+  "en": "This is bad.|Sheel can't take much more.",
+  "source_sha256": "b0491517f362ff0b285c088d0b1cae30d07678a1f62c8ae89f735f8ceda95e40",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00411d": {
+  "en": "Let's get out of here.",
+  "source_sha256": "754c5c76da36a0f55362c590446b218ecd517068e06419ec1c801c6c084da3a3",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004130": {
+  "en": "Tch. What the hell was that?",
+  "source_sha256": "38a64731982d543f25355747ccb9f9bcbc43bc1acb96ebd7c038d6b8110195c3",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004147": {
+  "en": "Ugh...|Ngh...",
+  "source_sha256": "4b4efa40704d8a3c7cc8b75d05f2773709c3443ec0401dda71a9e44b1d703cd5",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00415a": {
+  "en": "It's happening to Sheel again...",
+  "source_sha256": "7b38f06259261887a3bb09f694dc45f244b4a3e43a2f5683dbe68d8002ebfabd",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004177": {
+  "en": "What the hell|is causing this?",
+  "source_sha256": "16eee8bdd663299bc639e39aaf839d6f25d5d6e7966529e2c45d5c4d329cc38b",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004194": {
+  "en": "Are you all right...?",
+  "source_sha256": "e097951a8350ff980b9728bd84e10282061e4b9e8d7dcbd0cfa64aea97ea34d9",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0041a3": {
+  "en": "Damn it, we've got no choice.",
+  "source_sha256": "4466c4dcdd971f0ec56bec487d8da7ac5d0aaf7880918d4100a2a0d37babce3a",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0041bc": {
+  "en": "Let's... go back to town.",
+  "source_sha256": "a26627f4f11e5013ed8c3fe05e56d67774eab7cd6f822ea4c524811146ac8650",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0041cf": {
+  "en": "Tch...",
+  "source_sha256": "4349dce5dc102b103b877c2729d11f3164fe987d7c05102b3fc50b20916a82c4",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0041da": {
+  "en": "Ah...|Ngh...",
+  "source_sha256": "cc9badb4edfe83b178dcec10e97426090ca995ce90fac8dd298292bbe1368487",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0041ed": {
+  "en": "Does it hurt, Sheel?|Do you want to go back?",
+  "source_sha256": "bc111d6bd034c02b62694166d8d85eadb7f3c0d1f8d5d94f837059eac52f16d4",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004212": {
+  "en": "Something's...|making it hurt...|I think...",
+  "source_sha256": "4504dc2350b1bc2699b37d7149ace0f028937f0b902fd0393907fa89364601a9",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004247": {
+  "en": "Find it...|Make it stop...",
+  "source_sha256": "3da8ab2abf073bc508005f45722e759c731bb9cb9cd8b62fdf43e36ec5821ae1",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004260": {
+  "en": "...|Easier said than done.",
+  "source_sha256": "5017e21cc8832b44c9163c08d54d1fb77d26e4cc98f0a91f40380e8362fbb820",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00427b": {
+  "en": "Something...?|What is it?",
+  "source_sha256": "8895f5587b23b84c7030dbc10bf40e04997d03e477c152ec0cc263f6c908f7ba",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004296": {
+  "en": "Let's just start looking.",
+  "source_sha256": "cfa2470e4d418d278c3af3353dc21deb63ff2453aaa30059c571cce67eb939e9",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0042a7": {
+  "en": "Hey,|let's look around here a bit more.",
+  "source_sha256": "372fbeda57da79fc049ded4be79e0ce6347331a1ff4650cbf64ec4bc6a9ebecb",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0042cc": {
+  "en": "Okay.",
+  "source_sha256": "48a1190501b0d63a7bce3f4d1d5ff1c2dd02b28d33e87f1fbfa815097fd4ae96",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0042d3": {
+  "en": "However you look at it,|this place is|our best bet.",
+  "source_sha256": "dd08b303f9ba89f141254ec4b8aae60230a8b48a700b4c3d5abf3aed521043ec",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0042fa": {
+  "en": "A Cursed Sound engine here...?|Is this what's hurting Sheel?",
+  "source_sha256": "3b7b032f0edf4216203fcb4bb9ebad57990029b8ab2babb316dbcb08cfbcb5ec",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004337": {
+  "en": "Even if it is...|why only Sheel?",
+  "source_sha256": "47fdbe494af964149fa260c09571955a6e5c5177cffd8f6c6929b8943d30dabc",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00436c": {
+  "en": "I'm going to smash it anyway.",
+  "source_sha256": "3f1e9ba656ff7f13568d4b6fd858302743ffa5fd44d37e9e4e41033db39e60f1",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00437f": {
+  "en": "Huh? Wait...",
+  "source_sha256": "73911e2ec721be227f869076e76b53a24cb91861f4bd149d56777dc67c0dfa97",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004390": {
+  "en": "I broke it!",
+  "source_sha256": "a4f2ad670e217fc22869696cb7b8c5688e7c3e47ea0681124e21cb141df6f231",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00439b": {
+  "en": "Th-that was dangerous!|You could've warned us!",
+  "source_sha256": "5fda25fabd68309dfeea57bf8f39c9438635de30097edb9b4184864de652323f",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0043ba": {
+  "en": "...Sheesh.",
+  "source_sha256": "1bbe4c9add724fc791f0362fec937f1d7113a3f8ce38bb71ead4370261e7f03c",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0043c7": {
+  "en": "What about Sheel?",
+  "source_sha256": "1272437f43647679da55e3d71e5a8d346e8b2c264b909902aca89ed4367d1c0d",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0043d6": {
+  "en": "How do you feel, Sheel?",
+  "source_sha256": "09dd0337abdd80b5f9db3cd172af12556ec700de1356f71d80002756014b0858",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0043ed": {
+  "en": "I think it's gone now...",
+  "source_sha256": "6e693ee18021a305a2019447ae11ee0b9c3d42f5569e7d94d68f2d594e527ed4",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00440c": {
+  "en": "...Thank you.",
+  "source_sha256": "966c343dc9f95bdb6271c76b58fc83f29004f9001f35537268bb51523e99600c",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00441d": {
+  "en": "Man,|you sure put us through a lot.",
+  "source_sha256": "39f1e1f8a3c1a99c1eade2269fc118cd9e3391025a6a04b3995dc773de8d697c",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00443c": {
+  "en": "Are you sure you're all right?",
+  "source_sha256": "51fc3d1d98b4c2f53ce0ab1ecbee98f1f6d47ac82516c7d8ffe2f90db77f3766",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00444d": {
+  "en": "I'm fine, really...",
+  "source_sha256": "d7a07297a489baf2634f3ed207157946eb90df8e8f3165a47e56567edd5e7dce",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004466": {
+  "en": "Hurry, let's go.",
+  "source_sha256": "13b87820c4818e5cf36bace163ee39315278f3af06855626987f6c83906d67e2",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004475": {
+  "en": "She's one tough kid.",
+  "source_sha256": "618c80db09c8412634df6d5650838e38608370812fa835565774356af8dfa003",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004490": {
+  "en": "Shall we go, then?",
+  "source_sha256": "b87fa3bc2c98382e49a2ccc111bb3b5a2a36fdd886270c2f247dbd9907f6eec1",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044a9": {
+  "en": "Click!",
+  "source_sha256": "b1032dbfb69b2c127373f312bc7979540c31b3721bcbae11649ffb9e57c2fb74",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044b0": {
+  "en": "Huh?",
+  "source_sha256": "1fdd15121f40630aadd15f29eab929dfe4f387ba6ec36e07cafc3022c856cbb8",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044b9": {
+  "en": "It's stuck...",
+  "source_sha256": "fa2201c661ea9e542cc37518799a4be91a6e7214e7fe432d4dd201e7e2b98358",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044c6": {
+  "en": "Hm?!",
+  "source_sha256": "020329e071db86acf3c9257a8243ce4e0a9e7032319400f2545ac4ebf9495dbb",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044cf": {
+  "en": "Is it just a rock...?",
+  "source_sha256": "e2152ca5e32d98b0afa543c912b5e284f9804d3481686d95e48aff080b7ab5fb",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044e2": {
+  "en": "How about this!",
+  "source_sha256": "010901458406ddfe4c3647f18111ac130c0e4be7b87fd6b5a2d93833b83566bc",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0044f3": {
+  "en": "Huh...? What?",
+  "source_sha256": "a2e070c67180d5be85bb5b09340d276d6c33e9b2072a41cefde8159c4bfcc357",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004502": {
+  "en": "All right!",
+  "source_sha256": "4333130c1e9791e7df1d4be94b9a91ed6cd064e4f48b7d31e1677c0366a06303",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00450b": {
+  "en": "Oh, what now?!",
+  "source_sha256": "b58ce82eacf9f2949534bc959e660dc7421c12bda0ad844447154b09b1c0b9be",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004522": {
+  "en": "Oh no, I'm covered in dust!",
+  "source_sha256": "8fc5dd22a0bcc9f7ef636a11626ed0633e61c1c9033e6121ff7dd32237bc76ce",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004543": {
+  "en": "Good.",
+  "source_sha256": "74fe92c2bf2900490acba8c8ebe613e8ba7cbd16168b05b7ef56ee385bd90e34",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00454a": {
+  "en": "Heh. Take that!",
+  "source_sha256": "cca7c7d60d8e5409344d5dc217ec52b572bbb97d752785af255c23438b15f350",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004559": {
+  "en": "Hmph. I figured as much.",
+  "source_sha256": "bf8bcbdd8bfca40657e2dc47dc19ef5c5c22e67611ee474f1a0975a79a19c50e",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00457c": {
+  "en": "Whoa, a monster!",
+  "source_sha256": "889878bdf037f7a288a19e99106cea65bb2ac93d78e2f879040e31dd08f37716",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004595": {
+  "en": "Oh! It was a trap!",
+  "source_sha256": "858f1e1cd4a54d1ee0090840982b2ef8e60eb02ce735b9d775bc982169e15997",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0045b4": {
+  "en": "Ugh, an enemy?!",
+  "source_sha256": "0503deeb4f2367313e7edd30ed0ad93f7bdc5d0141b347724658d25926be21f5",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0045c7": {
+  "en": "Ow?!",
+  "source_sha256": "fb0d05187480b9ee41f85f81ce44735744b1134c7fb411106a16073d377639fe",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0045d4": {
+  "en": "Ow...|That hurt!",
+  "source_sha256": "79e87943fd31e65ab1722f23e3fb503cd7e096134a97138b74ded9a0eff7f9d4",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0045f1": {
+  "en": "What?!|Me, of all people,|falling for a trap like this...",
+  "source_sha256": "c6c988723de7181d874d87ff73e3135ae0853e6a5176f28054f3028bb090325f",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004622": {
+  "en": "What's that sound...?",
+  "source_sha256": "f27f095562152e2fcc77bcd3caaf3244a052ab16cae34151a726116b65091096",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004635": {
+  "en": "This feeling...",
+  "source_sha256": "9bfc3ed4b4569da81e8fa7994843a4cfca7091baa852e6af39e08a3b51b36ab6",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004644": {
+  "en": "I don't... like it...",
+  "source_sha256": "d75615fb0f6db0a3124c1153a7249ee5d378f9228829fbd99b8d46f4fcd5f7ab",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004653": {
+  "en": "Ugh...|Ngh...",
+  "source_sha256": "c482b36c359594cdae7ece21a60b64528977fad126cad6d5cdb874b3accecda0",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004666": {
+  "en": "...?!",
+  "source_sha256": "4c4eb588683bf7cabd1d809e8f90d117b43390eb6a1776b068b64b1fa1894189",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004671": {
+  "en": "Who...|are you...?",
+  "source_sha256": "6d22eefa503e7fbf81b9e4f91c317197c9936c6a061db7b725bf14bc40126f6a",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00468c": {
+  "en": "You...|Who are you?",
+  "source_sha256": "83a07202d8bf83663a94025515359cc76ef325eb6c68deb6ac3522f04462125c",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0046a1": {
+  "en": "Sheel!!",
+  "source_sha256": "ab75b9167110caf8ab277bd1ac4d88aac013881f74b26f011528a2ee424efcfa",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0046b0": {
+  "en": "Ti...l...",
+  "source_sha256": "918a502d8817b8324c31a6661754746e1ee5b16dd58533ab917a5d72a3818d2e",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0046bd": {
+  "en": "Friends of yours, huh...",
+  "source_sha256": "69bf0e4eac700b7a4c69b7a122a0837299e2aec80977ac28bb7d74e253a6427d",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0046ca": {
+  "en": "...Tch.|Am I losing my sense of smell?",
+  "source_sha256": "d905ef11f1faabc9151970500d0567c44aef8c25b9b5be2dd0075ced0435220d",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0046ef": {
+  "en": "That scent woke me up...|I hadn't smelled anything that good in decades.",
+  "source_sha256": "5700bcab36c319155764554c698aea335a37256472f8800a236140e0aed0d0c7",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004724": {
+  "en": "Hey, what's wrong?",
+  "source_sha256": "e060408cce668a0cde27722e8a68cbc2e671e598144934ed880476cb79cb08c8",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004739": {
+  "en": "Sheel?|Where does it hurt?",
+  "source_sha256": "14c10a4327b3f42a241de054fea21649062794565087aca55a0254741ef66aff",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004758": {
+  "en": "Sheel...",
+  "source_sha256": "1b52353595323d9a13a026cec52ee55b09b7d6a7f262f9358b990f3030eb9f3b",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004767": {
+  "en": "What did you do to Sheel?!",
+  "source_sha256": "eed62f519520806b7388501fff17503efef3da9a6e014593084baa088ce4fa30",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004780": {
+  "en": "...What are you lot doing here?",
+  "source_sha256": "a5ad03319f4d52e84a350fd3ecb1e7025a0ed2a366454c80b9bc00e0225eee27",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00479f": {
+  "en": "This isn't a playground.",
+  "source_sha256": "a57521bda58d6e9a39eaea8baa47dd919fb5cf9b4ea0bffb78d187c8b504f4f4",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0047b8": {
+  "en": "What the hell are YOU?!|Answer me!",
+  "source_sha256": "c842a928adc3b1cd45bfd45c19a5b274f1fa61096646c8520a8653921a9a8815",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0047df": {
+  "en": "Hah!",
+  "source_sha256": "29ee192dd62794f42a3ea65a10c1a8c84640f5c7a6839c326b6d73b1ee20eada",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0047e8": {
+  "en": "Listen up, you worms!",
+  "source_sha256": "94b2ab9a6961135425e7fbeb1ef13cba8ed776320aaaab8aed0ef6c1369e6d92",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0047fb": {
+  "en": "I am Ragnarok,|lord of the Tower of Chaos!",
+  "source_sha256": "bf3be7bba89936ff52edf4d28aa82e19feece5db2da8297d402f2b600a5848c5",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004824": {
+  "en": "This is no place|for small fry like you.|Get lost!!!",
+  "source_sha256": "60a9f11454711b2c2443e88d34e1aa6633009d49233530aeb373f651065ea9a2",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00485b": {
+  "en": "...Or maybe...",
+  "source_sha256": "296bee8944444d88d1dbe955e6d09ea70e5cd3fb9299f8d0c3385146805b1e59",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00486a": {
+  "en": "you want to play with me...?|Heh heh heh...",
+  "source_sha256": "b953fb42b08b5b147c157c87bd84cea564e45e29922e79073bf0e83a2ce0199a",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00488f": {
+  "en": "Ngh...",
+  "source_sha256": "809e0a96397ba28cf45d6d218022a6027b9d041d8f6182531617ad18c992fc9d",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:00489a": {
+  "en": "Get lost.",
+  "source_sha256": "9215c1ddd73f39156cd274c5cb0698df9fcb6919a3f5d3d2e682da85a87677ae",
+  "speaker_id": "3.23",
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0048a3": {
+  "en": "...Damn it.",
+  "source_sha256": "35ec9892145c9e9e6f934b0a4f81cbb15cc62b17fdb80ba7b0bcdd35e482fd2d",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0048b0": {
+  "en": "Let's go back, okay?|Come on, Sheel...",
+  "source_sha256": "c742a4604bc409d0c57cfc99966dae77fb86b24e3c8205d174fef487aae05b0f",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0048cd": {
+  "en": "Okay...",
+  "source_sha256": "94f8b31db7e9f73ab527a0d33926f635d0d096f493e66db750b0a2d9e831b66b",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0048d8": {
+  "en": "Ragnarok...|Come to think of it...",
+  "source_sha256": "0e59404079026538e9b07ed5bcb0f3e70f4d524b275f47de05f27ca3047490f6",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:0048f9": {
+  "en": "There is a resemblance...|Something about them...",
+  "source_sha256": "d14b0db561b2c27fac83a13dbeaeb6002833e27a46f33af03f299961ced1b924",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA1C.OVR:004926": {
+  "en": "Ragnarok and... Norngest.",
+  "source_sha256": "37c9169e71372cf19d89a04c44f365a819a0c358b5743e6a6540e7f0c4ec2763",
+  "speaker_id": 2,
+  "status": "proofread"
+ }
+}

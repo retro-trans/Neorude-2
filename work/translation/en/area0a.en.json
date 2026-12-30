@@ -1,0 +1,1586 @@
+{
+ "AREA0A.OVR:005dc4": {
+  "en": "Here! Right here!",
+  "source_sha256": "812dcec8a90cfad15aa8d3058b0209878ee84c56efd39f12a5c7f998b42c3cae",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005dd1": {
+  "en": "This is it!|This is the dungeon I wanted to explore!",
+  "source_sha256": "8c53234f38352c8efc5ce6b00ab115c3148d57f82bfbc13f4b7a94a281de30f2",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005dfa": {
+  "en": "You mean the one you called \"a great dungeon\" right off the bat?",
+  "source_sha256": "d3d7ebe849ce97006efea969a75f9abf0f818db612ce2d8ad0d20eb5339f5e55",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005e2b": {
+  "en": "You think so?",
+  "source_sha256": "5012cd58dfff0f8e421afc9b4fd2651cdbe760b732e581874aa51e5942e38e5b",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005e38": {
+  "en": "It looks like any other dungeon to me.",
+  "source_sha256": "dda7b1c7a7cc81f41016b3c7d7df5dce01e28f2324cd3145a1acef417d2ae7c1",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005e5f": {
+  "en": "Take a closer look.|The entrance is wide open!",
+  "source_sha256": "618b56f89c132498756287f33d457803ae0184a06679b43600031e339f516548",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005e86": {
+  "en": "Oh, brother... Come on, Aria.",
+  "source_sha256": "961dfac520aca0c3b7a04bc2aac1e2d40f05178e91c9db3d1e7b123bf8866852",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005ea5": {
+  "en": "Right.",
+  "source_sha256": "c5ca45dd89d4d43bf00f8f6a0166fc1f6d7544dc864db289a117d3ba4da0dfeb",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005eae": {
+  "en": "We'll find out|soon enough|how good it is.",
+  "source_sha256": "2c1a0acf4c921b2a220b77d98f440e6afa7dccfbb3ce9608bab45fa37d7ddf8f",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005ee9": {
+  "en": "It looks like a face to me.",
+  "source_sha256": "f8d9a167dcc4819df9b25d65d776d915a22859eabe5a6fa80c7c1e39acd33a7c",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005f02": {
+  "en": "What an unusual pattern. I wonder how old it is.",
+  "source_sha256": "224e8ecb08ebc1b149708a070d0b75c3297101ac63aaa5b112cf279ef32a8483",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005f2f": {
+  "en": "Hmm?|I don't see many of these.",
+  "source_sha256": "fdf0f9bda7f738c49c2da0268106990186270fba49bf16b47408dca7c85cb5ae",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005f54": {
+  "en": "The style's all wrong for Emperor Niten's reign...",
+  "source_sha256": "997270bd5dc66e8640e4f4a5a9668ac9e77cda09495031d6debe780b5896d887",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005f81": {
+  "en": "It looks a bit like Aria when she's mad.",
+  "source_sha256": "ddb889374476624e6993eada1b8137ba359f5bfad0e171b451d69502995b1eb8",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005fa6": {
+  "en": "You don't see this pattern very often...",
+  "source_sha256": "76778dd58372484914fccc582bc1b77cd2c033675fbed931384e1adfc8d328f6",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005fc5": {
+  "en": "You'd be surprised what people will pay for something like this.",
+  "source_sha256": "484f3e2b67ba8d856dd722b4c4ac13a765606c9bea04b221929f67b6c2ce4af6",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:005ff6": {
+  "en": "If you can carry it out of here, that is...",
+  "source_sha256": "d79d3813b2c06284284c4eb7259680f28e986aabc21f48398aac83b21cf171e0",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0060b9": {
+  "en": "I wonder if anything edible grows on it.",
+  "source_sha256": "32325ba9450caffa16c9f5b961beb2d8ebe81ec1153ec56bd9c0232d75c1cbb2",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0060dc": {
+  "en": "It's a perfectly ordinary tree.",
+  "source_sha256": "e74245d7c74d7d7fe46d33ea7ffe3de0b2d09c839db9c0a72dce1bc446089ef5",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0060ed": {
+  "en": "You see this kind of tree all over these parts.",
+  "source_sha256": "c2b672244e19fff2a487ff2c1af3f705b5ffe97dc04a9ee632cbb37dd0e492ff",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006112": {
+  "en": "I wonder if there's any fruit on it.",
+  "source_sha256": "2e179069085a72f4e4a4a53ecb594f2e84d8b696e2dfc8cac0d6f0217e7d7453",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006133": {
+  "en": "Wh-what's that...?!",
+  "source_sha256": "6de4981a9cd4c0f53b8212bb32da721111e7e422f3829a5a3b2d2ac208c68e70",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00614a": {
+  "en": "It's crawling with bugs.",
+  "source_sha256": "5b77f3cf1fd1e5583d42d41dea52133882ec5a5c39287a13161fab002563450b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006165": {
+  "en": "I-it's a caterpillar!",
+  "source_sha256": "1806b2235ba9883b1c86657bb732919c4bf2d820113c1ab789adf2bb441dcc9f",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00617a": {
+  "en": "I'm not going near that caterpillar!",
+  "source_sha256": "194884927d0bb4ffe114faf51a44cff2e865c27b6fa9382647902d2389908096",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006191": {
+  "en": "Whoa...",
+  "source_sha256": "b683cde50650e22a312d46321a337f20cd9f421a0e9afe7e072d0f6e2bef0274",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00619e": {
+  "en": "They weren't kidding. This place is a wreck.",
+  "source_sha256": "a5deb9cfd5df3f229a9b5e5acf61de8e93bb49aa35f268cdcd1d0397e6fe591d",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0061c1": {
+  "en": "Honestly...|What's so great about this dungeon?",
+  "source_sha256": "5b0b40cb83de23f303f237fddfeecad11d33263e1fc0d10b83d08a31706c5dab",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0061f0": {
+  "en": "Hmm...",
+  "source_sha256": "4d80d1388a722fcd5e6ea94cd5c9821a0c946fca3150f2eb71783d90b54e76f6",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0061fd": {
+  "en": "Never mind that.|Look over there.",
+  "source_sha256": "b135f45602d0cd0d6bc6fc47aaa3d7c4050d325729d6288e0a244b507f3a31e7",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00621c": {
+  "en": "What a crack...|It looks like there was an earthquake.",
+  "source_sha256": "ba2cc4aae24042a8607a12b75544bfe9af34edc979b3068ecbb6d65debffbb76",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006243": {
+  "en": "Maybe it's from that battle they say changed the very lay of the land...",
+  "source_sha256": "df13d5be766ac35f341868cd2f4b36dc7ab419f74b5f28db2d717f619fe7de92",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006272": {
+  "en": "We'd better stay on our toes.",
+  "source_sha256": "38671290426c2942e71c68b4605575615e44171943cd932d7cae15df61cd32fe",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00629d": {
+  "en": "I don't think|I can get across here.",
+  "source_sha256": "0546b8317befa9b300e3c90c5fb0f2ffcee673dd0952b1fda314dffda8521924",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0062c6": {
+  "en": "There's no way I'm crossing that.",
+  "source_sha256": "27bfdfe1a3928f5eef0207dd50cccb18c1bd41e38637124799a648f8496f0989",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0062e1": {
+  "en": "Even I can't get across this.",
+  "source_sha256": "c81ffe3af585fb52324a58eb1d2560b0b3173073d0c7812a4fa3f9970391fb86",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006362": {
+  "en": "This spot's a different color.",
+  "source_sha256": "436f5fa643116e378cf9824a2d422908f782654899dc977c69a32228fadc8439",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006379": {
+  "en": "What an odd door.|There's no knob or anything.",
+  "source_sha256": "98b15067de7f3a8039b4f94dff72c3cadb7e6ea029988b26902ef2fd1dc37493",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00639e": {
+  "en": "...Nothing unusual here.",
+  "source_sha256": "7419d3ea4010efb2104c7778ee04321c96429ba957169f05361ffde7ba007a12",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0063b7": {
+  "en": "I wonder what kind of stone this is.",
+  "source_sha256": "fd1de2f4d485289440e34cca81aef3774e756b13b98012a3954330a58556f61f",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0063da": {
+  "en": "It won't open with a simple push.",
+  "source_sha256": "350e2cf59b20cc2a46be4fec04fe239620e82f6b80fc138931a597a87d7dc71a",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0063fd": {
+  "en": "How does this door|work, anyway?",
+  "source_sha256": "dfbf36da0abb6b692611be19de39a910edcaa66232e21223f21c0595f75d54eb",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006426": {
+  "en": "It's made of white stone.",
+  "source_sha256": "c50617cd158f154e68337c31dc711b52bb5ba9d40a6daed415fbfcb7906c732d",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00643b": {
+  "en": "I won't get this door open by poking around here.",
+  "source_sha256": "0668c80eaa913cac2a6764945f8c9f5e1d8373772fedb0cb8762d8995e142905",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006460": {
+  "en": "There must be some way to move it,|but there's nothing I can do here.",
+  "source_sha256": "2579959171d844ed2ae7e15321fcfa5e2f6014b9ad71e588295b9f463f995909",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0065df": {
+  "en": "H-huh?",
+  "source_sha256": "2040afd3b00497928695efd9a524ed288c69606f5eb93e8a189b1530e00a8fb6",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0065ee": {
+  "en": "What?!|It's broken!",
+  "source_sha256": "e60acedd226bbe98aed7fdd2699a7ea04302495ee7397d1d33f6a73b55cdf2d3",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00660d": {
+  "en": "There's got to be a reason only this part's broken.",
+  "source_sha256": "1c5d029d109bc5a6a2d481d7354fb1a90a4a721cf1fcbce4613b23df6882ddc6",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006638": {
+  "en": "That gave me a scare!",
+  "source_sha256": "227f0c7db0b605f1517ecc8ef8abed45f63340a26bdcbade1683eb78935e9f59",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006649": {
+  "en": "What on earth was that?",
+  "source_sha256": "f63093e9ae4e659f8e47113cd2c01f4b5818fda1ad93f7fe6d9d3efb3d27831f",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00665e": {
+  "en": "Is everyone all right?",
+  "source_sha256": "c14c04cbf2ceadbdc8728521b519df9d3e9cc3b418c883375d4686885acc7acd",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006677": {
+  "en": "Look, the door's open!",
+  "source_sha256": "ed602796ff983c474d15deb4cd29ac9bd80565c02ece430ad292aeadc5afdf4a",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006690": {
+  "en": "So it is!",
+  "source_sha256": "fd6f212ce695390d688ced6cb2734372468fc835a1a4912de193a6339c728b0d",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00669b": {
+  "en": "It looks like this is the switch that opens the door.",
+  "source_sha256": "ef3fc512f926d06c26438ac5f12659e0cea250788e076b7a8e292007f905b579",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0066cc": {
+  "en": "What a crack...|Did that battle really|do all this damage?",
+  "source_sha256": "462689f3128c1c598954c77a419402b393827b9ebb341f424048f9628fc59ed9",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006703": {
+  "en": "This place is a wreck...|Is there anything worth taking left in this dungeon?",
+  "source_sha256": "d6b21b74f0144b053510308537229382a627e5a8d32030adcc4e9ede7c259bce",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006754": {
+  "en": "Rustle, rustle... What a mess.|It'd take one hell of a battle to do this.",
+  "source_sha256": "9aa76f0ee6f90df1cb23d100970925bd5060aae3af66eec7642d270494a4df7b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006795": {
+  "en": "Oh, some Harmia!",
+  "source_sha256": "ceef6070c36f7f3dfb4c3b177323a6a3a86fca1c339210c8d678c90a3c6358e4",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067aa": {
+  "en": "Lucky me!",
+  "source_sha256": "702fd13dfba9fe8568e4cb7bfefc2250e0fe5f2d074a93da40becadbbd16b144",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067b5": {
+  "en": "Hey, look at this!",
+  "source_sha256": "6c0ce3081101cbd9f989b8de8043fb87f4eb94ed569d46739e5ed42661ff91fd",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067c6": {
+  "en": "There's nothing here.",
+  "source_sha256": "f5d98b5479c3efece4e24d71f7d9655426868fd87992dbde88c51dd70b40bd7a",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067d5": {
+  "en": "I don't see anything.",
+  "source_sha256": "9a879e9ade9dd7172b3d3dee763a997600fac3069a36d7682b95843f5841f062",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067e6": {
+  "en": "There's nothing here.",
+  "source_sha256": "3b48b18db4a061bc86db8e2cb83924275327d9f599b62cc479e55c8015a1d870",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0067f5": {
+  "en": "There's a dent just in this spot.",
+  "source_sha256": "8f9ccb249786d7ef5350a145121ee2f963af410d7976f0d84e6c7e3cd97088ef",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00680c": {
+  "en": "Is there no pillar here?",
+  "source_sha256": "e7543d2a79f764e9ee51abd75661a611945b3832a5a3588fa595b9e2c96ab289",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006829": {
+  "en": "Why's this the only empty spot?",
+  "source_sha256": "9fc01d73e67422032bdcebbf568e5d122de1cafcbad3658232a7e81f35dd5cfd",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00688d": {
+  "en": "Magic runes...",
+  "source_sha256": "f514743fbc8d4d1f8f7b6a7094d36e27a22d7bfdb7919de784538acbf3b46b3c",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0068a0": {
+  "en": "Wil ti lil wim,|ti wim... Alero sta... I can pronounce it, at least.",
+  "source_sha256": "fbcd2a32f87c3d94cb9e2f0cb05a62a2abd594b6ec45a83639f4eedc9c983a50",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0068f9": {
+  "en": "It says, \"Put blue in blue and red in red.\"",
+  "source_sha256": "2f991d6cce58c55038419f0d47b7b35c368a24c41f20a072aa557f09f4fe4376",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006926": {
+  "en": "Magic runes, huh...",
+  "source_sha256": "4f259a58bf1df44221c49672353df59f9055e08637f91b4bb50551d9ae22a927",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006937": {
+  "en": "Aria, you're up.",
+  "source_sha256": "4845351feff7c38fede1ceecc67490774da95c5df44d8d5e42da30cc7037f539",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006977": {
+  "en": "I think a crystal|would fit in this hole.",
+  "source_sha256": "e96b0062fdc1c094f906a5549018cf6060705f9134f83ab2f765e43ee1aa7fe8",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006996": {
+  "en": "Wouldn't the crystal we found fit in here?",
+  "source_sha256": "0805a9e60dcf0651534a24ba74f3d846e09457f6624b83ebf9f46276a2978850",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0069bf": {
+  "en": "The crystal from next door should fit.",
+  "source_sha256": "f49f02bf55b191e9f0f67e548c88501dee14672b2485af723cce945ded685101",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0069e2": {
+  "en": "It's a perfect fit!",
+  "source_sha256": "bcbc4e9db75f9961d4d5eb1fa510a53fb961a4a6051c5e9e0f026061a7bd0209",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0069fb": {
+  "en": "There's no gap at all.",
+  "source_sha256": "9c5d1b0c49a32cefe52234b171e60e5da9708176c4a25bbf039228981037d3bc",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006a10": {
+  "en": "So this is where|that crystal was meant to go.",
+  "source_sha256": "2eba4a40f47b3e11f21913798f50f2e4f67fdfb249586361b3206b5cbd4e3d8f",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006a3b": {
+  "en": "The crystal's snug in there.",
+  "source_sha256": "1e975e3e66a45b3469ff5a6fcc65542ae8c4e6c4ab1be1afa10d952fe92837de",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006a56": {
+  "en": "It fits nicely.",
+  "source_sha256": "b57024f48101bdf657dea7cb1e5d4fa418fef2a5a3eaaf1eaf22fc3a68167ce9",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006a6b": {
+  "en": "It looks like we set something in motion.",
+  "source_sha256": "b0646e8f9d94bd375a658edc1b9610c2aad6bbac6d089847895f4e9546ab4327",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006a8e": {
+  "en": "Something round|would fit in this hole.",
+  "source_sha256": "0726108024ebdd4f1d9bf09cd2c15c42294824abbac19347b765662da956c055",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ab3": {
+  "en": "This will fit perfectly.",
+  "source_sha256": "32c27844459ae292d18672482ac1880862f37c71fe8a1495531aa6fe645d7fae",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006acc": {
+  "en": "I'll try the crystal I stole earlier.",
+  "source_sha256": "58baab3c981ef30cd9bed32336454a3196e935567a4e9e3c9d2e90808bfc762f",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006aed": {
+  "en": "Huh?|It won't open.",
+  "source_sha256": "98c0a04c294a9e389efe9c4b208e98ffa4f79411d85031ace83596318c6b3dff",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006b04": {
+  "en": "This door won't open.|Is there a puzzle I have to solve?",
+  "source_sha256": "acbd06a16a8382dd139594de8671d3a0a1813459a00d43ab8762a1d411e52eba",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006b45": {
+  "en": "Hmm... They've got this door|locked up tight.|I wonder what's inside.",
+  "source_sha256": "c2f7304374a8ce1003afbb8b598b1378d7cd1350fa9bcbcd2e82c9d35c52772c",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006b90": {
+  "en": "Ngh...",
+  "source_sha256": "141ec89a32acc446fda821cdd3f1ef42e657f32a4d6445833c441ef9dcc90fc9",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006b99": {
+  "en": "It's heavy...",
+  "source_sha256": "561f6d1f3e0ad4e9783bae0562cb7ed1d60f11a6d05f9cdbf8df5c7f8c2441d5",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ba6": {
+  "en": "Oh!|You're supposed to pull this door.",
+  "source_sha256": "ca2aea3e1e5d1529f95195e597e30cd4780f2d5ea7020c2a2a95885ab996be77",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006c65": {
+  "en": "Something feels off.",
+  "source_sha256": "05f7c39a303dcce75612e017829274f4f1a942e7a07196b668eabae55f3162b5",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006c76": {
+  "en": "You think so?",
+  "source_sha256": "ddfc3341e1b31e4687dcf4865edaaab8515fb79ddb71a64f610769a8a12dacb3",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006c7f": {
+  "en": "Well, we do keep finding more|wrecked sonic soldiers the deeper we go, but...",
+  "source_sha256": "c93cbd9f1a0acf77ce9c20fa5103f1a9a028c330044410522301ae1bc3cf7043",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006cc0": {
+  "en": "Couldn't some other adventurers|have beaten them ages ago?",
+  "source_sha256": "18eb4333ede83bca112e3f046a9564c1a1d9840206127add44c8c8af2b4631ae",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006cf9": {
+  "en": "No way.|Then the ones by the entrance wouldn't have been in one piece either.",
+  "source_sha256": "f1074ac538e50251b5a5d0b30db5443cd2c9bf9e97a9844bf9bc0c0dd9370618",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006d42": {
+  "en": "And look at how these sonic soldiers|were taken out...",
+  "source_sha256": "32135ccc51b4ad51c8b2010a5642caf080124de24ef19541b837287370fca432",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006d6b": {
+  "en": "You're right. A sword couldn't have done this. Neither could magic.",
+  "source_sha256": "8a7024213c3525fefd4da865c41b2f55f08c1f93a00ea9f529504d6df6bceb56",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006d8e": {
+  "en": "If it wasn't a sword or magic...",
+  "source_sha256": "148295386f92f8b92021993c3ca02383ff1097e15ea6ffa19a7e30918cc33d98",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006dad": {
+  "en": "You don't think it was that Red Angel we heard about?",
+  "source_sha256": "f009ac12e48525027e84f8dfcfbc75b3638ad80e42964f70cf844965085885ec",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006dd0": {
+  "en": "Probably.",
+  "source_sha256": "c51d9088a00f085cb9451ddaaeefbe3bc04029df16d1e5679050468d068763c3",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ddb": {
+  "en": "Do you think the Red Angel did it|when the seal broke?",
+  "source_sha256": "f0cfed6480e117d0b03e61d4fa8860554612c11baad8d5debbc2623c726afc96",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006e02": {
+  "en": "I have no idea...",
+  "source_sha256": "02341514a8adc06f2d1e904d1c0744de22f0fe5e12985c55bd5dd22e1cb45b1d",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006e11": {
+  "en": "Who cares, anyway? Let's get moving and find that treasure.",
+  "source_sha256": "5295ca59d3d5b97497fa9983e719501698c37d9d5ecd93bdecfb10a43ef90512",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006e4a": {
+  "en": "I wouldn't say it doesn't matter...",
+  "source_sha256": "1bf8a71a52d3eb1b1a727ba42f3feb95a7141fdf717e52f458d5117bdd815105",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006e6d": {
+  "en": "But I guess|there's no point dwelling on it now.",
+  "source_sha256": "e4c3cd9b1226fd4d561996c26dde9778f8568cfb264b46b4fe4e7bfc13f457d0",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006e96": {
+  "en": "Let's go.",
+  "source_sha256": "524ebddabdc3fd245422cec1200b558141151e0228203f15435f15cfa8c82949",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ea5": {
+  "en": "It doesn't look like it'll move again.",
+  "source_sha256": "10ed65ca3225966732abdf99606081259f2f91bd94e1547cb4cb66bd290198a0",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ebe": {
+  "en": "How odd that there are so many of them.",
+  "source_sha256": "192d7d808f2fbe1dc2e818d537b3182f6a8734601fedf4b38c87fc6470e30325",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ee1": {
+  "en": "This thing's ancient.|It's been sitting here for at least fifty years.",
+  "source_sha256": "d59920e8441e77cc4d516ada4d2d729e00f8d8c98670246eb37ddf0115f68d1c",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f1e": {
+  "en": "Wow!",
+  "source_sha256": "2359690ec446b61ccf39f600b8374769124cbff09463e2ddb83679ed267f17f2",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f25": {
+  "en": "Lucky me!",
+  "source_sha256": "702fd13dfba9fe8568e4cb7bfefc2250e0fe5f2d074a93da40becadbbd16b144",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f30": {
+  "en": "Hey, what's this?",
+  "source_sha256": "923a0aaf71f0e95540956f1dbbce520d1febc5c271d88a65660836bb088c960b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f3f": {
+  "en": "There's nothing else here.",
+  "source_sha256": "04952bb1013733c1b9938a821f03178935824a265957d1a26fdc807a6a3ab588",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f56": {
+  "en": "That's everything.",
+  "source_sha256": "52129a2a3c9278ea4316826510eacaaca6fd6f0983b655153e3e98ac514c5863",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f6b": {
+  "en": "Nothing else, huh?",
+  "source_sha256": "863b30979bfe946ff51490de233973fb02ede709aafbe3559e464317198e3d0b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f82": {
+  "en": "It doesn't look like it's moving.",
+  "source_sha256": "949ef7b68fe3825ba9ca86f2095555ce518e005d5107fca397ecd8739eeddbde",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006f95": {
+  "en": "It's stopped completely.",
+  "source_sha256": "436529fbdf6486624fa8fd9b4f615e180440d715ba0c427156fcd227b454445b",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006faa": {
+  "en": "It looks ready to move any second, but it's busted.",
+  "source_sha256": "8743d120cd1280720ba35ab0f6a96c1ab4d5fd9f0ace1a1b2e130d65e25f7399",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006fd5": {
+  "en": "I think it's broken.",
+  "source_sha256": "b2f1ea8b2943a0ab2de2ca9e80b9519ebebc69a4b95b0e9d67d188ed7a1b1541",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006fe8": {
+  "en": "It's completely wrecked.",
+  "source_sha256": "df0ff79546336411cd8219f2a372f6f19195dc301386740e711b749abfb160fc",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:006ffb": {
+  "en": "Hmm...|The Cursed Sound engine's stopped.",
+  "source_sha256": "15487ed9a3f06b1db86efafabbde32560d4fd32771797f547f1a8f417f676efd",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007020": {
+  "en": "There's something on top.",
+  "source_sha256": "1845a24c556e6c9b1b3afb7efe8ed43028000d8e11c6ffa33028647819ac0355",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007039": {
+  "en": "I wonder what's|on top of that pillar.",
+  "source_sha256": "cc69ead483ff50a512169c0ad11da63f51e3aac6163a30f2ff4a0847c1b3fc8c",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007058": {
+  "en": "Ugh... I can't see it too well,|but there's something on top of this pillar...",
+  "source_sha256": "45ed7e2f52f28f1a77da47e83df288086aed93652004a83a2c364b4d7a622446",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007093": {
+  "en": "Ugh...|I can't reach.",
+  "source_sha256": "b2c93bfac9d3201606362de049ef04e2c4f1873e4e7a2b4817b90f44c01a25c1",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0070a8": {
+  "en": "It's so close...|but I can't quite reach it.",
+  "source_sha256": "14c0e295b08c1b4e9eb03448371148445046a73027929bd92442dfd3a44fa33b",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0070cd": {
+  "en": "Tch.|No luck.",
+  "source_sha256": "f3868991eede98ca7feda990e1c9e33907da55a60729675eea13977574c9bd2b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0070e4": {
+  "en": "A blue pillar.|The blue stone was on top.",
+  "source_sha256": "be6575db512828d6dd56a456cd5b2d275f6970d7efededcb201bb63d34ec1c15",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00710b": {
+  "en": "There was an orb on this pillar. Was it all right to take it?",
+  "source_sha256": "79f1dce2a8dac4297a3222e3e05616b5d39aef8246576eb6575fa7e4b15b695c",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00714c": {
+  "en": "It looks like this pillar|was linked to the one|by the entrance.",
+  "source_sha256": "cf08649345e426b65a0683657171b5c2916418dc385e7a0c8e90cd856239ef89",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00718b": {
+  "en": "I'll take this with me!",
+  "source_sha256": "91012afcc9f2e15c820935719a51d780d9d13166c5b722efec6481fced194805",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0071a2": {
+  "en": "This one's mine!",
+  "source_sha256": "cf019de7dd3960a7f8d093ed697b88ec2b1e74607b1ec1047911f4dc622d8b77",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0071b3": {
+  "en": "Treasure, treasure...",
+  "source_sha256": "bf2f96a6e58fa45a912d9268faa3f32eeba97765724cb303e50a8b2b4ab7273a",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007252": {
+  "en": "I can't reach it.",
+  "source_sha256": "17983e6dde08b88602419105eb1fc16dfec1cf986112b8a2a94da161d904802e",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00725f": {
+  "en": "It's just out of reach...",
+  "source_sha256": "d7728cb869fb0200ad324a8d54710a70f5d146d4b75dcb48b434b37e4a898dae",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007278": {
+  "en": "Oh, come on!|This is so frustrating!",
+  "source_sha256": "c610056dc85ca5ce36e4c72a6dd9c70d1be9a95407c6c2d0a53c6354ce5d00f4",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00729b": {
+  "en": "I can almost reach it.",
+  "source_sha256": "e60c53654a8b513df2320ccd02308743ef30ae77dd7132ba0c08c2d73bf27a46",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0072b6": {
+  "en": "This is the pillar the red stone was on.",
+  "source_sha256": "78ab5a160db064b607039565be2aa737bb1529b8724153038b1ce0c603af9de3",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0072cf": {
+  "en": "It was all right to take that red orb, wasn't it?",
+  "source_sha256": "305d50c4fab12ba86176b6185314e0024e2c7918d31f872a97b55679a0fcab2e",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007308": {
+  "en": "I see.",
+  "source_sha256": "49df4480f49bc17ce4c5011fda72f9490446b6b32b53dafd1ccf381ad89d2059",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007313": {
+  "en": "It looks like it moves in step|with the pillar by the entrance.",
+  "source_sha256": "b5ebdced36e11eb755202f503a1275b856c91b7672f21b045d9d4b483741eec3",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007365": {
+  "en": "I'll take this♪",
+  "source_sha256": "7fd9ff9e87a67c30d7144d15c3bf6c20a76101792e1139bbb4b2267fadb7290a",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007378": {
+  "en": "It's all mine♪",
+  "source_sha256": "f1e78550c315efa0be292676c105206ded75853931156607b7db7374197409f9",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00738b": {
+  "en": "Treasure!",
+  "source_sha256": "aac1e699d240ca57d37bc5a1d5a1061d394841f8d7f55609494da7a16b325031",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007400": {
+  "en": "\"Search the matching spot...\"|What does that mean?",
+  "source_sha256": "e09c47c0b7690acfe2d5e60b81893e70b9f00e78145accf5dfad2c89c92dfde6",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00742f": {
+  "en": "\"Search the matching spot...\" I wonder what that means.",
+  "source_sha256": "7d82160950733b8464a1ee9f74ffa9deaae048ece145fde2d78a2fdcd50d9076",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00745c": {
+  "en": "\"Search the matching spot.\" Hmm...",
+  "source_sha256": "e9f2c3db7ad527999e041ac4ceee4a8c5ea4211ffd4c2456893ac3fba3d595b7",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00747b": {
+  "en": "Come to think of it, the two sides of this dungeon are mirror images...",
+  "source_sha256": "ce4ae65792b0f14619f28362b8948f40c9228504a33a50ecccc0702f83b7a00e",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0074ac": {
+  "en": "Is that a...",
+  "source_sha256": "fc3c5836f65b367201f5915cde4dc773b6d3a5a45a555984adce80c5b3b09b8a",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0074c1": {
+  "en": "It's a treasure chest!",
+  "source_sha256": "ee8d14ea205aa314efc2f1c447cdcfde61aa41fa38bae7c2506a95b8a18bf62a",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0074cc": {
+  "en": "We can't get to it from here.",
+  "source_sha256": "6342485196389ace9af036a30a9c87dba7ad0c1df5de31e9d7175b121a09a9ad",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0074ed": {
+  "en": "Couldn't we get there|through another door?",
+  "source_sha256": "92829e6ac0cdcd430e6cebab4b6212fcbec5be1ae855ae8f7876872d48e0f7c5",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007514": {
+  "en": "Then let's head back!",
+  "source_sha256": "4887dc1a47115d68ebd4c4003b146ba6c0d9c121206dbce7d8e7ddaf5395c9f0",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00752f": {
+  "en": "Is that a...",
+  "source_sha256": "fc3c5836f65b367201f5915cde4dc773b6d3a5a45a555984adce80c5b3b09b8a",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007544": {
+  "en": "It's a treasure chest!",
+  "source_sha256": "ee8d14ea205aa314efc2f1c447cdcfde61aa41fa38bae7c2506a95b8a18bf62a",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00754f": {
+  "en": "Huh...?",
+  "source_sha256": "0e17b7e33c766354959429462a27f0fccc91e4bdc49c0f3e8c9518caf8b14424",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00755a": {
+  "en": "Isn't that the one we just opened?",
+  "source_sha256": "9f8507a3aa662f20a067ef7bc3546fe0a74421ac6cda1e91a075febfbea2516d",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0075a8": {
+  "en": "...",
+  "source_sha256": "787ed4abe0e8d1af7b9b5fbc7c9dfa9729c5ac44f338290e6e62cd961010b3b0",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0075b5": {
+  "en": "The wall vanished!",
+  "source_sha256": "dae1e65bd6ca38cd3194227651f8d495c7c0a2f822958a6c63cf8939246c0c76",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0075ce": {
+  "en": "Oh...|The wall must've been an illusion.",
+  "source_sha256": "c46d943640313b343d6725f69a4fad38a487bc2405c74ee4c4de40165ddfd26f",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0075f1": {
+  "en": "A fake wall, huh...",
+  "source_sha256": "522b812bcf563f9f5ecb2bea125ab166425a31f4e79e8624e0b69959afabe687",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007610": {
+  "en": "It's a rock.",
+  "source_sha256": "5ffb261bfe0a1638e9e2663bc122cf85421a3de608d48770c564664cb1dd500f",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007619": {
+  "en": "It's just a rock.",
+  "source_sha256": "b9ae9b8cfba574edb4c2ec008dba763533782c241f1daef1f1703afc925b0237",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007626": {
+  "en": "Even a rock this small|could kill you on the spot|if it fell on your head.",
+  "source_sha256": "e202c14aba8902aa7cf4e236cddb5eff7e33ab246bea0513d1f18fa96c9ce28a",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007661": {
+  "en": "...Well,|maybe not?",
+  "source_sha256": "9cd57f43245d67864cf01f67331839c4bf11e1a1b34ddf12b09027a2ada295c6",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00778c": {
+  "en": "I don't think I can get it from this side.",
+  "source_sha256": "983b27640892b7ac877ace823daceb6fc5b404ebe09cae4d9f42ba98ab2fcc95",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0077ad": {
+  "en": "There's no way to reach it from here.",
+  "source_sha256": "3a6815b7d884b0f225667ab2ca30123675ed5ba73182c942b9ee34efdfe1a011",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0077c6": {
+  "en": "Let's go around and get it.",
+  "source_sha256": "531520cf4e8a30bdaf77618ad304b3d08841f054f3c8d2101fd8dcd7f9af75f8",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0077e1": {
+  "en": "I already got it!",
+  "source_sha256": "3d96d2a9a946e793279999531ff4466474f55b36b0ba7c2eb57cc71a7676b8e4",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0077f6": {
+  "en": "I picked it up earlier.",
+  "source_sha256": "6dbe00e205604cc29e86f0848d65f91d7352df4a6a926f60b61d7a0ff8174251",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007807": {
+  "en": "That one's empty.",
+  "source_sha256": "494ef446b960c14d1fa0a56a9e4b6873021b4c30a87f89d16cfbbf85ec6e5b9a",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007abc": {
+  "en": "Wow...|Look at that!",
+  "source_sha256": "010abc2da28c5052b9460056d07bcbafd285cb893c8caa2f376d5add8c8fe3bb",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007ad7": {
+  "en": "There are treasure chests everywhere♪",
+  "source_sha256": "3cbf850316fab9a774386f30f12a95537b68f052e8fb0a69888b32a3833808ec",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007aee": {
+  "en": "All right!|Let's check them out!",
+  "source_sha256": "442a912138ca43772443b3520b3e0fda988a965db19fe1abb51423403d980456",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007b0d": {
+  "en": "See? I knew this was a great dungeon!",
+  "source_sha256": "ab1e2f436e7e3bde1037ad91e2ab848a38d6b2f77321413c6fd39844b99c9b9e",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007b2a": {
+  "en": "If we can unlock all those chests.",
+  "source_sha256": "9f5a30e68108872ce6f6549ea7318547246d77bab0c93c5972cf8b6868b09161",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007b41": {
+  "en": "Don't you worry.|I'll pry 'em open if it kills me!",
+  "source_sha256": "1920ea8983b3c46fd71f67169a0ff9ff89dd32a424f7c3e75c272c52aff9c5ba",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007b66": {
+  "en": "I can't check it from here.",
+  "source_sha256": "4f6acdd8968b4e022de7a3abbd06aa44558303ff78e66e9bc742eebef56c858e",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007b83": {
+  "en": "It looks like we'll have to|go around to get there.",
+  "source_sha256": "5316de6c837fbfc713ead36ae29aecbc05646a2f200b3ac25949ce85f04dbed2",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007bb0": {
+  "en": "Jumping down's a bit much...",
+  "source_sha256": "7a6c35c818ab60b9bfe4458efe4f86995c280384aa9707fa954a4b0bb245ca9b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007bd5": {
+  "en": "I have to get down there to check it.",
+  "source_sha256": "ef6f9d8e2351caa4d81a5fa939327c1852433c21615e486addb6dbaaf51a6b8b",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007bf4": {
+  "en": "I can't get to it|from here.",
+  "source_sha256": "0446c0bee2e12b494a8a1e8d08b9142228a5233ada06b0a43c1ab8b1073b4be3",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007c13": {
+  "en": "I can't see much from here.",
+  "source_sha256": "40eda9d2fd2438fdd122e86ab413184fe7e13ea1860daa94972c9088551a7b0b",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007c30": {
+  "en": "Uh-oh, there's a rock|blocking the way.",
+  "source_sha256": "40ef81fc1064f95a1fb6b4f28a6cc7720625b539b3e92be9666743b375d609d4",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007c53": {
+  "en": "Oh, come on!|We can't go this way?!",
+  "source_sha256": "8524922a2a3e2e8d5b0454c6a402d77c1746767da2cc507b5816fbde98da7ebe",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007c7a": {
+  "en": "That rock's blocking the way.|What do we do now...?",
+  "source_sha256": "1ed5c213b09bcd5b146db30f339ca17dbd85790d0d9b9a60f0da812fbc76f6e3",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007cb1": {
+  "en": "This rock's in the way.|What can I do...?|I've got it!",
+  "source_sha256": "7f9f99b66efbf84f7f9c2809dc54d183fdd8ebef1549ad84c769a538b78e6ed6",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007ce4": {
+  "en": "I'll try using that.",
+  "source_sha256": "0ee7c64e0299fc012c5777e924f7a6ebbf9c3e9bcfb51dbe30f787259b1cdda5",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007cf9": {
+  "en": "All right! We can get through now.",
+  "source_sha256": "462a6dee5c60428395241565646b9f96c8c5b81dfb2f3e49fdf748ff945f14b8",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007df5": {
+  "en": "So this is where they put|those people they called the Sealers...",
+  "source_sha256": "2e7908be103547aa31ce8ce3e80f2cef0fc7aa46c56bf1e466c52a924d74bfc6",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007e2c": {
+  "en": "So this is where they sealed the Red Angel...|Just like the stories said.",
+  "source_sha256": "0f0f8f0f0b1c4b92316aee8b59aea067e4ff76a1336b96b7da07b0a2dc1990d9",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007e5d": {
+  "en": "Aria!|Rufrain!",
+  "source_sha256": "fe3815f365f8e08b2816e3eda29071198c924612e2c52de9b06e8feebcb3b744",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007e78": {
+  "en": "What's wrong?!",
+  "source_sha256": "32ce86ba0f6f328e451ef86dbb9178ceb67f20e7bc7fd3cf28ddb7d496f7200d",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007e87": {
+  "en": "Did something happen?",
+  "source_sha256": "ed5c8d6134609a86dcd909ce9e030475594e01e523f17f11366ff4b31a90ae22",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007e98": {
+  "en": "A child...|It's a little girl...",
+  "source_sha256": "40d3945dd1ac94f935ff006e03796cda1fdeb5f199cb5be2e0adcd1723859b5f",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007eb1": {
+  "en": "She's alive...|Is she a monster too?",
+  "source_sha256": "05f9810226dd05078960bc64ae5e16ea1035398bcadda15f4ad0bb983febabe7",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007ed2": {
+  "en": "I don't sense anything like that.|But if she's not, then...",
+  "source_sha256": "f3d413b1481c16263987c2237e2f970c43f2bc7bab225000b7297645ab40d4e8",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007f01": {
+  "en": "Could she be... one of the Sealers? She survived?!",
+  "source_sha256": "147208817edd31a95ae0ac70cbefde26e8277ecdc62f541fca9decfe6369b167",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007f26": {
+  "en": "No way!|That was decades ago!",
+  "source_sha256": "050046ac40d32c9edb1f3bc16b640e2a97258f901f6d9e55cfb3900b2819efb7",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007f47": {
+  "en": "She's probably just some kid who wandered in from somewhere.",
+  "source_sha256": "18cf284f9f3074f1c1d279639c0a023490260066b910ea7bc7a64946ef907c07",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007f76": {
+  "en": "Where's \"somewhere\"?",
+  "source_sha256": "b7b1500e61828a71d4cfcc43248d73a12954a0a605d34d287a6fe713b90773e4",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007f8b": {
+  "en": "I have no idea.|But...",
+  "source_sha256": "3b8c5c0e2ea0abac4e21e8c3f2a522427f04c436fbd04b5040cca4239a39172e",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007fa0": {
+  "en": "Oh!",
+  "source_sha256": "ee80a401146e5f5c21c5cbd1ae1a10f5c4a68b5862870446de120dcb07c008aa",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007fa5": {
+  "en": "Sh-she's waking up...",
+  "source_sha256": "f9c987204a58b61d53a80587e41cec42ae94454f342b723ee5c9d2cfe8a351cb",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007fb8": {
+  "en": "Don't let your guard down.",
+  "source_sha256": "f78bbccf2be07720c78b0d217d88aa1b0b7edfcccddd8e6e58c11c1fbfb4d328",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:007fc7": {
+  "en": "She might turn into a monster and take a bite out of you.",
+  "source_sha256": "fbb69fc94dfa3a042bd14089b0ca04690346722a32020f8acf2de920b6f66c14",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00800d": {
+  "en": "Um...",
+  "source_sha256": "38f12b3c7893efe79c4f468703b9042af25f65f19fc058ee6920c887c2401e1f",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00801c": {
+  "en": "G-good morning.",
+  "source_sha256": "a66e98188f31ae1bdbd2aa378a1f6fc3410efb77ec03ca76dbd09b47d9602546",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00802b": {
+  "en": "...Who are you...?",
+  "source_sha256": "366a656bacd7e92201715239a8be523a5cb3dc14e955f819d8f1e79b62c22f07",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00803c": {
+  "en": "Who are YOU?",
+  "source_sha256": "43b1d422f7a1354955fce10ea661832e367ec9007fa18151dd5df8c27e557996",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008051": {
+  "en": "Who...?|Me...?",
+  "source_sha256": "ec442c5e0e1265cead52fd18c589e01f0fafa08276a7b1b9e99d5b842529d134",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00806c": {
+  "en": "...I'm... Sheel.",
+  "source_sha256": "8e931bc94d9d8a8ce2f00618946d61ba7530b783f2a0d071b58e154210b62f7f",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008087": {
+  "en": "Sheel...",
+  "source_sha256": "1b52353595323d9a13a026cec52ee55b09b7d6a7f262f9358b990f3030eb9f3b",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008096": {
+  "en": "Is that your name?",
+  "source_sha256": "6d37c9881cc16d4a97e8f4e4a6a6663149f5b7c065425b214eee75a9e3d7d412",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0080ad": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0080b6": {
+  "en": "Where... am I...?",
+  "source_sha256": "0224b37a445fc092ebfbde046d487bf6008f0f71e5dd91945fc67784d7e10844",
+  "speaker_id": 8,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0080cd": {
+  "en": "We did it! We won!",
+  "source_sha256": "3abf655732a7aae5fd4a3415a3976175fd9c037394df83788d0081e011297a6e",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0080e0": {
+  "en": "...That sonic soldier sure put up a fight, though.",
+  "source_sha256": "90546f0b412747b55186c1e4636dd621bba989bce50bf8e1fa1f80865ee09acb",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008105": {
+  "en": "Yeah... We haven't fought one that big|since the labyrinth on the Freemel.",
+  "source_sha256": "5f5ada3217a9e5fb6718e3ef4a216ba6b1248d85cefe6db14c871f0e4c191a65",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00814e": {
+  "en": "Then...",
+  "source_sha256": "9aa13a1f4ffec31e751aeaf4e4031017666859ee2b9f91c5f46ccc4b6274c2f1",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00815f": {
+  "en": "Could there be something here worth as much as the Freemel?",
+  "source_sha256": "8158f10e9a24e8f414cd2c8020cb64e7b1637c812afc5f25d9d26cbd6d6d62c6",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0081a0": {
+  "en": "Well...|You think it's that simple?",
+  "source_sha256": "93bb2152f17789ef1a43b263eb18f3f12eefa7190491606a778cb1600af3f436",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0081c5": {
+  "en": "Let's look around, anyway.",
+  "source_sha256": "3d90b848316638d321a649cad36630a0a3a27459a3051737de0b167020e6ff78",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0081e4": {
+  "en": "Sure!",
+  "source_sha256": "48a1190501b0d63a7bce3f4d1d5ff1c2dd02b28d33e87f1fbfa815097fd4ae96",
+  "speaker_id": 1,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0081eb": {
+  "en": "Yeah... Have we ever|fought one that big before?",
+  "source_sha256": "e781b0282fcebdb665208dc6e38c7f0130b06541e7455b7bc7f27ac4fdcef683",
+  "speaker_id": 4,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00822a": {
+  "en": "Then...",
+  "source_sha256": "9aa13a1f4ffec31e751aeaf4e4031017666859ee2b9f91c5f46ccc4b6274c2f1",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00823b": {
+  "en": "If it took a sonic soldier that strong to guard this place,|there must be something really valuable hidden here, right?",
+  "source_sha256": "e24ad4abda94c0bde363775851536f100f6c15196c1a41d5cec9e197e93c1eb8",
+  "speaker_id": 2,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008294": {
+  "en": "There's a hollow just here...",
+  "source_sha256": "72d1f069d2a3ab0131a78844b4390a0b09c98c4f8f516782f3e40609c993ed5b",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0082af": {
+  "en": "Hmm?|There's a dent in this spot.",
+  "source_sha256": "976fed53f20a8e95098f8ee9f849505893a6773aa6b3d55bb498e82677d5ad8a",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0082ce": {
+  "en": "This dent...|Is it some sort of mechanism?",
+  "source_sha256": "73912c1950b6d0f41a5a3b4d1ddb1d1f1b50bf7fb5d82433961b545a00918867",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0082f1": {
+  "en": "It looks just like a frying pan|for making ball cakes.",
+  "source_sha256": "fa13024ac6d987999e6fe1acaa770ad81f6048c4d044d6461041784c726183a8",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008320": {
+  "en": "I used to eat those all the time back home...",
+  "source_sha256": "af71ae44a75ef128af01c357aeaf47b63f079f2adf96c9bdc14d8395ae5cfbd8",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00833b": {
+  "en": "Is this hollow meant to hold something?",
+  "source_sha256": "92d99f555331fe37dd13be81a6bb74c9976f372b851b2860d4d402590a6f1749",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008362": {
+  "en": "Something's fishy about this dent...",
+  "source_sha256": "7c9eb83604cd89fb1a9aada040e42c6aaa50fa2042a53c15d7fb44fccf6297b5",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008385": {
+  "en": "There's nothing left.",
+  "source_sha256": "91e43a28b2eb2a44329bcf26351083bb22ac78be3dd1e22a33345164f621adf2",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008396": {
+  "en": "It's not going to jump at us again, is it?",
+  "source_sha256": "154c6f8c1511bc9efc1eaf2fb3ead1d28a42877e21a3af1b5fdd35dc3c9d2033",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0083b9": {
+  "en": "Dungeons are full of|nasty tricks like that.",
+  "source_sha256": "41c0c93767aa7b9d1a2ef29d0aa648ba9e579c748a3a857da201ed7931d7ae18",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0083f4": {
+  "en": "The chest was a mimic!",
+  "source_sha256": "ea3459fd53f75b07cb31a332823e5cc5106a4423329ca8b6182c80f4c1fbbbdd",
+  "speaker_id": "4.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00840b": {
+  "en": "I'd like to check that crack.",
+  "source_sha256": "b462e1dda7deeea93ef9001612af7bb7a9de52d26684e5bc2ddd2d0eb1135763",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008424": {
+  "en": "How should I|go about checking it?",
+  "source_sha256": "400c662bf761345f61c3777c5949adad4c31c131a1681e9e6ac750d4cb83e681",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008443": {
+  "en": "Let's check it from the floor below.",
+  "source_sha256": "74e087c51d212b62c5b1bed74a83581bde590718a2207391acc2609868c0f40a",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00845a": {
+  "en": "That battle left its mark here too.",
+  "source_sha256": "d78ec6ee18f599debfa7536c20f99e1efbce7c91294e0a76e42aa5459b17b50a",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00847f": {
+  "en": "What terrible damage!",
+  "source_sha256": "17b772a51e80b58e48db3450d15f93d91610be1b8d129a943219ded58d988cbf",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008494": {
+  "en": "That's from the battle.",
+  "source_sha256": "9ee3e4c0c72d84310768e71c57ede7e56ef1603ae4aae2800e28c7d602835947",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0084a9": {
+  "en": "Let's check it when we get down there.",
+  "source_sha256": "7e853820639df55ef15bfb1063a1fa4ddbfe8786c47486c33d7cf7863ba734ad",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0084c4": {
+  "en": "Let's go down and have a look.",
+  "source_sha256": "8cd457648949ffd5ca924c9ccbde20e4b3ac7da26065fcaa4339b2395ba50704",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0084dd": {
+  "en": "We can't check it from here.",
+  "source_sha256": "b0d6aca0033847e21609306163fd6b635bf85c9306a3e0f88cec8bf751b4509c",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0084fa": {
+  "en": "What kind of battle could wreck a whole dungeon?",
+  "source_sha256": "021095b0612c0f88439f6e9501c3e8e9c25476c167a45e3f5862ff92216f469b",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00852d": {
+  "en": "That battle must have been|quite something.",
+  "source_sha256": "88739109fb373cfb324ad2904649d3465f0e6d534dc624ce1cbf2951b947de45",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00855c": {
+  "en": "A battle that could do this much damage to a dungeon...",
+  "source_sha256": "0974a67ca20017b4d77c41aa5a64c403ac516b0790ab32f7fa96a232ca31d0e0",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008587": {
+  "en": "Sheel was asleep here.|It doesn't look like much of a bed.",
+  "source_sha256": "cfa7807d1afa8954e05b9ee11fad2c053bcd0f6f1df0b7a5d348d4d0e48fbec1",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0085ca": {
+  "en": "So this is where Sheel was sleeping.|But why here...?",
+  "source_sha256": "bbddab0bb954889c2804244f535cb668f658ac6502688794855b64ebad6c4b97",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00860d": {
+  "en": "This is where Sheel was asleep.|How the hell did she get in?",
+  "source_sha256": "146a78f796df6196165896b8bdd945b29540461eec601991594e23013c37a0ab",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008652": {
+  "en": "There's a black stain...",
+  "source_sha256": "cd66022ad92b992db81a3cd8ce1f76d1821bfd09eb07005afea3edb3a5b1f8d3",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00866b": {
+  "en": "A black stain...|Is this from the Sealers...?|How awful.",
+  "source_sha256": "26e1c463183840ba136dbf2cdd0bf3ac13a0520fde2980e6f92746113aa2c74b",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0086a8": {
+  "en": "A black stain...|That's a very old bloodstain.",
+  "source_sha256": "4976c0df68e12863f5fee82e7ec17a54c3380c680af8b6d7f4d969cae08c6037",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0086d1": {
+  "en": "What's this pillar for...?",
+  "source_sha256": "c0fd71e057cc8182f31a3fba91f168c7d89729ef184d81ccd3c51140a5fc40de",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0086e8": {
+  "en": "What's this?",
+  "source_sha256": "3ba812a9bbf1819b45b3ffebb08824ee773f613c9d64cd1e8de56c929ba75461",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:0086f5": {
+  "en": "What's this?",
+  "source_sha256": "4190ec803c2535175f829ea6c5656f60e70f7fea25282503fca6b3ccc81cfefa",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008702": {
+  "en": "Oh!",
+  "source_sha256": "cc39a9cfd4eabbb3f99eb959cf28970449dbdf3c2d14fd77bc55f60923a64d3a",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008709": {
+  "en": "What?",
+  "source_sha256": "d8a451ff3552e1666b2cc4ac36810b0b3521e8a52e726cd696f85ead84b4eca7",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008710": {
+  "en": "Oh!",
+  "source_sha256": "a59d5fdd8fceeee651f854b3d094a9cb72cb8c42142bb93447bc6d4de65439c0",
+  "speaker_id": 0,
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008717": {
+  "en": "There's nothing left.",
+  "source_sha256": "bc6d47e2f5098993fab029d20c093f555dfdf7be626f2e7a54eb40312af28fc4",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:008728": {
+  "en": "That's everything.",
+  "source_sha256": "4f9f1bfc8b96b81e0ed0464081974004b7948673f2ad1da5430524a0543f6e55",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA0A.OVR:00873b": {
+  "en": "Nothing left, huh...",
+  "source_sha256": "8b6e53f151d10b3204270df6a1b02fd2b425cf16c469704170890ec70c75fdd3",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ }
+}

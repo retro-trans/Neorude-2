@@ -1,0 +1,20 @@
+Demo mode.|Cannot save.
+Overwrite|this save?
+Checking|card.|Do not remove|the card.
+Saving.|Do not remove|the card.
+Exit save|screen?
+Exit load|screen?
+No Neorude 2|save found.
+Slot 2 is full.|Swap cards or|use the card|manager to|free up one|block.
+Slot 1 is full.|Swap cards or|use the card|manager to|free up one|block.
+Card damaged.
+Format failed.
+Card not|formatted.|Format now?
+No card|inserted.
+  a file.
+Select
+Select
+Slot 2
+Slot 1
+Slots 1 and 2
+?

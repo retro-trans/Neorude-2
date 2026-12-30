@@ -1,0 +1,20 @@
+{
+ "BATTLE/EFFECTAT":{"27":"50 years ago..."},
+ "STARTUP": {
+  "35":"Next Page","70":"Back","89":"Prev","90":"Dungeon","92":"Options","96":"Acquired","103":"Battle Skills","140":"Next",
+  "154":"Aid","155":"Cover","156":"Guard","157":"Focus","171":"Magic","172":"Taunt","173":"Smash","174":"Steal","176":"Buff","182":"Rally","199":"PAUSED"
+ },
+ "DEMO/CARDVIEW":{"0":"No","1":"Yes"},
+ "DEMO/WORLDMAP":{
+  "5":"Blizzard Caves","8":"Floating Isle Temple","9":"Homes","12":"Tower of Chaos","13":"Market","14":"Square","15":"Tavern","16":"Airship Dock","17":"East Street","18":"West Street","19":"Smoke Mountain","20":"Homes","21":"Trick Mansion","22":"Sea of Blizzards","23":"Mine","27":"Alfau"
+ },
+ "MAINGAME/CONFIG":{
+  "0":"Prev. Icon","1":"Prev. Hero","2":"Use Skill","3":"Next Icon","4":"Next Hero","5":"Battle","7":"Cursor Accel.","8":"Inventory","9":"Switch Camera","10":"Pause","11":"OK","12":"Cursor Assist","13":"Cursor Type","14":"Cursor Speed","15":"Button Setup","16":"Exit",
+  "17":"Assign Confirm to a button\non your controller.",
+  "18":"Center the left stick.\nLeave it still and press\nany button to calibrate.",
+  "22":"R","23":"L","24":"Off","25":"Fast|Slow","34":"Type","35":"Queue Commands","36":"Commands","37":"Custom","44":"Open Window","45":"Window Style","48":"Special","49":"Flip Icon","50":"Attack","51":"Flee","52":"Guard","53":"Camera Right","54":"Camera Left","55":"Std.",
+  "56":"Calibrate the stick range.\nRotate the left stick fully once,\nthen press any button.",
+  "57":"Assign Open Window\nor Inventory to a button\non your controller.",
+  "58":"Stick range too small.","59":"Start to cancel"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "fps":15,
+ "NR2OP":[
+ [0,53,"That dungeon's got to be a good one!"],
+ [403,429,"Come on in."],
+ [491,497,"Three adventurers..."],
+ [497,534,"Three adventurers...\nShe's waking up!"],
+ [534,613,"Three adventurers meet a sleeping girl."],
+ [658,683,"Who... are you?"],
+ [683,752,"And so a new adventure began..."],
+ [752,781,"And so a new adventure began...\nWho...? Me...?"],
+ [803,852,"I'm... Sheel."]
+ ],
+ "NR2ED":[
+ [22,123,"And time went by..."],
+ [153,187,"No, more like..."],
+ [187,220,"Something... older?"],
+ [220,273,"Right. Something a little more understated."],
+ [273,318,"I see... How about this one?"],
+ [339,384,"Does it have the maker's mark?"],
+ [397,445,"It does. Here it is... There!"],
+ [471,522,"Welco... Oh!"],
+ [537,567,"Huh..."],
+ [567,603,"So this is your shop."],
+ [613,684,"Hey, keeping up with your work?"],
+ [688,714,"Yeah..."],
+ [768,850,"I guess I should say... Welcome home, everyone."]
+ ],
+ "TECNO":[]
+}

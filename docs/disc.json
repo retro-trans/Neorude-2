@@ -1,0 +1,446 @@
+{
+ "/BATTLE/BATLEDAT.BIN": [
+  254360,
+  31457280
+ ],
+ "/BATTLE/BATTLE01.PAC": [
+  4629,
+  148200
+ ],
+ "/BATTLE/BATTLE02.PAC": [
+  4702,
+  198796
+ ],
+ "/BATTLE/BATTLE03.PAC": [
+  4800,
+  157356
+ ],
+ "/BATTLE/BATTLE04.PAC": [
+  4877,
+  165416
+ ],
+ "/BATTLE/BATTLE05.PAC": [
+  4958,
+  196244
+ ],
+ "/BATTLE/BATTLE06.PAC": [
+  5054,
+  206156
+ ],
+ "/BATTLE/BATTLE07.PAC": [
+  5155,
+  213952
+ ],
+ "/BATTLE/BATTLEB0.PAC": [
+  5260,
+  49988
+ ],
+ "/BATTLE/BATTLEB1.PAC": [
+  5285,
+  94500
+ ],
+ "/BATTLE/BATTLEB2.PAC": [
+  5332,
+  137716
+ ],
+ "/BATTLE/BATTLEB3.PAC": [
+  5400,
+  100212
+ ],
+ "/BATTLE/BATTLEB4.PAC": [
+  5449,
+  107808
+ ],
+ "/BATTLE/BATTLEB5.PAC": [
+  5502,
+  127664
+ ],
+ "/BATTLE/BATTLEB6.PAC": [
+  5565,
+  106408
+ ],
+ "/BATTLE/BATTLEB7.PAC": [
+  5617,
+  140620
+ ],
+ "/BATTLE/BATTLEB8.PAC": [
+  5686,
+  89780
+ ],
+ "/BATTLE/BTLSOUND.PAC": [
+  5730,
+  255456
+ ],
+ "/BATTLE/EFFECT.PAC": [
+  5855,
+  151836
+ ],
+ "/BATTLE/EFFECTAT.PAC": [
+  5930,
+  297936
+ ],
+ "/BATTLE/EFFECTBS.PAC": [
+  6076,
+  160936
+ ],
+ "/DEMO/CARDVIEW.PAC": [
+  24,
+  66684
+ ],
+ "/DEMO/WORLDMAP.PAC": [
+  57,
+  282304
+ ],
+ "/ENDING/ENDING.DAT": [
+  2743,
+  471230
+ ],
+ "/ENDING/T_LOGO.PAC": [
+  2974,
+  14024
+ ],
+ "/MAINGAME/AREA0A.PAC": [
+  196,
+  280448
+ ],
+ "/MAINGAME/AREA1A.PAC": [
+  333,
+  284292
+ ],
+ "/MAINGAME/AREA1B.PAC": [
+  472,
+  217888
+ ],
+ "/MAINGAME/AREA1C.PAC": [
+  579,
+  321836
+ ],
+ "/MAINGAME/AREA1D.PAC": [
+  737,
+  216392
+ ],
+ "/MAINGAME/AREA1E.PAC": [
+  843,
+  319928
+ ],
+ "/MAINGAME/AREA2A.PAC": [
+  1000,
+  245932
+ ],
+ "/MAINGAME/AREA3A.PAC": [
+  1121,
+  285256
+ ],
+ "/MAINGAME/AREA3B.PAC": [
+  1261,
+  261688
+ ],
+ "/MAINGAME/AREA3C.PAC": [
+  1389,
+  158736
+ ],
+ "/MAINGAME/AREA4A.PAC": [
+  1467,
+  203696
+ ],
+ "/MAINGAME/AREA4B.PAC": [
+  1567,
+  89604
+ ],
+ "/MAINGAME/AREA4C.PAC": [
+  1611,
+  132192
+ ],
+ "/MAINGAME/AREA5A.PAC": [
+  1676,
+  226164
+ ],
+ "/MAINGAME/AREA5B.PAC": [
+  1787,
+  203688
+ ],
+ "/MAINGAME/AREA6A.PAC": [
+  1887,
+  183244
+ ],
+ "/MAINGAME/AREA6B.PAC": [
+  1977,
+  210260
+ ],
+ "/MAINGAME/AREA6C.PAC": [
+  2080,
+  110928
+ ],
+ "/MAINGAME/AREA6D.PAC": [
+  2135,
+  83136
+ ],
+ "/MAINGAME/AREA6E.PAC": [
+  2176,
+  55608
+ ],
+ "/MAINGAME/AREA6F.PAC": [
+  2204,
+  217488
+ ],
+ "/MAINGAME/AREA7A.PAC": [
+  2311,
+  155480
+ ],
+ "/MAINGAME/AREA7B.PAC": [
+  2387,
+  126928
+ ],
+ "/MAINGAME/CONFIG.PAC": [
+  2449,
+  23984
+ ],
+ "/MAINGAME/GAMEBASE.PAC": [
+  2461,
+  108960
+ ],
+ "/MAINGAME/MAPDATA.BIN": [
+  269720,
+  78643200
+ ],
+ "/MEMORY/A1EM9P_0.PAC": [
+  2516,
+  37616
+ ],
+ "/MEMORY/A1EM9P_1.PAC": [
+  2535,
+  28624
+ ],
+ "/MEMORY/A6M4PIC.PAC": [
+  2549,
+  30620
+ ],
+ "/MEMORY/MEMORY.PAC": [
+  2564,
+  35180
+ ],
+ "/MEMORY/MEMORY1.PAC": [
+  2582,
+  38484
+ ],
+ "/MEMORY/MEMORY2.PAC": [
+  2601,
+  37464
+ ],
+ "/MEMORY/MEMORY3.PAC": [
+  2620,
+  38584
+ ],
+ "/MEMORY/MEMORY4.PAC": [
+  2639,
+  43892
+ ],
+ "/MEMORY/MEMORY5.PAC": [
+  2661,
+  33804
+ ],
+ "/MEMORY/MEMORY6.PAC": [
+  2678,
+  29380
+ ],
+ "/MEMORY/MEMORY7.PAC": [
+  2693,
+  35764
+ ],
+ "/MEMORY/MEMORY8.PAC": [
+  2711,
+  27892
+ ],
+ "/MEMORY/RIMFIRE.PAC": [
+  2725,
+  33152
+ ],
+ "/OVR/AREA0A.OVR": [
+  2982,
+  92240
+ ],
+ "/OVR/AREA0B.OVR": [
+  3028,
+  36300
+ ],
+ "/OVR/AREA1A.OVR": [
+  3046,
+  67300
+ ],
+ "/OVR/AREA1B.OVR": [
+  3079,
+  79528
+ ],
+ "/OVR/AREA1C.OVR": [
+  3118,
+  92312
+ ],
+ "/OVR/AREA1D.OVR": [
+  3164,
+  69324
+ ],
+ "/OVR/AREA1E.OVR": [
+  3198,
+  96852
+ ],
+ "/OVR/AREA2A.OVR": [
+  3246,
+  145908
+ ],
+ "/OVR/AREA2B.OVR": [
+  3318,
+  36656
+ ],
+ "/OVR/AREA3A.OVR": [
+  3336,
+  91732
+ ],
+ "/OVR/AREA3B.OVR": [
+  3381,
+  73056
+ ],
+ "/OVR/AREA4A.OVR": [
+  3417,
+  113756
+ ],
+ "/OVR/AREA4B.OVR": [
+  3473,
+  65136
+ ],
+ "/OVR/AREA5A.OVR": [
+  3505,
+  68020
+ ],
+ "/OVR/AREA5B.OVR": [
+  3539,
+  70780
+ ],
+ "/OVR/AREA6.OVR": [
+  3574,
+  259316
+ ],
+ "/OVR/AREA7A.OVR": [
+  3701,
+  67148
+ ],
+ "/OVR/AREA7B.OVR": [
+  3734,
+  55032
+ ],
+ "/OVR/AREA8A.OVR": [
+  3761,
+  25400
+ ],
+ "/OVR/AREA8B.OVR": [
+  3774,
+  25400
+ ],
+ "/OVR/ATBATTLE.OVR": [
+  3787,
+  71476
+ ],
+ "/OVR/BATTLE.OVR": [
+  3822,
+  356340
+ ],
+ "/OVR/DEMO.OVR": [
+  3996,
+  38176
+ ],
+ "/OVR/ENDING.OVR": [
+  4015,
+  10536
+ ],
+ "/OVR/MOVIE.OVR": [
+  4021,
+  358460
+ ],
+ "/OVR/SCENE.OVR": [
+  4197,
+  48684
+ ],
+ "/SCENE/NR2SC1.PAC": [
+  4222,
+  75040
+ ],
+ "/SCENE/NR2SC23.PAC": [
+  4259,
+  148312
+ ],
+ "/SCENE/SCN_34.PAC": [
+  4332,
+  113292
+ ],
+ "/SCENE/SCN_36.PAC": [
+  4388,
+  85656
+ ],
+ "/SCENE/SCN_42.PAC": [
+  4430,
+  144656
+ ],
+ "/SCENE/SCN_64.PAC": [
+  4501,
+  190212
+ ],
+ "/SLPS_011.12": [
+  6155,
+  616448
+ ],
+ "/STARTUP.PAC": [
+  6456,
+  271364
+ ],
+ "/STR/NR2ED.STR": [
+  6591,
+  21628928
+ ],
+ "/STR/NR2OP.STR": [
+  17152,
+  18022400
+ ],
+ "/STR/TECNO.STR": [
+  25952,
+  2193408
+ ],
+ "/SYSTEM.CNF": [
+  6589,
+  69
+ ],
+ "/TITLE/TITLE2.PAC": [
+  4595,
+  66160
+ ],
+ "/XDM/BGM1.XDM": [
+  27024,
+  2637824
+ ],
+ "/XDM/BGM2.XDM": [
+  28312,
+  70369280
+ ],
+ "/XDM/BGM3.XDM": [
+  62672,
+  40992768
+ ],
+ "/XDM/BGM4.XDM": [
+  82688,
+  66732032
+ ],
+ "/XDM/BGM5.XDM": [
+  115272,
+  66043904
+ ],
+ "/XDM/BGM6.XDM": [
+  147520,
+  74874880
+ ],
+ "/XDM/BGM7.XDM": [
+  184080,
+  107003904
+ ],
+ "/XDM/SCENE1.XDM": [
+  236328,
+  36929536
+ ]
+}

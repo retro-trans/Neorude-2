@@ -1,0 +1,186 @@
+{
+ "build": "0.3.5",
+ "areas": {
+  "AREA0A": {
+   "identified": 264,
+   "english": 264,
+   "installed": 264,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA0B": {
+   "identified": 0,
+   "english": 0,
+   "installed": 0,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA1A": {
+   "identified": 93,
+   "english": 93,
+   "installed": 93,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA1B": {
+   "identified": 148,
+   "english": 148,
+   "installed": 148,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA1C": {
+   "identified": 135,
+   "english": 135,
+   "installed": 135,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA1D": {
+   "identified": 65,
+   "english": 65,
+   "installed": 65,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA1E": {
+   "identified": 198,
+   "english": 198,
+   "installed": 198,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA2A": {
+   "identified": 395,
+   "english": 395,
+   "installed": 395,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA2B": {
+   "identified": 0,
+   "english": 0,
+   "installed": 0,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA3A": {
+   "identified": 169,
+   "english": 169,
+   "installed": 169,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA3B": {
+   "identified": 113,
+   "english": 113,
+   "installed": 113,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA4A": {
+   "identified": 197,
+   "english": 197,
+   "installed": 197,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA4B": {
+   "identified": 82,
+   "english": 82,
+   "installed": 82,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA5A": {
+   "identified": 21,
+   "english": 21,
+   "installed": 21,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA5B": {
+   "identified": 27,
+   "english": 27,
+   "installed": 27,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA6": {
+   "identified": 1880,
+   "english": 1880,
+   "installed": 1880,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA7A": {
+   "identified": 238,
+   "english": 238,
+   "installed": 238,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA7B": {
+   "identified": 0,
+   "english": 0,
+   "installed": 0,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA8A": {
+   "identified": 0,
+   "english": 0,
+   "installed": 0,
+   "pending": [],
+   "unclassified": []
+  },
+  "AREA8B": {
+   "identified": 0,
+   "english": 0,
+   "installed": 0,
+   "pending": [],
+   "unclassified": []
+  }
+ },
+ "assets": {
+  "card": 20,
+  "inventory_slots": 97,
+  "inventory_strings": 344,
+  "inventory_pointers": 7760,
+  "books": {
+   "rimfire": 50,
+   "legend1": 6,
+   "legend2": 5,
+   "chaos": 11,
+   "awakening": 3,
+   "error": 1,
+   "memory1": 3,
+   "memory2": 2,
+   "memory3": 3,
+   "memory4": 2,
+   "calling": 10,
+   "memory5": 2,
+   "memory6": 2,
+   "memory7": 3,
+   "memory8": 4
+  },
+  "field": 34,
+  "shared": 146,
+  "system": 57,
+  "timed_scene_lines": 59,
+  "sample_choices": 6,
+  "textures": {
+   "/BATTLE/EFFECTAT.PAC": 1,
+   "/STARTUP.PAC": 19,
+   "/DEMO/CARDVIEW.PAC": 2,
+   "/DEMO/WORLDMAP.PAC": 16,
+   "/MAINGAME/CONFIG.PAC": 40
+  },
+  "subtitles": {
+   "NR2OP": 9,
+   "NR2ED": 13
+  },
+  "installed_alternates": 464,
+  "unlinked_sources": 464
+ }
+}

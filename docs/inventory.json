@@ -1,0 +1,682 @@
+{
+ "/BATTLE/BATLEDAT.BIN": {
+  "lba": 254360,
+  "size": 31457280,
+  "status": "unresolved assets"
+ },
+ "/BATTLE/BATTLE01.PAC": {
+  "lba": 4629,
+  "size": 148200,
+  "status": "unresolved assets",
+  "entries": 380
+ },
+ "/BATTLE/BATTLE02.PAC": {
+  "lba": 4702,
+  "size": 198796,
+  "status": "unresolved assets",
+  "entries": 444
+ },
+ "/BATTLE/BATTLE03.PAC": {
+  "lba": 4800,
+  "size": 157356,
+  "status": "unresolved assets",
+  "entries": 411
+ },
+ "/BATTLE/BATTLE04.PAC": {
+  "lba": 4877,
+  "size": 165416,
+  "status": "unresolved assets",
+  "entries": 417
+ },
+ "/BATTLE/BATTLE05.PAC": {
+  "lba": 4958,
+  "size": 196244,
+  "status": "unresolved assets",
+  "entries": 416
+ },
+ "/BATTLE/BATTLE06.PAC": {
+  "lba": 5054,
+  "size": 206156,
+  "status": "unresolved assets",
+  "entries": 478
+ },
+ "/BATTLE/BATTLE07.PAC": {
+  "lba": 5155,
+  "size": 213952,
+  "status": "unresolved assets",
+  "entries": 467
+ },
+ "/BATTLE/BATTLEB0.PAC": {
+  "lba": 5260,
+  "size": 49988,
+  "status": "unresolved assets",
+  "entries": 74
+ },
+ "/BATTLE/BATTLEB1.PAC": {
+  "lba": 5285,
+  "size": 94500,
+  "status": "unresolved assets",
+  "entries": 265
+ },
+ "/BATTLE/BATTLEB2.PAC": {
+  "lba": 5332,
+  "size": 137716,
+  "status": "unresolved assets",
+  "entries": 300
+ },
+ "/BATTLE/BATTLEB3.PAC": {
+  "lba": 5400,
+  "size": 100212,
+  "status": "unresolved assets",
+  "entries": 279
+ },
+ "/BATTLE/BATTLEB4.PAC": {
+  "lba": 5449,
+  "size": 107808,
+  "status": "unresolved assets",
+  "entries": 277
+ },
+ "/BATTLE/BATTLEB5.PAC": {
+  "lba": 5502,
+  "size": 127664,
+  "status": "unresolved assets",
+  "entries": 284
+ },
+ "/BATTLE/BATTLEB6.PAC": {
+  "lba": 5565,
+  "size": 106408,
+  "status": "unresolved assets",
+  "entries": 259
+ },
+ "/BATTLE/BATTLEB7.PAC": {
+  "lba": 5617,
+  "size": 140620,
+  "status": "unresolved assets",
+  "entries": 350
+ },
+ "/BATTLE/BATTLEB8.PAC": {
+  "lba": 5686,
+  "size": 89780,
+  "status": "unresolved assets",
+  "entries": 132
+ },
+ "/BATTLE/BTLSOUND.PAC": {
+  "lba": 5730,
+  "size": 255456,
+  "status": "unresolved assets",
+  "entries": 2
+ },
+ "/BATTLE/EFFECT.PAC": {
+  "lba": 5855,
+  "size": 151836,
+  "status": "unresolved assets",
+  "entries": 327
+ },
+ "/BATTLE/EFFECTAT.PAC": {
+  "lba": 5930,
+  "size": 297936,
+  "status": "unresolved assets",
+  "entries": 70
+ },
+ "/BATTLE/EFFECTBS.PAC": {
+  "lba": 6076,
+  "size": 160936,
+  "status": "unresolved assets",
+  "entries": 338
+ },
+ "/DEMO/CARDVIEW.PAC": {
+  "lba": 24,
+  "size": 66684,
+  "status": "unresolved assets",
+  "entries": 13
+ },
+ "/DEMO/WORLDMAP.PAC": {
+  "lba": 57,
+  "size": 282304,
+  "status": "unresolved assets",
+  "entries": 120
+ },
+ "/ENDING/ENDING.DAT": {
+  "lba": 2743,
+  "size": 471230,
+  "status": "unresolved assets"
+ },
+ "/ENDING/T_LOGO.PAC": {
+  "lba": 2974,
+  "size": 14024,
+  "status": "unresolved assets",
+  "entries": 3
+ },
+ "/MAINGAME/AREA0A.PAC": {
+  "lba": 196,
+  "size": 280448,
+  "status": "unresolved assets",
+  "entries": 278
+ },
+ "/MAINGAME/AREA1A.PAC": {
+  "lba": 333,
+  "size": 284292,
+  "status": "unresolved assets",
+  "entries": 266
+ },
+ "/MAINGAME/AREA1B.PAC": {
+  "lba": 472,
+  "size": 217888,
+  "status": "unresolved assets",
+  "entries": 199
+ },
+ "/MAINGAME/AREA1C.PAC": {
+  "lba": 579,
+  "size": 321836,
+  "status": "unresolved assets",
+  "entries": 335
+ },
+ "/MAINGAME/AREA1D.PAC": {
+  "lba": 737,
+  "size": 216392,
+  "status": "unresolved assets",
+  "entries": 188
+ },
+ "/MAINGAME/AREA1E.PAC": {
+  "lba": 843,
+  "size": 319928,
+  "status": "unresolved assets",
+  "entries": 338
+ },
+ "/MAINGAME/AREA2A.PAC": {
+  "lba": 1000,
+  "size": 245932,
+  "status": "unresolved assets",
+  "entries": 378
+ },
+ "/MAINGAME/AREA3A.PAC": {
+  "lba": 1121,
+  "size": 285256,
+  "status": "unresolved assets",
+  "entries": 292
+ },
+ "/MAINGAME/AREA3B.PAC": {
+  "lba": 1261,
+  "size": 261688,
+  "status": "unresolved assets",
+  "entries": 265
+ },
+ "/MAINGAME/AREA3C.PAC": {
+  "lba": 1389,
+  "size": 158736,
+  "status": "unresolved assets",
+  "entries": 145
+ },
+ "/MAINGAME/AREA4A.PAC": {
+  "lba": 1467,
+  "size": 203696,
+  "status": "unresolved assets",
+  "entries": 241
+ },
+ "/MAINGAME/AREA4B.PAC": {
+  "lba": 1567,
+  "size": 89604,
+  "status": "unresolved assets",
+  "entries": 124
+ },
+ "/MAINGAME/AREA4C.PAC": {
+  "lba": 1611,
+  "size": 132192,
+  "status": "unresolved assets",
+  "entries": 79
+ },
+ "/MAINGAME/AREA5A.PAC": {
+  "lba": 1676,
+  "size": 226164,
+  "status": "unresolved assets",
+  "entries": 201
+ },
+ "/MAINGAME/AREA5B.PAC": {
+  "lba": 1787,
+  "size": 203688,
+  "status": "unresolved assets",
+  "entries": 185
+ },
+ "/MAINGAME/AREA6A.PAC": {
+  "lba": 1887,
+  "size": 183244,
+  "status": "unresolved assets",
+  "entries": 273
+ },
+ "/MAINGAME/AREA6B.PAC": {
+  "lba": 1977,
+  "size": 210260,
+  "status": "unresolved assets",
+  "entries": 281
+ },
+ "/MAINGAME/AREA6C.PAC": {
+  "lba": 2080,
+  "size": 110928,
+  "status": "unresolved assets",
+  "entries": 169
+ },
+ "/MAINGAME/AREA6D.PAC": {
+  "lba": 2135,
+  "size": 83136,
+  "status": "unresolved assets",
+  "entries": 132
+ },
+ "/MAINGAME/AREA6E.PAC": {
+  "lba": 2176,
+  "size": 55608,
+  "status": "unresolved assets",
+  "entries": 48
+ },
+ "/MAINGAME/AREA6F.PAC": {
+  "lba": 2204,
+  "size": 217488,
+  "status": "unresolved assets",
+  "entries": 364
+ },
+ "/MAINGAME/AREA7A.PAC": {
+  "lba": 2311,
+  "size": 155480,
+  "status": "unresolved assets",
+  "entries": 192
+ },
+ "/MAINGAME/AREA7B.PAC": {
+  "lba": 2387,
+  "size": 126928,
+  "status": "unresolved assets",
+  "entries": 100
+ },
+ "/MAINGAME/CONFIG.PAC": {
+  "lba": 2449,
+  "size": 23984,
+  "status": "unresolved assets",
+  "entries": 60
+ },
+ "/MAINGAME/GAMEBASE.PAC": {
+  "lba": 2461,
+  "size": 108960,
+  "status": "unresolved assets",
+  "entries": 160
+ },
+ "/MAINGAME/MAPDATA.BIN": {
+  "lba": 269720,
+  "size": 78643200,
+  "status": "unresolved assets"
+ },
+ "/MEMORY/A1EM9P_0.PAC": {
+  "lba": 2516,
+  "size": 37616,
+  "status": "unresolved assets",
+  "entries": 4
+ },
+ "/MEMORY/A1EM9P_1.PAC": {
+  "lba": 2535,
+  "size": 28624,
+  "status": "unresolved assets",
+  "entries": 4
+ },
+ "/MEMORY/A6M4PIC.PAC": {
+  "lba": 2549,
+  "size": 30620,
+  "status": "unresolved assets",
+  "entries": 17
+ },
+ "/MEMORY/MEMORY.PAC": {
+  "lba": 2564,
+  "size": 35180,
+  "status": "unresolved assets",
+  "entries": 1
+ },
+ "/MEMORY/MEMORY1.PAC": {
+  "lba": 2582,
+  "size": 38484,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY2.PAC": {
+  "lba": 2601,
+  "size": 37464,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY3.PAC": {
+  "lba": 2620,
+  "size": 38584,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY4.PAC": {
+  "lba": 2639,
+  "size": 43892,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY5.PAC": {
+  "lba": 2661,
+  "size": 33804,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY6.PAC": {
+  "lba": 2678,
+  "size": 29380,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY7.PAC": {
+  "lba": 2693,
+  "size": 35764,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/MEMORY8.PAC": {
+  "lba": 2711,
+  "size": 27892,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/MEMORY/RIMFIRE.PAC": {
+  "lba": 2725,
+  "size": 33152,
+  "status": "unresolved assets",
+  "entries": 16
+ },
+ "/OVR/AREA0A.OVR": {
+  "lba": 2982,
+  "size": 92240,
+  "event": 118,
+  "total": 720,
+  "mixed_runs": 697
+ },
+ "/OVR/AREA0B.OVR": {
+  "lba": 3028,
+  "size": 36300,
+  "event": 0,
+  "total": 344,
+  "mixed_runs": 335
+ },
+ "/OVR/AREA1A.OVR": {
+  "lba": 3046,
+  "size": 67300,
+  "event": 93,
+  "total": 459,
+  "mixed_runs": 443
+ },
+ "/OVR/AREA1B.OVR": {
+  "lba": 3079,
+  "size": 79528,
+  "event": 126,
+  "total": 496,
+  "mixed_runs": 477
+ },
+ "/OVR/AREA1C.OVR": {
+  "lba": 3118,
+  "size": 92312,
+  "event": 122,
+  "total": 479,
+  "mixed_runs": 461
+ },
+ "/OVR/AREA1D.OVR": {
+  "lba": 3164,
+  "size": 69324,
+  "event": 50,
+  "total": 418,
+  "mixed_runs": 403
+ },
+ "/OVR/AREA1E.OVR": {
+  "lba": 3198,
+  "size": 96852,
+  "event": 165,
+  "total": 552,
+  "mixed_runs": 536
+ },
+ "/OVR/AREA2A.OVR": {
+  "lba": 3246,
+  "size": 145908,
+  "event": 200,
+  "total": 777,
+  "mixed_runs": 748
+ },
+ "/OVR/AREA2B.OVR": {
+  "lba": 3318,
+  "size": 36656,
+  "event": 0,
+  "total": 344,
+  "mixed_runs": 335
+ },
+ "/OVR/AREA3A.OVR": {
+  "lba": 3336,
+  "size": 91732,
+  "event": 133,
+  "total": 518,
+  "mixed_runs": 503
+ },
+ "/OVR/AREA3B.OVR": {
+  "lba": 3381,
+  "size": 73056,
+  "event": 86,
+  "total": 457,
+  "mixed_runs": 445
+ },
+ "/OVR/AREA4A.OVR": {
+  "lba": 3417,
+  "size": 113756,
+  "event": 138,
+  "total": 549,
+  "mixed_runs": 527
+ },
+ "/OVR/AREA4B.OVR": {
+  "lba": 3473,
+  "size": 65136,
+  "event": 46,
+  "total": 464,
+  "mixed_runs": 448
+ },
+ "/OVR/AREA5A.OVR": {
+  "lba": 3505,
+  "size": 68020,
+  "event": 21,
+  "total": 370,
+  "mixed_runs": 361
+ },
+ "/OVR/AREA5B.OVR": {
+  "lba": 3539,
+  "size": 70780,
+  "event": 27,
+  "total": 382,
+  "mixed_runs": 373
+ },
+ "/OVR/AREA6.OVR": {
+  "lba": 3574,
+  "size": 259316,
+  "event": 592,
+  "total": 2243,
+  "mixed_runs": 2138
+ },
+ "/OVR/AREA7A.OVR": {
+  "lba": 3701,
+  "size": 67148,
+  "event": 170,
+  "total": 582,
+  "mixed_runs": 561
+ },
+ "/OVR/AREA7B.OVR": {
+  "lba": 3734,
+  "size": 55032,
+  "event": 0,
+  "total": 581,
+  "mixed_runs": 561
+ },
+ "/OVR/AREA8A.OVR": {
+  "lba": 3761,
+  "size": 25400,
+  "event": 0,
+  "total": 343,
+  "mixed_runs": 334
+ },
+ "/OVR/AREA8B.OVR": {
+  "lba": 3774,
+  "size": 25400,
+  "event": 0,
+  "total": 343,
+  "mixed_runs": 334
+ },
+ "/OVR/ATBATTLE.OVR": {
+  "lba": 3787,
+  "size": 71476,
+  "event": 0,
+  "total": 23,
+  "mixed_runs": 21
+ },
+ "/OVR/BATTLE.OVR": {
+  "lba": 3822,
+  "size": 356340,
+  "event": 0,
+  "total": 54,
+  "mixed_runs": 29
+ },
+ "/OVR/DEMO.OVR": {
+  "lba": 3996,
+  "size": 38176,
+  "event": 0,
+  "total": 33,
+  "mixed_runs": 30
+ },
+ "/OVR/ENDING.OVR": {
+  "lba": 4015,
+  "size": 10536,
+  "event": 0,
+  "total": 1,
+  "mixed_runs": 0
+ },
+ "/OVR/MOVIE.OVR": {
+  "lba": 4021,
+  "size": 358460,
+  "event": 0,
+  "total": 3,
+  "mixed_runs": 0
+ },
+ "/OVR/SCENE.OVR": {
+  "lba": 4197,
+  "size": 48684,
+  "event": 0,
+  "total": 7,
+  "mixed_runs": 3
+ },
+ "/SCENE/NR2SC1.PAC": {
+  "lba": 4222,
+  "size": 75040,
+  "status": "unresolved assets",
+  "entries": 2
+ },
+ "/SCENE/NR2SC23.PAC": {
+  "lba": 4259,
+  "size": 148312,
+  "status": "unresolved assets",
+  "entries": 2
+ },
+ "/SCENE/SCN_34.PAC": {
+  "lba": 4332,
+  "size": 113292,
+  "status": "unresolved assets",
+  "entries": 153
+ },
+ "/SCENE/SCN_36.PAC": {
+  "lba": 4388,
+  "size": 85656,
+  "status": "unresolved assets",
+  "entries": 123
+ },
+ "/SCENE/SCN_42.PAC": {
+  "lba": 4430,
+  "size": 144656,
+  "status": "unresolved assets",
+  "entries": 228
+ },
+ "/SCENE/SCN_64.PAC": {
+  "lba": 4501,
+  "size": 190212,
+  "status": "unresolved assets",
+  "entries": 246
+ },
+ "/SLPS_011.12": {
+  "lba": 6155,
+  "size": 616448,
+  "event": 0,
+  "total": 202,
+  "mixed_runs": 173
+ },
+ "/STARTUP.PAC": {
+  "lba": 6456,
+  "size": 271364,
+  "status": "unresolved assets",
+  "entries": 259
+ },
+ "/STR/NR2ED.STR": {
+  "lba": 6591,
+  "size": 21628928,
+  "status": "unreviewed stream"
+ },
+ "/STR/NR2OP.STR": {
+  "lba": 17152,
+  "size": 18022400,
+  "status": "unreviewed stream"
+ },
+ "/STR/TECNO.STR": {
+  "lba": 25952,
+  "size": 2193408,
+  "status": "unreviewed stream"
+ },
+ "/SYSTEM.CNF": {
+  "lba": 6589,
+  "size": 69,
+  "event": 0,
+  "total": 0,
+  "mixed_runs": 0
+ },
+ "/TITLE/TITLE2.PAC": {
+  "lba": 4595,
+  "size": 66160,
+  "status": "unresolved assets",
+  "entries": 37
+ },
+ "/XDM/BGM1.XDM": {
+  "lba": 27024,
+  "size": 2637824,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM2.XDM": {
+  "lba": 28312,
+  "size": 70369280,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM3.XDM": {
+  "lba": 62672,
+  "size": 40992768,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM4.XDM": {
+  "lba": 82688,
+  "size": 66732032,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM5.XDM": {
+  "lba": 115272,
+  "size": 66043904,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM6.XDM": {
+  "lba": 147520,
+  "size": 74874880,
+  "status": "unreviewed stream"
+ },
+ "/XDM/BGM7.XDM": {
+  "lba": 184080,
+  "size": 107003904,
+  "status": "unreviewed stream"
+ },
+ "/XDM/SCENE1.XDM": {
+  "lba": 236328,
+  "size": 36929536,
+  "status": "unreviewed stream"
+ }
+}

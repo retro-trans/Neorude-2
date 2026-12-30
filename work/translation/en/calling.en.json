@@ -1,0 +1,52 @@
+{
+ "calling.00": {
+  "en": "I can hear it...",
+  "source_sha256": "b2ed409a068543e5b264eb12c73ae5e916bad99e6d75fc02f19659ed7b7ae524",
+  "status": "draft"
+ },
+ "calling.01": {
+  "en": "Far away... I can hear a voice...",
+  "source_sha256": "000cbd3ed9a073ea08c11697895dd0411f01f7db7c698e29845a803d290203aa",
+  "status": "draft"
+ },
+ "calling.02": {
+  "en": "Who could it be...?",
+  "source_sha256": "6d24b652f7daac7283f5837bc0bbef2920f62e2f17440c0b2145f390ae472156",
+  "status": "draft"
+ },
+ "calling.03": {
+  "en": "It's calling someone...",
+  "source_sha256": "c15cfb8c8c9a185fbfd11bbc0bea8da00dadc31483bde3189b693844b00b7b01",
+  "status": "draft"
+ },
+ "calling.04": {
+  "en": "Who's it calling...?",
+  "source_sha256": "8bac16b22aba1f5a7713d5fca7bb9f3ab89efb1fc5c0f9dcd9302520ef575c9a",
+  "status": "draft"
+ },
+ "calling.05": {
+  "en": "Til...||Who's it calling...?",
+  "source_sha256": "388dacec447fa0aa44c959dfa364a59de70885764a5c931beb8676c11a0a65e4",
+  "status": "draft"
+ },
+ "calling.06": {
+  "en": "Everyone...|||Aria...||Rufrain...",
+  "source_sha256": "1cf1a2910a43386d8c3d3ea23dbacf78fab9a9b7d7688981a6f66b9898b87a6a",
+  "status": "draft"
+ },
+ "calling.07": {
+  "en": "Is it me...?",
+  "source_sha256": "beef0cddab903cdbaeb3a515d9fe79e82b077b1ad7db8da1dc3d024955a98a8d",
+  "status": "draft"
+ },
+ "calling.08": {
+  "en": "Is it calling me...?",
+  "source_sha256": "7a2bd741580f78592d26c009fc3b59d6fbfa015a62998c2884b02dd198d6e87f",
+  "status": "draft"
+ },
+ "calling.09": {
+  "en": "Me...",
+  "source_sha256": "1e1c3a259be3c68133767c62a37bf0e5f39372a0459616575bf66b04cd33451b",
+  "status": "draft"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "AREA5B.OVR:006db2": {
+  "en": "It's a monster.|Wow... Someone took it down in practically one blow.",
+  "source_sha256": "d1cf715b1cab1844a20320e67ab41e5b6ac07035a7e47df9474b1217266afdee",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006de7": {
+  "en": "Did Ragnarok do this?",
+  "source_sha256": "46b96c21df31c337725b2414aed38cf6f289154d486598864af5cb3ce558a371",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006e08": {
+  "en": "Even though the beast is dead,|I can still feel its tremendous power.",
+  "source_sha256": "b5ffb6410c6ea465cbc5ddafa282212dcfe9203ec44486bd75621d13606f00eb",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006e37": {
+  "en": "He took out a beast that strong in one blow...|Ragnarok's more of a monster than I thought.",
+  "source_sha256": "25adff5b51aa639b44fc3f64e7abeaf1bfc115dc61730bebd33b8895685b59e6",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006e7a": {
+  "en": "There's only one wound on this thing.",
+  "source_sha256": "8f2938aeb8a82c45fb6dc796c9f702792bf7c79a2846ebf44d0cbf35a3bacc65",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006e9b": {
+  "en": "One hit was all it took...?|Damn that bastard Ragnarok!",
+  "source_sha256": "239b42b384d50efbb9e83fe71da7afc01019207c1d01e97c4d09e4836dcd9611",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006ed6": {
+  "en": "There's another dead monster here.",
+  "source_sha256": "418dfcfb7cd30897a0a6ccd92fc9d28f7c34809960cab194186cb32e71c32367",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006ef1": {
+  "en": "Oh, I get it! There aren't any monsters|in this passage because|Ragnarok killed them all first.",
+  "source_sha256": "1b37fec61e0c837c2f055dd2eed32dcafcf4973b0863499fefcb4e5f418a4389",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006f4e": {
+  "en": "Another monster's been killed here.",
+  "source_sha256": "d190e0b44499a7eceb60ff8bcca57129aeb6f903d73529aee913b233ceeb0dc3",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006f6b": {
+  "en": "I wonder if Ragnarok|killed all the monsters|along this route.",
+  "source_sha256": "c0074464c5af492ec7251cc23f0161309609eecaafafaa289edf3c6a2fd896d8",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006fb0": {
+  "en": "Did that bastard Ragnarok|kill this one too...?",
+  "source_sha256": "fad082151650c6eed822a85a8383039ec4df76b8b597e6d4057bd879677e5fca",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:006fdd": {
+  "en": "So if we follow the path with no monsters,|we'll be on Ragnarok's trail.",
+  "source_sha256": "002801bcede2463a01ab91322ef67abd14f89520ec63ccf8aeda8f8412c3ad47",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007796": {
+  "en": "Here! I can sense a battle|just up ahead!",
+  "source_sha256": "04ffa4b833e30bcb228ded31ed2ecbf23709ea2b459a468016454232bd0913ad",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:0077bf": {
+  "en": "We've finally caught up with you,|Ragnarok... and Sheel.",
+  "source_sha256": "70fd06fde1b7a6378bd0f895190acbb43bd62a2eb55836e22454993e4ce10c22",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:0077f4": {
+  "en": "Hold on, Sheel...|I'm coming!",
+  "source_sha256": "98993b8a3c95856b16904fcd0848c7575a0bbc8a0903015f14e88048cdaed02f",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:0079e2": {
+  "en": "Oh...|This door's purple.",
+  "source_sha256": "fed71a4e9f737366bb391092ff6de6beaf56f220a33c606f22980dc2d42525da",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:0079ff": {
+  "en": "A purple door?|I don't sense any magic.",
+  "source_sha256": "bd6ccdf9e74c12fadaa665abfa80ce67a14608e2ff6b29b6e89f89529e525666",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007a22": {
+  "en": "A purple door, huh...|There's no mechanism|on the door itself.",
+  "source_sha256": "f346f4988cf06957bcac8c8049fe5b9359d432d4a0d6c9b1073b0b8073cc904e",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007a5b": {
+  "en": "Oh, the door's open!",
+  "source_sha256": "db0ba4d5c0fe3a6095ca22a9956ad716332b2704f50db44f96f12eb028059c89",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007a70": {
+  "en": "That lever we found|must've opened the door.",
+  "source_sha256": "89679e928e472ddba098c6e4c5bd3c67b174d018c38e842273db46e6081144dc",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007a99": {
+  "en": "Aha...|So that lever|controls this door.",
+  "source_sha256": "3390559f19536e5097afb687e110afe4d5f48f53f7e8b95eed8b0ea46d9e61cd",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007ad0": {
+  "en": "Huh?|Doesn't this door open?",
+  "source_sha256": "df05a31b3e590bb497e4609459ebfb2a6d79139a5cfeb5a4e07876776e0d940f",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007af3": {
+  "en": "Odd. It won't open.|Is that how it's meant to work?",
+  "source_sha256": "12de48722fdc142b352001e7b4add99118836aca01961ac2ef7e07f721abfe7a",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007b28": {
+  "en": "Hmm... I bet|we have to solve some puzzle|before it'll open.",
+  "source_sha256": "ce8f0f20c393293d6e2a194a311d0ecf5f6221dd8476e6f2d224478351bb2435",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007b6d": {
+  "en": "It's a green door.",
+  "source_sha256": "128111cb42cec06fa13a6349e3ad8aea7695d02a09607186ee8e74ae44c19373",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007b7c": {
+  "en": "A green door.|I don't sense any magic here.",
+  "source_sha256": "28b7d2fe142c48a380aceca37fafda8b0ca46974dac05277674729831e19aa2f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5B.OVR:007ba1": {
+  "en": "A green door, huh...|I don't see a mechanism here.",
+  "source_sha256": "a0a7a9a8914d5341994f13e6e09971091a28a62d044d8d184760fe14db85f884",
+  "speaker_id": 4,
+  "status": "draft"
+ }
+}

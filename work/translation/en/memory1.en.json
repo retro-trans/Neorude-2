@@ -1,0 +1,17 @@
+{
+ "memory1.00": {
+  "en": "%\"Hellooo!\"||\"...Who are you?\"||\"Uh, um...|My name's Freemel.|Nice to meet you, Sheel!\"||\"You're floating...\"",
+  "source_sha256": "af845e9086c5f3cb7fab5d898a3fea340fa4cdc22ad838af5ed1f313eac95fb2",
+  "status": "draft"
+ },
+ "memory1.01": {
+  "en": "\"Whoa, hey!|Not there...\"||\"...Why do you float?\"||\"D-don't touch meeee...\"|",
+  "source_sha256": "eb68d5ea04e5688d65efd30ce69d1eb3614dd076b15918d7b3721a3eba87a6ec",
+  "status": "draft"
+ },
+ "memory1.02": {
+  "en": "#",
+  "source_sha256": "220f02cfd45c48fdb3ced756e465318f54ce0cce068e0a9b29e8cfd6191c9fb0",
+  "status": "draft"
+ }
+}

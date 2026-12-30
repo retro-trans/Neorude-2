@@ -1,0 +1,17 @@
+{
+ "memory3.00": {
+  "en": "%\"Hello...\"||\"Woof!\"||\"...Woof?\"||\"Woof woof!\"||\"...\"",
+  "source_sha256": "15ffae4f834b7ae3967a980be0c12135d494999d2f12c3c9158ac782e3aef34e",
+  "status": "draft"
+ },
+ "memory3.01": {
+  "en": "\"...So soft.\"||\"Whiiine...\"|",
+  "source_sha256": "db922ecdbc7f08987e6d53fb843d65f0b3fd4ca3f34f08c104fe8375f6562223",
+  "status": "draft"
+ },
+ "memory3.02": {
+  "en": "#",
+  "source_sha256": "220f02cfd45c48fdb3ced756e465318f54ce0cce068e0a9b29e8cfd6191c9fb0",
+  "status": "draft"
+ }
+}

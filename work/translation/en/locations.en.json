@@ -1,0 +1,62 @@
+{
+ "DEMO.OVR:0003ec": {
+  "en": "Freemel",
+  "source_sha256": "e0855ac4cdbebc40f50428440dc1841ae0a5e50cba569c64e6dded3bba538ee1",
+  "status": "draft"
+ },
+ "DEMO.OVR:000400": {
+  "en": "Town",
+  "source_sha256": "ed7c419c7a403b13274519330ecf82f1ff49f03f05e7e6f8240a58dbb373a24c",
+  "status": "draft"
+ },
+ "DEMO.OVR:000408": {
+  "en": "Abyss Fort",
+  "source_sha256": "66da48052510d98fd7433ad2a8584358c50780b5d68cae23c6452ca5f084d90b",
+  "status": "draft"
+ },
+ "DEMO.OVR:000414": {
+  "en": "Blizzard Caves",
+  "source_sha256": "b214d05b5e986f0d4f8cd471ca7506c965ba24e194b51dd51c8048820e0dee86",
+  "status": "draft"
+ },
+ "DEMO.OVR:00042c": {
+  "en": "Sea of Blizzards",
+  "source_sha256": "054eb28c00495bca83ce4a3539f5490dd99d2d537f5c6cf2fa505a5150bf01f3",
+  "status": "draft"
+ },
+ "DEMO.OVR:000438": {
+  "en": "Volcano",
+  "source_sha256": "a6ff8fe2142556a308a93ac7db817d28444de0eb4b9c4ea3ecf80899c5867d85",
+  "status": "draft"
+ },
+ "DEMO.OVR:000448": {
+  "en": "Trick Mansion",
+  "source_sha256": "5fc1a76905fdfdca0ffb5dfc4dff20ce44efbbc040aa523bae0b0dd8a7d813f1",
+  "status": "draft"
+ },
+ "DEMO.OVR:000458": {
+  "en": "Upper Tower",
+  "source_sha256": "6ab335f7c52793e16f0f02b168f6c1ad11ad1019be21d83129bdc7f44d846883",
+  "status": "draft"
+ },
+ "DEMO.OVR:00046c": {
+  "en": "Lower Tower",
+  "source_sha256": "0b401e59feded124dc3902e2687df340b6c15b91f2bc73f54bae33dc2a814412",
+  "status": "draft"
+ },
+ "DEMO.OVR:000480": {
+  "en": "Isle Temple",
+  "source_sha256": "312a6f55a67bb135912f8bcee73a32aafcc46516932d62f712f74de1c5c02ac8",
+  "status": "draft"
+ },
+ "DEMO.OVR:00048c": {
+  "en": "Demo over.||Full game due|Nov. 20!",
+  "source_sha256": "6d5870e2beb3fecbc2be4d0d40bb56138be4f1d3d0c5c0c4ee52843d3c882075",
+  "status": "draft"
+ },
+ "DEMO.OVR:009430": {
+  "en": "No save data.",
+  "source_sha256": "36b6f94631cf4cd55264571ebee28dc7f858e370dee793d34ffbb1f80754afc0",
+  "status": "draft"
+ }
+}

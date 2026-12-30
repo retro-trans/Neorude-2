@@ -1,0 +1,1942 @@
+{
+ "000.0": {
+  "en": "Axe",
+  "source_sha256": "23c1ae827ff6f7cfa11ebb12df4e2bbd39c299b23371bc50ddea8068c30a04c9",
+  "status": "draft"
+ },
+ "000.1": {
+  "en": "A nice heavy axe! This'll give my Sky Cleaver a boost.",
+  "source_sha256": "7c76f9a0cd8fb1b3ba2f97bfcb0015f13932821e28d8970bef72fa1b553b3a4a",
+  "status": "draft"
+ },
+ "000.2": {
+  "en": "What a nasty axe. All brute force. How barbaric!",
+  "source_sha256": "bb6c8ce8903efafe868f4deb2cc5fa1bb84673db0abe41cbef8005f838d2a6b5",
+  "status": "draft"
+ },
+ "000.3": {
+  "en": "Ugh, this thing weighs a ton. I'd throw my shoulder out swinging it.",
+  "source_sha256": "29e7cda9ee959b3f8ecd5cef2e52e177b1111a238457542289ceac1238d466ae",
+  "status": "draft"
+ },
+ "001.0": {
+  "en": "Rapier",
+  "source_sha256": "eed6b0e2390b4625a5bf8551190a6cd5441fcdfc4f60904775e015519b0ab52b",
+  "status": "draft"
+ },
+ "001.1": {
+  "en": "So slim and sharp... Perfect for Blazing Sword!",
+  "source_sha256": "ebda445a70c6f64a1028f7378410fdb12b2c10301e75690652668f8cf73b728c",
+  "status": "draft"
+ },
+ "001.2": {
+  "en": "My, what a light sword. Even I could wield it.",
+  "source_sha256": "958b84a98bc4498d8669ab85e082f9d9375c81fb927583704c71b6c876b55a28",
+  "status": "draft"
+ },
+ "001.3": {
+  "en": "Like a giant needle. Good for stabbing and not much else.",
+  "source_sha256": "635f6a35fd4bd3e3b1a803d4d8f35bca38e852d01d4c61c005c8bd2a5ad8452c",
+  "status": "draft"
+ },
+ "002.0": {
+  "en": "Katana",
+  "source_sha256": "e4ac209baa6ce6949fc8b1a82cbf9c25e8d5803a6d3a8cd633a59f434cf2316f",
+  "status": "draft"
+ },
+ "002.1": {
+  "en": "What a beautiful blade... Oh! I got lost admiring it.",
+  "source_sha256": "4b976419344dd59c6c2d2e2025c089b65f912146c0b2b66da954b0a84cc6f3d4",
+  "status": "draft"
+ },
+ "002.2": {
+  "en": "An Eastern weapon, I think. It looks razor sharp.",
+  "source_sha256": "f88f28a231855b8dd15a3ee67462d443c7080239136e493e6272dba6487c3cb1",
+  "status": "draft"
+ },
+ "002.3": {
+  "en": "An Eastern Samurai Saber! That'll fetch a good price.",
+  "source_sha256": "1f65a0631e4df7ccfe68a00dc3dd28a7f0541e678d1bca56f6f17755fc7aa8b8",
+  "status": "draft"
+ },
+ "003.0": {
+  "en": "Saber",
+  "source_sha256": "19ea0bd7d5c1d8276a6058dff00ee8e0be6c065e0bb26fa3053e5ae4db7134d1",
+  "status": "draft"
+ },
+ "003.1": {
+  "en": "This blade's bent. I wonder what that's for?",
+  "source_sha256": "2fbd2beb07bbc75547ef8bb26286a137547b806a9e4220b64b6f08d177d07a20",
+  "status": "draft"
+ },
+ "003.2": {
+  "en": "I saw people dancing with these in a book. A sword for dancing?",
+  "source_sha256": "3def1007e5abef91ba9509277f56ab8ae197feb1ecc2b53b97f3b2d11523831b",
+  "status": "draft"
+ },
+ "003.3": {
+  "en": "Southern sky pirates love these. Short and curved for fighting below deck.",
+  "source_sha256": "34934440e01f70ba57d69a44f0f85d980b1b04e8a4f1282028d038aa856d70df",
+  "status": "draft"
+ },
+ "004.0": {
+  "en": "Thunder Sword",
+  "source_sha256": "60ea2f8401b6fc4e584f3f94d60f30e70ce434177e7bdffd176731ed0d1ce4a1",
+  "status": "draft"
+ },
+ "004.1": {
+  "en": "I feel such power... Strange. My strength's coming back!",
+  "source_sha256": "073bb1cea8b51050e99eed7677eecaa137b03ea76ed416f2cfa4c6f60528535f",
+  "status": "draft"
+ },
+ "004.2": {
+  "en": "Magic... Lightning spirits, to be precise. What is this sword?",
+  "source_sha256": "d2e0bf99bc5dbfb9829571b10529cd5ecf6ba87b4d4310969132aa870fcba015",
+  "status": "draft"
+ },
+ "004.3": {
+  "en": "Now that's a good-looking sword. Too good for Til!",
+  "source_sha256": "4a174ab7d66a46498571a32713116ce8b54b5e980bdf5498c1048d27d262bf00",
+  "status": "draft"
+ },
+ "005.0": {
+  "en": "Master Medal 1",
+  "source_sha256": "53e924ed8c3ccd759590eda7660ee80b2b09e9cca8bc93da972585c84aac39e7",
+  "status": "draft"
+ },
+ "005.1": {
+  "en": "Hey! The secret of Sky Cleaver is on the back! Hmm... I see.",
+  "source_sha256": "66bc66c20f50791a3d87bc75987e788fa648f17c6ddc6c480fb8b5ea6c78b745",
+  "status": "draft"
+ },
+ "005.2": {
+  "en": "A medal? There's something about a secret technique on the back.",
+  "source_sha256": "65980388ea0bde58f8d5e708efd1e06290b1a883f29bcc779b2503ce364d8aeb",
+  "status": "draft"
+ },
+ "005.3": {
+  "en": "Sky Cleaver. \"Rise lightly as a bird from water. Swoop like a fierce hawk.\"",
+  "source_sha256": "844b5ef6eb3788837112fb0c6a79b3c96cc66752f8cd4d9aab55ac42ccc9ff90",
+  "status": "draft"
+ },
+ "006.0": {
+  "en": "Master Medal 2",
+  "source_sha256": "e17e54dd7d9ca04e9edd903670ab6578b01a5d62160e144941b5ba57c946daf4",
+  "status": "draft"
+ },
+ "006.1": {
+  "en": "The secret of Blazing Sword is on the back. Uh-huh... I see!",
+  "source_sha256": "f8bb6f4a4c3b17ab31fb9517ef3e0e232eeb9920a4ccdd03921d603356c79d33",
+  "status": "draft"
+ },
+ "006.2": {
+  "en": "How tacky. That M makes it look like a toy.",
+  "source_sha256": "1c95669c5284891b472a3cb486304ad75fbc809e0499e4ba91f41f66ab0ac73c",
+  "status": "draft"
+ },
+ "006.3": {
+  "en": "Blazing Sword. \"Just thrust, thrust, thrust!\" That's it?!",
+  "source_sha256": "4c6c45bc1f7e135165e4f96cf7d860af2a4b4235fef119dcca2e4752bc830765",
+  "status": "draft"
+ },
+ "007.0": {
+  "en": "Master Medal 3",
+  "source_sha256": "95e583e8c263b572a0eac2e1ebcddc4a33a3bbd84b7cb224901fab85c3f00ab7",
+  "status": "draft"
+ },
+ "007.1": {
+  "en": "The secret on the back of this medal... It's for Vacuum Slash.",
+  "source_sha256": "71183a6e3d669e63bdf9819c8795b6d42e574fa14f7be43ce510ead3586a1484",
+  "status": "draft"
+ },
+ "007.2": {
+  "en": "What a garish color! Do these come in all sorts of shades?",
+  "source_sha256": "844a81dc9f3aad046c21c0fc76bb7dd5a1773317417bc471bdf7eda4602bcea3",
+  "status": "draft"
+ },
+ "007.3": {
+  "en": "Vacuum Slash. \"Cut the air so keenly it forms a blade to fell distant foes.\"",
+  "source_sha256": "ce660f98e2a4c065e7b12c0f9634d78767ea79cdfea69aed48e9c07e25b512cc",
+  "status": "draft"
+ },
+ "008.0": {
+  "en": "Master Medal 4",
+  "source_sha256": "077f10a517e6819fe1d61f04c2ea208f2d6890395cea04e54efa0984e07f3b21",
+  "status": "draft"
+ },
+ "008.1": {
+  "en": "The secret of Blade Dance! Let's see... Oh, so that's how!",
+  "source_sha256": "db7ffbb7970a42fd3ed0dd89cee9bf93fd5fa0b0a47230494f2ea36cbe4f45e7",
+  "status": "draft"
+ },
+ "008.2": {
+  "en": "I get that it's a secret technique. But why write it on a medal?",
+  "source_sha256": "0e7eb29e85131665abe71e6b442b0a08c33c6bea48e0c6398d25e12832f4149b",
+  "status": "draft"
+ },
+ "008.3": {
+  "en": "Blade Dance. \"Focus your spirit. Hew foes limb from limb at godlike speed.\"",
+  "source_sha256": "a093545d39b1487b7cf12003ffe00330e085cdc316a2d6ff20bdd3f8faeb914f",
+  "status": "draft"
+ },
+ "009.0": {
+  "en": "Master Medal 5",
+  "source_sha256": "8d10b8b4f89e918eb29af865a4a48fa66590e44cbfbe92e0f9fc21dbf3306bad",
+  "status": "draft"
+ },
+ "009.1": {
+  "en": "The secret of True Thunderblade is on the back. I see, I see...",
+  "source_sha256": "517734c6a975bd5ea2d7d2964e280cf3fa059ce71c8b4c472c1a29e3f818be82",
+  "status": "draft"
+ },
+ "009.2": {
+  "en": "It looks cheap... A sword school might pay good money for it, though.",
+  "source_sha256": "9877df6065990543d9bf334ef7e0c9739ad41bcd9a2441b418dd7abd77fe4576",
+  "status": "draft"
+ },
+ "009.3": {
+  "en": "\"Raise the sword! Call sky gods and earth dragons! Smite all with thunder!\"",
+  "source_sha256": "dabde93b4301f43b4feab27ed9cbdf883385510a3391a255a57f2ebc19ec1bb9",
+  "status": "draft"
+ },
+ "010.0": {
+  "en": "Ring",
+  "source_sha256": "29dfe983b6711a59bc4ed53f36d50cd7539d0053b3062a4a15eed040e3025ed4",
+  "status": "draft"
+ },
+ "010.1": {
+  "en": "Pretty big for a ring. Looks sturdy, too.",
+  "source_sha256": "b99ec7939542c8ad06a1c1f8866f4ba0987428a23970010607e51d2d715583b0",
+  "status": "draft"
+ },
+ "010.2": {
+  "en": "Cute... but it's a man's ring. Much too big for me.",
+  "source_sha256": "9240294a9ef36f3c60a397d6a8abb8e0dd3f523c56788f31b190d3f5c0a0d87b",
+  "status": "draft"
+ },
+ "010.3": {
+  "en": "Hey, I like this! I can feel the power welling up!",
+  "source_sha256": "8ba08e989af760344ed3cf567f317e7ef86c308aec4d9163614cffa2dbb1bee4",
+  "status": "draft"
+ },
+ "011.0": {
+  "en": "Bangle",
+  "source_sha256": "d4651f3a9c8dde1e71dab64109a4fceab738a58e3e29fd1d75a277c094ae618c",
+  "status": "draft"
+ },
+ "011.1": {
+  "en": "That's a big bracelet. Is it for battle?",
+  "source_sha256": "9922c86eff11679acc0245b4521866dc89e77dcedce7e8848cbd5f5bf9d3a0f8",
+  "status": "draft"
+ },
+ "011.2": {
+  "en": "All this lovely detail on a battle bracelet? What a waste...",
+  "source_sha256": "87538bd3a102bdc457cb8d2ba8f46acc3d8083ec514541844a5588362d5cd6ce",
+  "status": "draft"
+ },
+ "011.3": {
+  "en": "Fits me like a glove! And the fancy work's pretty slick too.",
+  "source_sha256": "2e8179c12fa8bd4c6e2d6b080ebd3b672078cddc37ca099b15fb75f3da43bb0f",
+  "status": "draft"
+ },
+ "012.0": {
+  "en": "Greaves",
+  "source_sha256": "2168bb53a461692764e1f5d3953947c331b137f47c0d5580d2ea0d80aad7d925",
+  "status": "draft"
+ },
+ "012.1": {
+  "en": "I'd like a good sturdy pair of these myself.",
+  "source_sha256": "51601b1cf64fdbe3c3574e7ac022909da130da268c7f44a213b8c6f78e677a90",
+  "status": "draft"
+ },
+ "012.2": {
+  "en": "Shin guards? No thanks. They're hardly cute.",
+  "source_sha256": "c8e571558b989ee49b86deb508f2fd6cc801d7bc82307beab0ec76922512a7d5",
+  "status": "draft"
+ },
+ "012.3": {
+  "en": "Heh. My roundhouse kick just got a whole lot stronger!",
+  "source_sha256": "44413c0b89ffdb6e53230e867890300c311268915f628220a54d74e9881fb752",
+  "status": "draft"
+ },
+ "013.0": {
+  "en": "Clothes",
+  "source_sha256": "990f3c59083c47b34d5d82da5b5c3f4c3cbf56c84ad447577bb42cc4d325d7e6",
+  "status": "draft"
+ },
+ "013.1": {
+  "en": "Easy to move in, I bet. I like my clothes a bit thicker, though.",
+  "source_sha256": "8aec903c8b9cb77e71e95dd57d65a15bc30679ab6d96cd4caa2e27948881324f",
+  "status": "draft"
+ },
+ "013.2": {
+  "en": "The fabric's awfully thin... Underwear, perhaps?",
+  "source_sha256": "b4ee10858eca8ac927e64d813bc97bc7b4098e0c130cd4a1516ff59093083d95",
+  "status": "draft"
+ },
+ "013.3": {
+  "en": "A martial arts outfit! Fits nice and snug, easy to move in.",
+  "source_sha256": "c6162006027383ebe2c6315854c7c2ffe509bd8e98f9ab417597b75cc56d41c0",
+  "status": "draft"
+ },
+ "014.0": {
+  "en": "Gloves",
+  "source_sha256": "1a799114df281aded63e176283fad70e5b503c9d36d8a9850b9a211a7830d379",
+  "status": "draft"
+ },
+ "014.1": {
+  "en": "These plates get in the way. I like my own gloves better.",
+  "source_sha256": "5b1137849cd9abab3fbcda7b6222724a90066d4ac1e68dca3ee9c001e72166a4",
+  "status": "draft"
+ },
+ "014.2": {
+  "en": "No use to a mage. I'd sell them, but Rufrain seems to use them.",
+  "source_sha256": "656521f2c3df17815ee2ec1190500881e83b173ee3ccf71ec157c0c57731ee3f",
+  "status": "draft"
+ },
+ "014.3": {
+  "en": "Steel knuckle guards! Now I can really let 'em have it!",
+  "source_sha256": "c7dcd1252b42547cc6f79d3873be5cf727b91e80129c2a1f379772f46d8f3f9a",
+  "status": "draft"
+ },
+ "015.0": {
+  "en": "Secret Scroll 1",
+  "source_sha256": "236c27cacd6346fe640f7721dd22b4777524c54e9892d3ad4daca863b2b72ac9",
+  "status": "draft"
+ },
+ "015.1": {
+  "en": "An Eastern scroll. There's writing inside... I can't read a word.",
+  "source_sha256": "40d40ac8df4e5c15b7c419f257ad407c501b68dac2ffe717fd37a9817d11a205",
+  "status": "draft"
+ },
+ "015.2": {
+  "en": "So this jumble is Eastern writing. I wonder what it says?",
+  "source_sha256": "a7f36f6ac7e94c02cb5a977c4e26d8b52eea01cb58306251dc6ef406c165fbb3",
+  "status": "draft"
+ },
+ "015.3": {
+  "en": "The Tiger Smash scroll! Heh, time to sharpen my technique.",
+  "source_sha256": "5d5fcfb4085757943b72b64b24dc08738bcb5d68cec57c0e806496b68bd1ddbe",
+  "status": "draft"
+ },
+ "016.0": {
+  "en": "Secret Scroll 2",
+  "source_sha256": "74db55bae9c56b69e6bea99fccf36bd48feef6c2257d6f65a102952f77a4c116",
+  "status": "draft"
+ },
+ "016.1": {
+  "en": "A scroll? It's full of Eastern writing that looks like pictures.",
+  "source_sha256": "afd7e25b141be9dd50fbb7a5891ec52541f9d553e948b0c0eae2ec6de94b883d",
+  "status": "draft"
+ },
+ "016.2": {
+  "en": "Rufrain got terribly excited over this. A dirty scroll, perhaps?",
+  "source_sha256": "2b8ba8841adbe6273aede2272488c81a492b885321fd19e9c160306b62b0d796",
+  "status": "draft"
+ },
+ "016.3": {
+  "en": "The legendary Shock Wave scroll! Never thought I'd get my hands on it.",
+  "source_sha256": "fcdc801a656a5c1cc6ad22005cf258abedd1a38ed428e3bc82c1a9c00e22ea9a",
+  "status": "draft"
+ },
+ "017.0": {
+  "en": "Secret Scroll 3",
+  "source_sha256": "0d2a262af2bb608ebc457edee5788d9f13f056c08bfb42f8d5af62a89e8ef5c8",
+  "status": "draft"
+ },
+ "017.1": {
+  "en": "Rufrain treasures this scroll. Wonder what it says... Can't read it.",
+  "source_sha256": "7b3c9e8ea0ee1fe04a02142949ab3d30798695de09b969ebd4d49210d78f9912",
+  "status": "draft"
+ },
+ "017.2": {
+  "en": "Rufrain takes such care of this ragged old scroll. Is it that special?",
+  "source_sha256": "5f9ef69c30207371313306b7d10dbea0c0e81aae2ecb5b741b9839ba4c2f8d1f",
+  "status": "draft"
+ },
+ "017.3": {
+  "en": "An Eastern martial arts scroll... It's the Sky Kick manual.",
+  "source_sha256": "0dfac6a7c73a59d10cd27b45e39322a7a19587b6c650500d2de497c15b83601b",
+  "status": "draft"
+ },
+ "018.0": {
+  "en": "Secret Scroll 4",
+  "source_sha256": "f0953c92ece73b56babe0e04187dfae7a7c02671793ede0e2494acd6826d9452",
+  "status": "draft"
+ },
+ "018.1": {
+  "en": "Rufrain practices with this in secret every night. He works hard!",
+  "source_sha256": "b7feff2af2d2f61725c3efaedb4ddf3e8764f4c42224e213328dba3fe04db058",
+  "status": "draft"
+ },
+ "018.2": {
+  "en": "Rufrain loves this one. Practice all you like, but keep it down at night!",
+  "source_sha256": "8a33ee0050ad1390535aabd778d6a68f9c61bece870ec90641943c85d2ef116e",
+  "status": "draft"
+ },
+ "018.3": {
+  "en": "The Radiant Flurry scroll. That's one tricky move. This'll help.",
+  "source_sha256": "887acba91b7b34813ed3be87e5868b7ecbed4314d8344b3de67d1b3fe75109cd",
+  "status": "draft"
+ },
+ "019.0": {
+  "en": "Secret Scroll 5",
+  "source_sha256": "d73b1e3200e274562f1f2d0ce7bfa0819c732eab26020191b3113d495044a6cc",
+  "status": "draft"
+ },
+ "019.1": {
+  "en": "An Eastern martial arts scroll, I hear. Is it really that rare?",
+  "source_sha256": "6a7961c35ae19c4b87ef5e6c270c6d7ee8ea5fb842f13d59d3cf9bfd6f94879d",
+  "status": "draft"
+ },
+ "019.2": {
+  "en": "How much would it sell for? Judging by Rufrain, it must be rare.",
+  "source_sha256": "8775dc40cae622341563f7ce25e0a046772ff99ff8aee65e0fe0a9f2a55994fc",
+  "status": "draft"
+ },
+ "019.3": {
+  "en": "The ultimate scroll, Battle Seal! And it's mine?! Must be fate.",
+  "source_sha256": "e42456c72230fb339dee5cad6d14008a47a5055e1fd0289e3cb87c63aed0952d",
+  "status": "draft"
+ },
+ "020.0": {
+  "en": "Snow Crystal",
+  "source_sha256": "95d3e6d41de38e06c82130e54b6266df35f245428b437d3a7f568b9a33e774a6",
+  "status": "draft"
+ },
+ "020.1": {
+  "en": "Whoa! It's crackling! Is it magic?",
+  "source_sha256": "6555e8fcdd79a6a40729652cd7c4532d5f1c4d4916f9a74c37e55a2ce6ac4858",
+  "status": "draft"
+ },
+ "020.2": {
+  "en": "I sense lightning spirits... Could this be a Thunder Crystal?",
+  "source_sha256": "e94a55a429a65a008083886756efa2ed3975543307d23ec449d67e3d2f59ce17",
+  "status": "draft"
+ },
+ "020.3": {
+  "en": "It tingles when I touch it. Some kind of nerve poison in there?",
+  "source_sha256": "151fbb77d97268fed55845503681c546b418fc3e5a544254691e50f993adbfe4",
+  "status": "draft"
+ },
+ "021.0": {
+  "en": "Fire Crystal",
+  "source_sha256": "5a0730cd966d2995d04506da18e95e15dd8f8bd47753969234c00d72184e0d0b",
+  "status": "draft"
+ },
+ "021.1": {
+  "en": "This stone's warm. It'd make a nice hand warmer in winter.",
+  "source_sha256": "a98156dde64e79563600dc2e17a948ec234ea6f9cc9611578cb100217cf2d230",
+  "status": "draft"
+ },
+ "021.2": {
+  "en": "A Fire Crystal to boost the power of fire spirits! I've always wanted one.♪",
+  "source_sha256": "0004f1a72ba32d12d6dfa35bd3c4d98589774bd00003c3b22efb40e5a1e98a13",
+  "status": "draft"
+ },
+ "021.3": {
+  "en": "Well, that's new. There's a fire burning inside the stone.",
+  "source_sha256": "c42faf3077f0f70fa1633a51322ed0687191365e9c631c92d56fbdc3c06837c0",
+  "status": "draft"
+ },
+ "022.0": {
+  "en": "Ice Crystal",
+  "source_sha256": "423778fb5e2abb115b9983479c92d9a3117047bceb8b2f6621899a088beeeeca",
+  "status": "draft"
+ },
+ "022.1": {
+  "en": "Brr! Is it ice? It doesn't melt at all when I touch it.",
+  "source_sha256": "58af54d80240df06e83265fe731f39d628aaa28428e5400dffdaa92c9122c7d8",
+  "status": "draft"
+ },
+ "022.2": {
+  "en": "An Ice Crystal. It'll make my ice spells more powerful.",
+  "source_sha256": "8dfc3734475423d5b205d1f6f76213631cb20c5ee8c54c06e2f56edc1c8cb05f",
+  "status": "draft"
+ },
+ "022.3": {
+  "en": "Ice... Nope. I'll never figure out this magic stuff.",
+  "source_sha256": "8a29b9a0fab9653db72c5eb328a1d1f161af41dde753f25005dde6ccc7015581",
+  "status": "draft"
+ },
+ "023.0": {
+  "en": "Magic Crystal",
+  "source_sha256": "2e68d8d9a654b4722ab54e154bc524ba657b3fb66cb16eb133054cfb37d40c15",
+  "status": "draft"
+ },
+ "023.1": {
+  "en": "Aria was so happy about this. What is it?",
+  "source_sha256": "e8fa4f75049c19673bcf688b74e13eaad914509020ebc8d84677377d46593a7d",
+  "status": "draft"
+ },
+ "023.2": {
+  "en": "Amazing... I'm brimming with magic! My Magic Missile will be much stronger.",
+  "source_sha256": "22cc0240edfab0918a011e14034cd5e250715e1697b5fde012e2b9aeeef9fb84",
+  "status": "draft"
+ },
+ "023.3": {
+  "en": "The stone's covered inside with tiny magic circles. What the heck?",
+  "source_sha256": "de51904cb903044842f74284fe6bf1a769702f043a336a47e00a40899088906b",
+  "status": "draft"
+ },
+ "024.0": {
+  "en": "Time Charm",
+  "source_sha256": "59089506149b041e6915d81cb226212a0aaca9753ce31b83657c9b12b1d3e766",
+  "status": "draft"
+ },
+ "024.1": {
+  "en": "Just a scrap of paper, but Aria says you need it to summon a beast.",
+  "source_sha256": "a13e3f2653e53376c1586ce42e86f93315bd8cee13b41a850310ba81715c7a59",
+  "status": "draft"
+ },
+ "024.2": {
+  "en": "Im's charm. The One Who Plays with Time is handy but tricky to summon.",
+  "source_sha256": "70a1c4235505541b826571370aa1fe1c98b0fdb97b293aae0cd393cb3035c555",
+  "status": "draft"
+ },
+ "024.3": {
+  "en": "Calls that kid Im. Seems you can't just do it whenever you want.",
+  "source_sha256": "84a23fba4ec6e9d85a7223d111f687124bef044a8ad528c691cda8887b87e725",
+  "status": "draft"
+ },
+ "025.0": {
+  "en": "War Charm",
+  "source_sha256": "a09a08357ab95acdc5f4d0dc0d0e67d3d43e1dd8e0494247294e2c61bfada250",
+  "status": "draft"
+ },
+ "025.1": {
+  "en": "This calls the little swordsman with the huge sword.",
+  "source_sha256": "ed345a80f558c9183d2406bbbe6c246f56c8a0d830a6b6ef409ba1e10f7b6dc8",
+  "status": "draft"
+ },
+ "025.2": {
+  "en": "Selid, Noble of the Blade. He looks like a doll, but the sword is his real body.",
+  "source_sha256": "1639c4ab89b2929495ded6caa553661b8b98126674e44efd4fe4a1e4e9bf5adc",
+  "status": "draft"
+ },
+ "025.3": {
+  "en": "Calls that runt lugging the giant sword around.",
+  "source_sha256": "7127c805ea6a05c5b12536b019f0e7ce022cd8979a5d7741dd2adcd024e3b6fc",
+  "status": "draft"
+ },
+ "026.0": {
+  "en": "Fire Charm",
+  "source_sha256": "caf493b242841fb5c4884072001cdee9bda60a6437b9030494c3a83ba2517a2e",
+  "status": "draft"
+ },
+ "026.1": {
+  "en": "This charm's full of magic runes. The summoning spell, maybe?",
+  "source_sha256": "75dee593e92f49692948f4924a109de48a55827c922bec35a659b67b31766b29",
+  "status": "draft"
+ },
+ "026.2": {
+  "en": "Faltu, Dragon of the Inferno. Fire spirits are hard to control. Careful now.",
+  "source_sha256": "81adbafa2ae6726e9ed082402cbb6728596ad012ad29c4e4896412396e3f3cad",
+  "status": "draft"
+ },
+ "026.3": {
+  "en": "One slip of paper can summon a beast? Magic's really something.",
+  "source_sha256": "130db51fd373f5806b6fe922a75b73de8b0d7b79c33ba780b7cdf99844002f0c",
+  "status": "draft"
+ },
+ "027.0": {
+  "en": "Ice Charm",
+  "source_sha256": "304b58a758771f711a4d12eaccf345945074ff20ab3ee328388757655cf0fe38",
+  "status": "draft"
+ },
+ "027.1": {
+  "en": "Is there a monster in this paper? Shake, shake... Guess not.",
+  "source_sha256": "4d1416017370c137301e83350c41200478afc747a456dc08971287cbc7e136de",
+  "status": "draft"
+ },
+ "027.2": {
+  "en": "Shalion, Winged Crystal Serpent. Its Blizzard Breath freezes all at absolute zero.",
+  "source_sha256": "232c68720be12fd399a5504f389983227481972121dff53c2c8f1b5f2eb58342",
+  "status": "draft"
+ },
+ "027.3": {
+  "en": "An ice spirit charm, but it isn't cold. Just ordinary old paper.",
+  "source_sha256": "0b460d546b8803f2c75d3ec9c791c773b4263a821b816cc912f34eca3f031fc8",
+  "status": "draft"
+ },
+ "028.0": {
+  "en": "Spark Shot Tome",
+  "source_sha256": "c275a80c8412056fe53971794e99a704643915ede3b92fc821e3e2467dedd38a",
+  "status": "draft"
+ },
+ "028.1": {
+  "en": "Magic circles in a book... So is it a spellbook?",
+  "source_sha256": "be237a4aedf7fd58824958211b2be5715d5a1a238db7cb79cf9a22589103dc85",
+  "status": "draft"
+ },
+ "028.2": {
+  "en": "Spark Shot theory. Let's see... Oh! So that's all it takes to boost its power.",
+  "source_sha256": "72048589022a8dfeceead4c3624f394f5e9b3028877378d92b78fbefd7675173",
+  "status": "draft"
+ },
+ "028.3": {
+  "en": "Magic circles all over it. This one's for Aria.",
+  "source_sha256": "51c53093a4b031339c0f7fa1bd05dbb7caccd4da46d6a9010e26d6639943ae85",
+  "status": "draft"
+ },
+ "029.0": {
+  "en": "Fireball Tome",
+  "source_sha256": "cbe38c4f47fed10d0f7d03f94ecf44deb291e459e571fde1088a8f0f032780a3",
+  "status": "draft"
+ },
+ "029.1": {
+  "en": "Aria says this makes Fireball stronger. Just by reading it?",
+  "source_sha256": "c0df373ad6929141bf2dc53cbc2ea9475fe724b850a071446d532331d8776622",
+  "status": "draft"
+ },
+ "029.2": {
+  "en": "The next step in Fireball. A quick skim should be all I need to master it.",
+  "source_sha256": "69313df220998103f4ed2471cc1a0879f78b265e1314e80920bbf9e0895e8347",
+  "status": "draft"
+ },
+ "029.3": {
+  "en": "Advanced magic. Bet Aria will say \"For me? Child's play!\" again.",
+  "source_sha256": "a6048ff8d0b50948c0e874402fa3b886b749e796b172cca5b05e53e378810434",
+  "status": "draft"
+ },
+ "030.0": {
+  "en": "Circle Ice Tome",
+  "source_sha256": "e3dc5e6c19bc867697239feac86bebe69a23e0490d58a7e540ca5bf8839ce283",
+  "status": "draft"
+ },
+ "030.1": {
+  "en": "Advanced ice magic. How does Aria read such difficult books?",
+  "source_sha256": "00ea14dc983e2a0fdda47123697c698c94c16c083bf3c85e5bff67ade5b6f419",
+  "status": "draft"
+ },
+ "030.2": {
+  "en": "Advanced Circle Ice... I struggle with ice. Master used to scold me about it.",
+  "source_sha256": "a6d39f80c6b6b432db872218b40f279aa791d5a3b76f18a6d176dc27fd66a9a1",
+  "status": "draft"
+ },
+ "030.3": {
+  "en": "Ice, Aria's one weak spot. Come to think of it, she never used it last time.",
+  "source_sha256": "e17a2e1b92b5e9a894d7195a29c799cce8d5a701c2042a7cad8b6758c41b4a9f",
+  "status": "draft"
+ },
+ "031.0": {
+  "en": "Missile Tome",
+  "source_sha256": "34dcfa75e5a18e41aa98f42ac8f228a9b703e61e6483d430047bbd4dc0028f74",
+  "status": "draft"
+ },
+ "031.1": {
+  "en": "Advanced Magic Missile! That's Aria's best spell.",
+  "source_sha256": "96ce9af7196ce63a695a4e37d6e3feb8940544a9b60b73310dfcba5212d75d3b",
+  "status": "draft"
+ },
+ "031.2": {
+  "en": "Advanced Magic Missile. Mine's already that good, but I'll read it anyway.",
+  "source_sha256": "4e594e41dff42798ffaffeaf8172084110084de28f5d854eb96aa38e0e5e1e9c",
+  "status": "draft"
+ },
+ "031.3": {
+  "en": "Advanced magic. We find most of our gear lying around. Perks of the job?",
+  "source_sha256": "f7f11c72cd17282d1bda88c3e6bebad9bff0fd110b90ff0f011518ac3bd0202d",
+  "status": "draft"
+ },
+ "032.0": {
+  "en": "Thief's Kit",
+  "source_sha256": "e52927e63eb5087a035a1ced613ebe89bebd61bc816846756f4f3ef6f0195af6",
+  "status": "draft"
+ },
+ "032.1": {
+  "en": "We got this on our last adventure. Rufrain refused to sell it.",
+  "source_sha256": "f5cd89f8af48e3c2c648acee3df018b09a603cc254ffd961d29c564b3b7bc8b8",
+  "status": "draft"
+ },
+ "032.2": {
+  "en": "Rufrain wouldn't let me sell it. \"A thief's life depends on it!\" he said.",
+  "source_sha256": "d193a16ef254ddc24c2f452a26f5081b90afb84964cc905fa16e060d358deeef",
+  "status": "draft"
+ },
+ "032.3": {
+  "en": "Every thief needs a kit. I can pick most locks with this.",
+  "source_sha256": "f8071dbf0fe189c5740a6040f468fa553a10863a6cd83703df88ac1a681c07c2",
+  "status": "draft"
+ },
+ "033.0": {
+  "en": "Open Lock",
+  "source_sha256": "3b51aacc6fc49c1dee3bd3f46991983cca7cfd39f90afb3e59ddd38132ca2c08",
+  "status": "draft"
+ },
+ "033.1": {
+  "en": "Aria's spellbook. I think it's for opening locks.",
+  "source_sha256": "7d43797bed469ad3285be538445af6cd69ca75e21c0baba8e2b85f3c45386601",
+  "status": "draft"
+ },
+ "033.2": {
+  "en": "Open Lock. I can cast it without a book, but it pays to know the basics.",
+  "source_sha256": "6bb91769743c0f8b49cee48d3fefb9b806add5c3cdaa4ab8f97f38345db2cf22",
+  "status": "draft"
+ },
+ "033.3": {
+  "en": "Opens magic locks. We got it last time. Aria sneaks a peek when she forgets.",
+  "source_sha256": "feeb0701334136e28b3a758a679e8271a89e7dd501cf2ea5ef8e3c8cd421590e",
+  "status": "draft"
+ },
+ "034.0": {
+  "en": "Oil",
+  "source_sha256": "f6f45cd9f7891f81434606c2f2bebf5a3996475e849ac7f4a9754c5bd97a9c3c",
+  "status": "draft"
+ },
+ "034.1": {
+  "en": "What's this? Squeeze it and something oily comes out!",
+  "source_sha256": "4d0ef9a1ee47242cfa01fe6632b845d0d646615f3b5d5ea51db119acfa7c5f56",
+  "status": "draft"
+ },
+ "034.2": {
+  "en": "Oil. Let's see... Ugh! The can's all sticky!",
+  "source_sha256": "631fee0e7b88139a9321de949f70b0a6343d18b8e4604dcacd16b75419776660",
+  "status": "draft"
+ },
+ "034.3": {
+  "en": "An oilcan. This'll get even rusty gears moving again.",
+  "source_sha256": "ccb745e1007f3d351c0afaf0f98065f301b3ea11b8aa70b7c0489aa76d2249d6",
+  "status": "draft"
+ },
+ "035.0": {
+  "en": "Blue Orb",
+  "source_sha256": "1bf60d8a6c5e44fde2f684a276162993a4838e2c068e46d04eff08c12e8cdc17",
+  "status": "draft"
+ },
+ "035.1": {
+  "en": "A crystal ball? Pretty light for crystal, though.",
+  "source_sha256": "cd7b14222344ce934573a000bd562bfd976c63fe60bd5a7e283021ea87354e46",
+  "status": "draft"
+ },
+ "035.2": {
+  "en": "Clear blue crystal? No, too light. A key to some mechanism?",
+  "source_sha256": "40e850e0ed0a62c924ed2ec46c5d41558c7701f92cd97c7e04448c8cd506c14d",
+  "status": "draft"
+ },
+ "035.3": {
+  "en": "A key to some gadget. Cheap crystal. Best you'd get is a stamp made out of it.",
+  "source_sha256": "15ebec893f751bca7676c2f63c76ca7b8fa3bf754563814d0111d2088fc23b91",
+  "status": "draft"
+ },
+ "036.0": {
+  "en": "Red Orb",
+  "source_sha256": "7f1d7ec74fe8ab0c8a2c84b28f75389bec6e75967f2facea730a0468d7607e2e",
+  "status": "draft"
+ },
+ "036.1": {
+  "en": "A huge red crystal... Think we can sell it for a lot?",
+  "source_sha256": "ce8d4e8def8757bf199ec7e2c4e420407bbf33f9851546db57bd6c513205be57",
+  "status": "draft"
+ },
+ "036.2": {
+  "en": "Lovely stone, but awfully light for its size.",
+  "source_sha256": "88bb57e190f0c426f17b6291c3bdec753aaef5659732be5f269c8a7d985ed978",
+  "status": "draft"
+ },
+ "036.3": {
+  "en": "Looks cheap for its size. Maybe 3,000 golda at best.",
+  "source_sha256": "845efa611ab047256f6d2a6138aa4033c58be52e33f8ca73075e4bc26f179c5f",
+  "status": "draft"
+ },
+ "037.0": {
+  "en": "Mystery Stone",
+  "source_sha256": "4982b5f5a435e8771189c49de32e9fdc00a4dd1a9661940da66ddce417ec06a3",
+  "status": "draft"
+ },
+ "037.1": {
+  "en": "What a pretty stone... Huh? I thought it glowed for a second.",
+  "source_sha256": "0e5d7dc2f2c053c01cd26b9f174f57ef5c273ae4a38763c57a3f20ad7f69a96d",
+  "status": "draft"
+ },
+ "037.2": {
+  "en": "What an odd stone. I barely sense any magic in the stone itself...",
+  "source_sha256": "b89eea3bf18aa4ac07cb3afbc8dd1fe9ad953dbb2e8b81fcfea4d7b7b8c0a3eb",
+  "status": "draft"
+ },
+ "037.3": {
+  "en": "Look close. There's a fine pattern carved inside. What's it do?",
+  "source_sha256": "d6a19b6db89d5a637d2cde06f02665b8fd43d0cbd1d99eba0cbe655466f724bd",
+  "status": "draft"
+ },
+ "038.0": {
+  "en": "Ship Key",
+  "source_sha256": "8445df0db853b6764165b58077d36a5e9bb6c62e50673ba41c0a284ae1174196",
+  "status": "draft"
+ },
+ "038.1": {
+  "en": "Sharp points everywhere. Better be careful or I'll... Ow!",
+  "source_sha256": "3d8b4b6eece3d6be854ddc07b9458556a92040c501b5262f718c95ab922b4c5a",
+  "status": "draft"
+ },
+ "038.2": {
+  "en": "Such a big key! Did people in the Cursed Sound era use these every day?",
+  "source_sha256": "fd7e8af86baee2c7af57c78eb17c557d451aac304c9038ed1fe2b4e00d107e2f",
+  "status": "draft"
+ },
+ "038.3": {
+  "en": "Fancy bit of work. Too bad all those details made it so huge.",
+  "source_sha256": "a58a720af978a71ad90d991fe5fe6602c025ef63dbf13190d1fd5d9f492b10a3",
+  "status": "draft"
+ },
+ "039.0": {
+  "en": "Door Key",
+  "source_sha256": "61f7e28c5538fb56c09ffad3275026956b170299ccf56957fbb7498a6e9e0966",
+  "status": "draft"
+ },
+ "039.1": {
+  "en": "Is this green stuff moss? It's made the key all slimy.",
+  "source_sha256": "93ab55ecf57fd04f164be2a809239a20e03a6b2f60cfcac595c5c77396670c57",
+  "status": "draft"
+ },
+ "039.2": {
+  "en": "How... disgusting. I'd rather not touch it if I can help it.",
+  "source_sha256": "1fdedafa122ab9fb33633f7762c0dfd221ef1952d5e3547bf0eec77c3fe85d7b",
+  "status": "draft"
+ },
+ "039.3": {
+  "en": "What's with this slimy key? Been lying in the maze too long?",
+  "source_sha256": "fea1848af673e6e37a9f79c237f1467c8989b2ebe9c7ad82bea4dcb671dd21dc",
+  "status": "draft"
+ },
+ "040.0": {
+  "en": "Blue Pendant",
+  "source_sha256": "eebc626c4c75482cff8667a182d4cfb58e096cb5fb01c079f2264b0bd1de77aa",
+  "status": "draft"
+ },
+ "040.1": {
+  "en": "A pendant... A bit heavy to wear around your neck, though.",
+  "source_sha256": "8ba8f0ef7b1248655bb4bc2198e23118142c30c8c974bf608b40e6262a74dcd4",
+  "status": "draft"
+ },
+ "040.2": {
+  "en": "Covered in magic runes... Too tiny for me to read.",
+  "source_sha256": "7d61fa2ab1d310961799954d99a05229103297ba83376e9faefe641525cc2339",
+  "status": "draft"
+ },
+ "040.3": {
+  "en": "Looks like Sheel's pendant, but a bit different. This one looks pricier.",
+  "source_sha256": "9fcc60616017667316c48172f673a46497fcc7f1774ec110ec97e984e60050c7",
+  "status": "draft"
+ },
+ "041.0": {
+  "en": "Memory Shard 1",
+  "source_sha256": "ad1f3ca7b2c213c02336bedea5767355b9396e1174735b2b8ff754bd1e348adf",
+  "status": "draft"
+ },
+ "041.1": {
+  "en": "When I touch it, memories of Sheel come flooding back.",
+  "source_sha256": "4d49bf20ab43981b7482cc36d55198b8fb7529fd72978c7f2fb2e1fdd291a0cd",
+  "status": "draft"
+ },
+ "041.2": {
+  "en": "I see Sheel and Freemel playing aboard the ship. This is Sheel's memory...",
+  "source_sha256": "7654a94096251cb429c53e17f10798db2103cacd5e976e65f5f5cdce3f8add87",
+  "status": "draft"
+ },
+ "041.3": {
+  "en": "Just looks like some kind of mineral.",
+  "source_sha256": "993293c46c525140bad0cacf215c0a9a6d6a2bfd5e7cb18cf1406ad461f0f97d",
+  "status": "draft"
+ },
+ "042.0": {
+  "en": "Memory Shard 2",
+  "source_sha256": "de9c188dc1ef39b8b08dfddd3f8c66b6f29e30ac9eba950e834db481f13d94e8",
+  "status": "draft"
+ },
+ "042.1": {
+  "en": "We were looking for Sheel in the square. I fell and she was so worried about me.",
+  "source_sha256": "e5fdf0a22417b0a04aa12d45001fb184e2e7a20d41ae4d1b88afa69a0adc059a",
+  "status": "draft"
+ },
+ "042.2": {
+  "en": "A crystal that transmits memories? Or is it Sheel's memory itself?",
+  "source_sha256": "a1e09f59c29f933a88a355556e27f49b106feef9e1810e12064f2f0f59078782",
+  "status": "draft"
+ },
+ "042.3": {
+  "en": "Human memories turning into gems? Crazy... Then again, Sheel wasn't human.",
+  "source_sha256": "99fdbb866413f2b334f595ac8f724039a546cf99be41be2cdeafb629b800beef",
+  "status": "draft"
+ },
+ "043.0": {
+  "en": "Memory Shard 3",
+  "source_sha256": "d09d5e6be3f49ba03c2bd13d21b70d603fb15362a54fade82f2a8b7962f79b9e",
+  "status": "draft"
+ },
+ "043.1": {
+  "en": "I see Sheel's memory... She's petting a dog on East Street.",
+  "source_sha256": "0a761a95a98598946fbd6299faf9a37eaa17d5440615a4f8fb58b1ff7b7e4074",
+  "status": "draft"
+ },
+ "043.2": {
+  "en": "If these are her memories, why is Sheel throwing them away?",
+  "source_sha256": "9b20c4ac2c032348afe8897ec03ed7ea1eb9c007eacff0d210b9947f99af8f6a",
+  "status": "draft"
+ },
+ "043.3": {
+  "en": "Her first time petting a dog... Even a tiny thing like that meant so much to her.",
+  "source_sha256": "47b3274f1aa864c8b779b0dfa15b643207c9cd88401a1763acdca247674b1e87",
+  "status": "draft"
+ },
+ "044.0": {
+  "en": "Memory Shard 4",
+  "source_sha256": "9852b98665ba756e372a77bb5fa7b28c3fcd934715e19d2f7d6b35022155b0ff",
+  "status": "draft"
+ },
+ "044.1": {
+  "en": "Sheel meeting Ragnarok in the Tower of Chaos... She's so scared.",
+  "source_sha256": "deda06177730df5ca034d0e65ed9234434143ac6ead1cb000978d8960e6893ea",
+  "status": "draft"
+ },
+ "044.2": {
+  "en": "If she'd never met Ragnarok, Sheel might have lived as a human...",
+  "source_sha256": "b16fbae5766a42349cc80fd87b465275f1af6f9748f04490b81c48df7918d72d",
+  "status": "draft"
+ },
+ "044.3": {
+  "en": "Sheel's memory of the Tower of Chaos. When she met that creep Ragnarok...",
+  "source_sha256": "664237b3f6de9413eb5249e264d3314b0f2c6bd658e5927120472d998d1580a9",
+  "status": "draft"
+ },
+ "045.0": {
+  "en": "Memory Shard 5",
+  "source_sha256": "0bf9782f648e1feab15fd1a9a0a5d5bd5a029301bfea70a535559a3be71acfc1",
+  "status": "draft"
+ },
+ "045.1": {
+  "en": "Smoke Mountain Mine... Didn't Sheel know then that all life has to end someday?",
+  "source_sha256": "00a4a763b11a8adca51087f9526e3294a0246ebaa9f503916b382b1baa231645",
+  "status": "draft"
+ },
+ "045.2": {
+  "en": "A god of Chaos... That's what Ragnarok called Sheel. Chaos... I've heard that before.",
+  "source_sha256": "e09791c83dd8ba002affc0291572324d7f7fe08bb8a0199e88d29a06f8e151cf",
+  "status": "draft"
+ },
+ "045.3": {
+  "en": "Where'd Sheel go, throwing away her memories as she went?",
+  "source_sha256": "a5622f92b9e063df5110b3051a0ab05bcc204e909b84ffb35245b5376d3e9c14",
+  "status": "draft"
+ },
+ "046.0": {
+  "en": "Memory Shard 6",
+  "source_sha256": "8b6e0f09dbfae26a916b2ff23de657d62624b46453e5d0139fd1ee6c81f736e1",
+  "status": "draft"
+ },
+ "046.1": {
+  "en": "The Sea of Blizzards... That was the first time Sheel saw snow.",
+  "source_sha256": "bfcaa42df29b940ffe7771c37c63c4408c372e1b9b534f94b27f2e02e3f3e182",
+  "status": "draft"
+ },
+ "046.2": {
+  "en": "Chaos... The otherworldly gods who destroyed the Cursed Sound era in the Great War?!",
+  "source_sha256": "1626a43212ef3e99b674d7adfec8e1c6eaa12d52ab44a9ef095de48a6b404451",
+  "status": "draft"
+ },
+ "046.3": {
+  "en": "The Sea of Blizzards... First time I ever saw Sheel having fun.",
+  "source_sha256": "f6317271a115efda0b8a0f7e23412e9f76b46ed0cf8d246418e2e5e843e18cf9",
+  "status": "draft"
+ },
+ "047.0": {
+  "en": "Memory Shard 7",
+  "source_sha256": "77abc67f8bbaeac170e732fa1cf3b22d4539eea0c4be7bcac15a61379e661373",
+  "status": "draft"
+ },
+ "047.1": {
+  "en": "Back aboard after visiting town... Sheel said someone was calling her.",
+  "source_sha256": "ff7dd6bd8b7318c0100fe60bc63259b51e788e8e01870f75ca8fb07b4aa81da7",
+  "status": "draft"
+ },
+ "047.2": {
+  "en": "White ships sealed Chaos in sky and abyss... Was Sheel the sacrifice?",
+  "source_sha256": "30538bca5831cef155f732f1cc3f3c86acaf6861077a6785c6efdac1f387d757",
+  "status": "draft"
+ },
+ "047.3": {
+  "en": "Sheel's first selfish wish. Was her old self, a beast of Chaos, calling her?",
+  "source_sha256": "67ffe40daea0fc4484956446190c91ca1ab5f7bc76d968cf420b00571a345d9d",
+  "status": "draft"
+ },
+ "048.0": {
+  "en": "Memory Shard 8",
+  "source_sha256": "4fc5cf15ecb907621cd4deedfb6bd851d88c76e593e258a275d446a1ca5fb776",
+  "status": "draft"
+ },
+ "048.1": {
+  "en": "The Tower of Chaos... That's when you first remembered you weren't human, Sheel.",
+  "source_sha256": "88a7992725babd2f6aeda50e639e73157785961c89d3122f05f0a1b97694b8e3",
+  "status": "draft"
+ },
+ "048.2": {
+  "en": "Is Ragnarok hunting Sheel as a god of Chaos? Did he survive the ancient white fleet?",
+  "source_sha256": "140e1423cbecc5984e10157dab0c5e354a57336ad647b7844d2cf1457a425dd5",
+  "status": "draft"
+ },
+ "048.3": {
+  "en": "Her birth... A girl sealer fused with a dying god of Chaos. Is that Sheel?",
+  "source_sha256": "885e1c4bd52704ffc6cb7ff3a624330d67278e6f9ab73f77082294a3f680d965",
+  "status": "draft"
+ },
+ "049.0": {
+  "en": "Bash's Grimoire",
+  "source_sha256": "9a53a3c2e88d525fa196b8a32edbe307f885dd533a60d21c7ec611d077a0ee36",
+  "status": "draft"
+ },
+ "049.1": {
+  "en": "I can usually sound out magic runes, but these have me stumped.",
+  "source_sha256": "152376bd903d7b7280e4e475a997dfa4846ed7f71ed1be7eb93e8af8187e4954",
+  "status": "draft"
+ },
+ "049.2": {
+  "en": "I know that handwriting. Master's spellbook... What was it doing there?",
+  "source_sha256": "3f79dfb123ae22ba4cda1dfa526c08752ddc862dfad1a9d0b13a7a9243666202",
+  "status": "draft"
+ },
+ "049.3": {
+  "en": "More complex than magic runes. Is this what Cursed Sound writing looks like?",
+  "source_sha256": "4973240b7e9e4cf9281722165a87ce3c2d4a89b19835f6a4f3861afc05b92017",
+  "status": "draft"
+ },
+ "050.0": {
+  "en": "Antique Sword",
+  "source_sha256": "07b7081f8925256a305bf8f5d2cc2635b92289b5a77c4dc753b983e18b9e0f0e",
+  "status": "draft"
+ },
+ "050.1": {
+  "en": "Ugh, rust and dirt all over it. I can't fight with this!",
+  "source_sha256": "475c43bb5087ae733adcd45da951bed1eb84495ea53e36f239bf7f7815fea8f9",
+  "status": "draft"
+ },
+ "050.2": {
+  "en": "What a filthy sword. Would anyone even buy it?",
+  "source_sha256": "8493badbc4b11b169b3d0b92ee086f5968b01c8c67f05a7bebcfedd0a428b8df",
+  "status": "draft"
+ },
+ "050.3": {
+  "en": "You'd be surprised what this might fetch. Clean it up and it'll look brand new.",
+  "source_sha256": "2fa8c665b50c7662a9299f0fd6e8afc300e0d96b5a7f5c9bd75656b225bc7560",
+  "status": "draft"
+ },
+ "051.0": {
+  "en": "Antique Shield",
+  "source_sha256": "7638c7cab6089aa00dc75dab0f133de8d4e691b971ebf55b81d4a4c6376342ee",
+  "status": "draft"
+ },
+ "051.1": {
+  "en": "A shield? It's old and battered, but surprisingly well made.",
+  "source_sha256": "7fde5536090ca33b1f558f0c0b5600011e4e9e1cfc201189a587b3fa8192da5e",
+  "status": "draft"
+ },
+ "051.2": {
+  "en": "This shield is junk, frankly.",
+  "source_sha256": "0f70fea70f1762ed566d25efc0e56f71beb06661e56976d5e93a8ed0b37b13ea",
+  "status": "draft"
+ },
+ "051.3": {
+  "en": "Pretty beat up... Might still fetch a good price, though.",
+  "source_sha256": "051e4a6dfa10093c58574d3bd40bf0737124c7f7f7cd667a3344e3f5b03368d4",
+  "status": "draft"
+ },
+ "052.0": {
+  "en": "Bread",
+  "source_sha256": "0863ccdbf36567eeb9ae7b089a533dace642e88e1610026513671efd372fce90",
+  "status": "draft"
+ },
+ "052.1": {
+  "en": "It's still soft... Maybe just a bite?",
+  "source_sha256": "9bb39cc9db61a59361d00f7524304fda577de5b4ede1f6d474dd2f092a7f0ffa",
+  "status": "draft"
+ },
+ "052.2": {
+  "en": "Still edible? Even if it is, I don't eat things off the ground.",
+  "source_sha256": "d57d51705a29fcdbde91e9b300201f3016cdcc7ea1ad1eb6a84f37307d176029",
+  "status": "draft"
+ },
+ "052.3": {
+  "en": "I've got a feeling this would give me a stomachache.",
+  "source_sha256": "2775aac27e917e6a7781f22766620a70635fda1130cc41803da9575ee31fad47",
+  "status": "draft"
+ },
+ "053.0": {
+  "en": "Key Ring",
+  "source_sha256": "231acc64dcf2aace6c01a46886addfab23bc72454b3aea9007e6e1337430a843",
+  "status": "draft"
+ },
+ "053.1": {
+  "en": "So many keys! What do they all open?",
+  "source_sha256": "c07f36117db77eef5c3260fb45d68214808d8e6f5864958809470f9c0d0652b4",
+  "status": "draft"
+ },
+ "053.2": {
+  "en": "I need a lock on my cabin door. Til wandered in half asleep the other day...",
+  "source_sha256": "86f651e05549ed682de321ca952dfdcb3f5664fc4226a447507ac9dea894dd07",
+  "status": "draft"
+ },
+ "053.3": {
+  "en": "Some fellow thief dropped these. Bet he's in a bind now.",
+  "source_sha256": "aef136a8789ee34579437614122384cc8e4790b3417876fd3f31b680195123d8",
+  "status": "draft"
+ },
+ "054.0": {
+  "en": "Dynamite",
+  "source_sha256": "0b8023d5764a16645868b8cb5f8edbb14e523f22850c45e9d3aa8ccc20631b52",
+  "status": "draft"
+ },
+ "054.1": {
+  "en": "What's this tube with the funny string? A water bottle?",
+  "source_sha256": "77ee01ed04eafdbc5320346901c61bf7a926899712134236428b45940c5a5f59",
+  "status": "draft"
+ },
+ "054.2": {
+  "en": "Ugh... That's the smell of gunpowder!",
+  "source_sha256": "35e9cb39d6d9da8f7d473bec048006694b3cc43ed563ef4f3ac6d6ee40ebc85f",
+  "status": "draft"
+ },
+ "054.3": {
+  "en": "Dynamite! Light the fuse and... BOOM!!",
+  "source_sha256": "f31b878ff812c6178d0a3a53c13031a834c1e124d4de376b89afc1466c8de5a3",
+  "status": "draft"
+ },
+ "055.0": {
+  "en": "Master Tool Kit",
+  "source_sha256": "834ddf31f813bd750c5b68ef88c2877fe4ad655394571fde7dd224fb60869255",
+  "status": "draft"
+ },
+ "055.1": {
+  "en": "Top of the line, I hear. How's it different from an ordinary kit?",
+  "source_sha256": "7a0814ffaa69239f510b975648ab1c37de6cdf02c45741d2afb11c98530643d4",
+  "status": "draft"
+ },
+ "055.2": {
+  "en": "Fine lockpicks meant for experts. Can Rufrain really handle these?",
+  "source_sha256": "644ff162d9da5e92e02270acc73f1d119f271f0c967e0f7c11ca0314d7877e69",
+  "status": "draft"
+ },
+ "055.3": {
+  "en": "Finally, tools to match my skills! A pro needs professional gear.",
+  "source_sha256": "d73be76a881d902658563334d8e6afd6a8cb58e85dfe442c4bce7147452a908e",
+  "status": "draft"
+ },
+ "056.0": {
+  "en": "Open Lock Plus",
+  "source_sha256": "35f5627bc63e9eca7cab26baf2f4076ab8261c528a43ebde4573f93de00bd650",
+  "status": "draft"
+ },
+ "056.1": {
+  "en": "Looks familiar... Oh, just like Aria's Open Lock book.",
+  "source_sha256": "4e1c926cfd802e568e6040f2cb28f117b1b283fdef18c89d6976b261f24478d5",
+  "status": "draft"
+ },
+ "056.2": {
+  "en": "Advanced Open Lock for experts. Let's see... Got it.",
+  "source_sha256": "6b510d2cbb974d1f64f5f22754b7214924e718e27f9f0b1e3a7a09f4f9094e4b",
+  "status": "draft"
+ },
+ "056.3": {
+  "en": "That plain key design... A lock spellbook, I bet. Looks familiar.",
+  "source_sha256": "1fd36775b0bd82f8ce2f20a9d97807b90cdc72bfd775ffa48ef1ae177515ccc3",
+  "status": "draft"
+ },
+ "057.0": {
+  "en": "Miner's Key",
+  "source_sha256": "1d7a6e6f06344a952929a861eb9370250a925e1069f6c32c3b2909f4bc576b59",
+  "status": "draft"
+ },
+ "057.1": {
+  "en": "This key's seen better days. Will it work? Oh, there's dirt stuck to it.",
+  "source_sha256": "fa4425443c59d36dc9d3561710fffd659032dde548f4b129afaf11d7cbe41f56",
+  "status": "draft"
+ },
+ "057.2": {
+  "en": "What does this key open? It's terribly worn.",
+  "source_sha256": "cefe3dbeddcecdb8f0752947b4856facd5a3aceef16ea156f0546592d6abbefc",
+  "status": "draft"
+ },
+ "057.3": {
+  "en": "Is this key safe? One wrong turn and it'll snap...",
+  "source_sha256": "a00b71acfe6ab3c508716b523efaddae4681c47a5962806b0dbab43d690b8c3c",
+  "status": "draft"
+ },
+ "058.0": {
+  "en": "Potato",
+  "source_sha256": "2b4bb2ceab58009c65321b19248ee1a85bafed9d60a664a3bde29a8f3151381f",
+  "status": "draft"
+ },
+ "058.1": {
+  "en": "Top it with butterin and steam it in its skin. So good!♪",
+  "source_sha256": "2b08709e13abcd6b847d80ab5cfd79e0a80d26b39149c1826e2c63758145a523",
+  "status": "draft"
+ },
+ "058.2": {
+  "en": "An ordinary potato. I like mine sliced thin and fried in oil.",
+  "source_sha256": "a54d700c043d3344ca75480547d14d04e2d6574f9bedc92dd2e79e2ff6c0ea3a",
+  "status": "draft"
+ },
+ "058.3": {
+  "en": "A potato. Can't do much cooking without these.",
+  "source_sha256": "dcb50fdfa826b006faa587a062df56e60ddb9eacb074a77cd8a4081537bf5cc0",
+  "status": "draft"
+ },
+ "059.0": {
+  "en": "Jerky",
+  "source_sha256": "9f78ffdb9401fb43793d8db0484917835f11b3c3a61c15e261ad48ca465dd7fe",
+  "status": "draft"
+ },
+ "059.1": {
+  "en": "Smells like jerky. I carry some too. It keeps for ages.",
+  "source_sha256": "9c5988b20c791b87d5ae25d043435b651b10c376cb9d3179412f3280ff8c0be2",
+  "status": "draft"
+ },
+ "059.2": {
+  "en": "Excellent emergency rations, I'll grant you, but so tough. Not for me.",
+  "source_sha256": "8376faa79ec1b96db957eb2594d669b7049698ab62bb7c716b64ec3ffe7c1ddb",
+  "status": "draft"
+ },
+ "059.3": {
+  "en": "Til said he smelled jerky and then actually found some. Is he a dog?!",
+  "source_sha256": "e0aa115b000ac741f887e37bfcfd9b56025d92578721c201c1530ada740f1bb5",
+  "status": "draft"
+ },
+ "060.0": {
+  "en": "Memory Shard 0",
+  "source_sha256": "ece0ce77a7e4edda68ca73a6be6e898069094d99ea8f706fab15dca415534a82",
+  "status": "draft"
+ },
+ "060.1": {
+  "en": "When I touched it, memories of Sheel came back to me. What is this?",
+  "source_sha256": "60be17a84539a17f6b82fb84c0c758a29faecd3e3f196b59f2b6be09da23b07c",
+  "status": "draft"
+ },
+ "060.2": {
+  "en": "I sense power in this. Not magic... A trace of memory?",
+  "source_sha256": "3499bd3c6750efac40f959b44b1910cf8cc10cd852994f2a8b1ef1fd06e1258c",
+  "status": "draft"
+ },
+ "060.3": {
+  "en": "What's this? Floating Isle Temple... A memory of when we first met Sheel?",
+  "source_sha256": "bd30422a80cfe818d4729e2e832f5bac8a0836c401c4cef82d90b25342690183",
+  "status": "draft"
+ },
+ "061.0": {
+  "en": "Secret Orders 1",
+  "source_sha256": "1a952717f566b121136aa356a9d3f6cac610b88af0466399066e04b53a180ae4",
+  "status": "draft"
+ },
+ "061.1": {
+  "en": "Lots of writing, but the key is \"Find the secret of the cold fireplace.\"",
+  "source_sha256": "f523fc39b0cd99edb010df93935abe487057a2164930bd8300144661aa3f740d",
+  "status": "draft"
+ },
+ "061.2": {
+  "en": "The Black Gang's secret orders, number one. The Black Gang, eh...",
+  "source_sha256": "a34d47e24b76524e84aeadad6d42df95910b97594fc1c73cb69264a23b2e1e25",
+  "status": "draft"
+ },
+ "061.3": {
+  "en": "La la la laaa... What kind of letter starts with a song?!",
+  "source_sha256": "706ee738016f0a310d145cf8ebbe367cd655bbc92528c2e3e648ee5d758065f5",
+  "status": "draft"
+ },
+ "062.0": {
+  "en": "Secret Orders 2",
+  "source_sha256": "0149ed8f88361e2f5b2fd0e4e71ebafa688aa56d911a6cb6addd55668720aaf5",
+  "status": "draft"
+ },
+ "062.1": {
+  "en": "\"Something that holds lots of booze.\" A container for drinks, maybe?",
+  "source_sha256": "f4b582270de4500aa6ae9d89eb720fefc9a7108d522e1de52812f227e813e6d4",
+  "status": "draft"
+ },
+ "062.2": {
+  "en": "Black Gang orders, number two. Are they nice guys of justice or soldiers of evil?",
+  "source_sha256": "6896fa9685c386612a4db7303732da72f4e1612e06cceac2182deca7654a8955",
+  "status": "draft"
+ },
+ "062.3": {
+  "en": "\"Oh, we are, we are the mighty Black Gang!\" That's the chorus. Some song, huh?",
+  "source_sha256": "7e0394ca4c1bcea33045799a62f7d198c57a25e7f2f19d56d3bd3070d2df42fa",
+  "status": "draft"
+ },
+ "063.0": {
+  "en": "Secret Orders 3",
+  "source_sha256": "4f53a80e6914897539daa8e06ab24286ef0a30b7091a77870871ebb837816ccd",
+  "status": "draft"
+ },
+ "063.1": {
+  "en": "Let's see... It says \"Two shops and the foot of a tree.\"",
+  "source_sha256": "0b9841d1c41f1b7057d860fff4f3c3529c170dd32633a875b71a794d3b5270a9",
+  "status": "draft"
+ },
+ "063.2": {
+  "en": "Black Gang orders, number three. Apparently their commander is named Gonzalez.",
+  "source_sha256": "e5932886592e94c238b798fcf124de1ba1b8f7ccdb5ae22b40fb6602737198c3",
+  "status": "draft"
+ },
+ "063.3": {
+  "en": "La la la laaa! Oh, we are, we are the mighty Black Gang! That's how it all goes.",
+  "source_sha256": "7f0f6302b7773e484385ffa0f62e842ece939b693ef1bc45be5e1cb1c91bf818",
+  "status": "draft"
+ },
+ "064.0": {
+  "en": "Rimfire's Tale",
+  "source_sha256": "f934304a271637574e4ff6c1e4b5e64cfe14c63cce444c39b294678d8fb6af08",
+  "status": "draft"
+ },
+ "064.1": {
+  "en": "Rimfire's Tale... Pretty thick. I'll read it back on the ship.",
+  "source_sha256": "813c5b080531f7e95f2212c592e80016ad991d83ca4a506719f6ef55a40be410",
+  "status": "draft"
+ },
+ "064.2": {
+  "en": "Rimfire's Tale... Isn't she the sky pirate we met on our last adventure?",
+  "source_sha256": "103043155a13d86d4d896f8648e1e7749ab334440d452180d1574dbff4193b87",
+  "status": "draft"
+ },
+ "064.3": {
+  "en": "Rimfire's Tale?! That pirate wrote her memoirs already? She's still in her twenties!",
+  "source_sha256": "17c593d4f46ca4d750b4c46eadd113389755f9964c5c89e1228e878bb34ff539",
+  "status": "draft"
+ },
+ "065.0": {
+  "en": "Password Note",
+  "source_sha256": "72c1511d2baf9ed9156095eab9126e03185891c18a29f11351efcf83c35ef765",
+  "status": "draft"
+ },
+ "065.1": {
+  "en": "What's this? Some sort of lucky charm?",
+  "source_sha256": "90abf7fb9befd8f054c7cd0c7e7bfc1494000f60974fa79a959c1d1b39b35700",
+  "status": "draft"
+ },
+ "065.2": {
+  "en": "This charm holds incredible magic. Just carrying it restores my health.",
+  "source_sha256": "085664d7ea9a7b49f57c7d1f3da831d625d71dd621bf291cac69101e6c2d9d81",
+  "status": "draft"
+ },
+ "065.3": {
+  "en": "A red crest... Never seen this design before. What's it mean?",
+  "source_sha256": "a7fe861bb3a3b1586e22961a3001700a9091a27ebe5a38fdc95022288a979d11",
+  "status": "draft"
+ },
+ "066.0": {
+  "en": "Voice from Above",
+  "source_sha256": "9d57b9a9fbaabf62f30257c54a4b701a21b7e85c84992e90e4bf22bd01f9eb0e",
+  "status": "draft"
+ },
+ "066.1": {
+  "en": "The world is much bigger this time. There are at least five dungeons. Find them all!",
+  "source_sha256": "cae9bba1088dcf72589fbd22613089dca036aa200d57975ee1646f479b206c6b",
+  "status": "draft"
+ },
+ "066.2": {
+  "en": "Find {i067} around the world and trade them for rare items at the Harmia shop. Good luck!",
+  "source_sha256": "7765f5077a39f45da4d26fb48122207ce97ffe9e7837e21618b8494b545f0449",
+  "status": "draft"
+ },
+ "066.3": {
+  "en": "There are many more battle commands now. Try them out and learn what each one does!",
+  "source_sha256": "bad79524e75f6a182aa3fa18be4acdaeae4cbbbf5d971ed0e161d333a8316018",
+  "status": "draft"
+ },
+ "067.0": {
+  "en": "Harmia",
+  "source_sha256": "7f1a9c399e7c1766d8f82c153d6455374e54b41c7675e440e80739406a7d4681",
+  "status": "draft"
+ },
+ "067.1": {
+  "en": "We haven't found any yet.",
+  "source_sha256": "b5acc6e26d54824c4329b317a8f88726c6e142fc036cc04f4893f0d3b72bd141",
+  "status": "draft"
+ },
+ "067.2": {
+  "en": "Collect Harmia for rewards at the Harmia shop in the residential district.",
+  "source_sha256": "6cf68e8f461eb0cb797d6a79d4aee0131169575413ddc9271b72585d07327f72",
+  "status": "draft"
+ },
+ "067.3": {
+  "en": "Let's see, we have|{qty} so far.",
+  "source_sha256": "df43fd9d85394c536ffb8664211016bb5bb1cebb4280b2ef3405bcc6a057718c",
+  "status": "draft"
+ },
+ "068.0": {
+  "en": "Healing Potion",
+  "source_sha256": "3d37c772d866ae28e578139d2de96fd20803c4059a9cea229c04fc0bb3dfedff",
+  "status": "draft"
+ },
+ "068.1": {
+  "en": "{qty} in all!",
+  "source_sha256": "02ab54079aae8b4cc9fa3efb3c05fa5ffa7eec795fed10463db9d34a8ccac895",
+  "status": "draft"
+ },
+ "068.2": {
+  "en": "{i068} x  {qty}",
+  "source_sha256": "f684c8735590e0d52a9a31fa2ad5208558d5c8eb6419805aaee26d4ac8eab094",
+  "status": "draft"
+ },
+ "068.3": {
+  "en": "I use {i068} in battle. Give me the word when you're low on health.",
+  "source_sha256": "1173932713ad670cbeb04a9ee8fbb28c7e8dff08aa02329075af21f16459b533",
+  "status": "draft"
+ },
+ "069.0": {
+  "en": "Skill Boost",
+  "source_sha256": "390794b87f948e37313f5cb1a8c58e6a445434c276c251a22b835bdc817aaa2b",
+  "status": "draft"
+ },
+ "069.1": {
+  "en": "This fills your gauge in one go so you can use skills sooner.",
+  "source_sha256": "2e8534ad2490b57e6aaccc0774df214da25719a1312b365af7efd12262971bc0",
+  "status": "draft"
+ },
+ "069.2": {
+  "en": "{i069} x  {qty}",
+  "source_sha256": "a7e4956b6b9b11269cc6106946d5836e638fb1b726b9f13a81d0d22a0ea9569d",
+  "status": "draft"
+ },
+ "069.3": {
+  "en": "I use {i069} in battle. When I get the chance, anyway.",
+  "source_sha256": "b800d88184b285795ff0d0a8f8b42667668559ce38645d61ced64b61018155be",
+  "status": "draft"
+ },
+ "070.0": {
+  "en": "Scrap",
+  "source_sha256": "da66e1e0a0d5988b13265373e102157fde207374dc50287dd0c594a281220625",
+  "status": "draft"
+ },
+ "070.1": {
+  "en": "We've picked up quite a bit!",
+  "source_sha256": "0e2bf9537ffe5f696ad78ed2e86ec97af59e4f17cc68dd9dc48041343769e09e",
+  "status": "draft"
+ },
+ "070.2": {
+  "en": "Useless scrap metal. Someone at the weapon shop recycles it, though.",
+  "source_sha256": "b3ba67a65165911e247e09e18885a2e7255198543f35ae77a7d9a7dfe29da902",
+  "status": "draft"
+ },
+ "070.3": {
+  "en": "{i070} x{qty}",
+  "source_sha256": "9c9c8e7b8c5b58f4a9cf251a239c3bb5b74433441654244cc91c3adbc5fcc119",
+  "status": "draft"
+ },
+ "071.0": {
+  "en": "Phantom Map",
+  "source_sha256": "8c326cfa4851a361f700a1f8a3fe268e850aa1e99105b67c74f216554fc99aef",
+  "status": "draft"
+ },
+ "071.1": {
+  "en": "A map... Where have I seen this terrain before?",
+  "source_sha256": "7c9380d59366cb8662a185e1c1e19846d141be5b0420249669cb5d49309967aa",
+  "status": "draft"
+ },
+ "071.2": {
+  "en": "There's an X on the plains on this map. Could it be...?",
+  "source_sha256": "3a33e2c10e331d168f64d6ee3d956551c228e538df8e907e87349754db4de405",
+  "status": "draft"
+ },
+ "071.3": {
+  "en": "I smell it... This map reeks of treasure!",
+  "source_sha256": "4bcca57d5f2264359f502cd47b16d6f27180034d13e35282800bef1d78fa48ba",
+  "status": "draft"
+ },
+ "072.0": {
+  "en": "Adventurer's Log",
+  "source_sha256": "cd25783e00a6eb59f471154a5a85022b19ca6f9441b870bdc878f43d67ba1eed",
+  "status": "draft"
+ },
+ "072.1": {
+  "en": "A very old notebook. An adventurer kept a diary of the journey.",
+  "source_sha256": "49af6449f5da993bf7ffb7b5b59508b9fac0a6f45c0622e99f4732d5ca57fa28",
+  "status": "draft"
+ },
+ "072.2": {
+  "en": "\"Month 5, day 9. Deep in the plains I found a strange manor leading to a dreadful maze.\"",
+  "source_sha256": "ed8c25d1ade405170f945ff0f13551ec4cb1eef5c145e6722baf4459432b61c9",
+  "status": "draft"
+ },
+ "072.3": {
+  "en": "\"The maze seemed endless... Then I found it. North 3, east 7, south 2. There...\"",
+  "source_sha256": "3390ccef6aaefb0610e48753d6612080c784190be636c36d8798db6e7bf89adc",
+  "status": "draft"
+ },
+ "073.0": {
+  "en": "Warrior's Charm",
+  "source_sha256": "4a4d8d5795a8f87cb0f1ff6084595de309b62e2c9c3b0809b308ab845116ebcc",
+  "status": "draft"
+ },
+ "073.1": {
+  "en": "I feel healthier somehow when I carry this.",
+  "source_sha256": "9abbf015cb75f6105e3d8ade08c1ee163737431d91ca81e6e626255ffe3a32ec",
+  "status": "draft"
+ },
+ "073.2": {
+  "en": "A warrior figurine? There's a little magic in it. A charm, perhaps?",
+  "source_sha256": "bf32495c658a4342e5cb3058f9f0db5005a6d1e136fdd0bf8867ed7ae7810c7d",
+  "status": "draft"
+ },
+ "073.3": {
+  "en": "A warrior doll. Rough work, but it's got character.",
+  "source_sha256": "d7892553bea2dc4a53bd478c6ea0044b9fb9cce2a5256d977be746ec2b0d0b08",
+  "status": "draft"
+ },
+ "074.0": {
+  "en": "Mage's Ring",
+  "source_sha256": "8a889fd6a53418ba231b0448edfdc1ab44fdcd134392238d30af85d79133ac00",
+  "status": "draft"
+ },
+ "074.1": {
+  "en": "This ring looks so expensive. What a beautiful gem!",
+  "source_sha256": "cf8cffae2c233c5184c643b0fb4c7c4b1cf311f840467bf32d73ed0ff0cec80d",
+  "status": "draft"
+ },
+ "074.2": {
+  "en": "The Celestial Demon Ring?! A magical treasure like this, mine... It's fate!",
+  "source_sha256": "02c3dc48f80f62aff0f7f48406202050474126e57ee923668e3efe1e1b904b85",
+  "status": "draft"
+ },
+ "074.3": {
+  "en": "This'll fetch a fortune! What? Don't sell it? Boosts magic? Tch. Fine.",
+  "source_sha256": "b8c03324ee41993eb30f4d3a0df57f78120a973847708fb9dc3e7add9d574290",
+  "status": "draft"
+ },
+ "075.0": {
+  "en": "Thief's Boots",
+  "source_sha256": "8dd07261cf45c675d8893655d0c0dafb8cd661d754b65cdc208036d064b81828",
+  "status": "draft"
+ },
+ "075.1": {
+  "en": "Rain boots! Handy on rainy days, but it hardly rains around here.",
+  "source_sha256": "911f593c5d1b4089e80921e1c8f6feb88feb657272aee4d21f4ca2e70e37f656",
+  "status": "draft"
+ },
+ "075.2": {
+  "en": "How tacky! Red stripes on green? That's a crime against fashion!",
+  "source_sha256": "7085a6a65c951528c0d85a2ad6e6cc802416e660bf8fb8b62bd0b253299ad63c",
+  "status": "draft"
+ },
+ "075.3": {
+  "en": "Third the thief's legendary boots! \"Hands of a god, taste of a devil.\" It's all true!",
+  "source_sha256": "6aa940e4f1a11aeaa7f23460036dc3d6afcdf9f7c83dfa97323b5f92695307e4",
+  "status": "draft"
+ },
+ "076.0": {
+  "en": "Old Man Apple",
+  "source_sha256": "1f490f4255a81fecc716af0729d98f70b3cd90497a34f466639c435502dfa5a9",
+  "status": "draft"
+ },
+ "076.1": {
+  "en": "The Old Man Apple picture book! That takes me back. So many memories...",
+  "source_sha256": "3cdeb5139797cce2e2b495e4e4fdcd113f8ac70a8e89856c4794a979c5052fe1",
+  "status": "draft"
+ },
+ "076.2": {
+  "en": "That odd book about a man fighting an apple monster. Out of print, yet here it is again.",
+  "source_sha256": "5f822bd20e0cbad9976a384c98ec892ba8929b5fde6ff6e58d7b40ba2bbee768",
+  "status": "draft"
+ },
+ "076.3": {
+  "en": "What a book! An old man and an apple fight to the death for 200 pages straight.",
+  "source_sha256": "af152873f1b423cf6334bea24d98522407ed2e7dba6c8089a8bab16798c0225d",
+  "status": "draft"
+ },
+ "077.0": {
+  "en": "Platinum Crown",
+  "source_sha256": "20b3e40fa9d83339ac8fbfb8aa7095db5d43ebe1a7411a2845a29114080b75ca",
+  "status": "draft"
+ },
+ "077.1": {
+  "en": "You shouldn't use debug commands.",
+  "source_sha256": "0f72877ee42649538a6cec7353f97ad107cf78992965e3eb20a182ddf98c3acd",
+  "status": "draft"
+ },
+ "077.2": {
+  "en": "No using debug commands!",
+  "source_sha256": "a1fd7842eefe0d484cae2fcdfb7a1d16092319571badc0668403e4f4c870e50f",
+  "status": "draft"
+ },
+ "077.3": {
+  "en": "Hey, quit using debug commands!",
+  "source_sha256": "1876cfb5e845b7f77b54ff9260b947a931e223d264f369e09c59a838d4ba1bda",
+  "status": "draft"
+ },
+ "078.0": {
+  "en": "Harmia",
+  "source_sha256": "7f1a9c399e7c1766d8f82c153d6455374e54b41c7675e440e80739406a7d4681",
+  "status": "draft"
+ },
+ "078.1": {
+  "en": "We haven't found any yet.",
+  "source_sha256": "b5acc6e26d54824c4329b317a8f88726c6e142fc036cc04f4893f0d3b72bd141",
+  "status": "draft"
+ },
+ "078.2": {
+  "en": "Collect Harmia for rewards at the Harmia shop in the residential district.",
+  "source_sha256": "6cf68e8f461eb0cb797d6a79d4aee0131169575413ddc9271b72585d07327f72",
+  "status": "draft"
+ },
+ "078.3": {
+  "en": "Let's see, we have|{qty} so far.",
+  "source_sha256": "df43fd9d85394c536ffb8664211016bb5bb1cebb4280b2ef3405bcc6a057718c",
+  "status": "draft"
+ },
+ "079.0": {
+  "en": "Harmia",
+  "source_sha256": "7f1a9c399e7c1766d8f82c153d6455374e54b41c7675e440e80739406a7d4681",
+  "status": "draft"
+ },
+ "079.1": {
+  "en": "We've collected a few.",
+  "source_sha256": "4f7252ccc3088904f28690dee7e2b06467e309ce728de92bd163d11c61eba605",
+  "status": "draft"
+ },
+ "079.2": {
+  "en": "Collect Harmia for rewards at the Harmia shop in the residential district.",
+  "source_sha256": "6cf68e8f461eb0cb797d6a79d4aee0131169575413ddc9271b72585d07327f72",
+  "status": "draft"
+ },
+ "079.3": {
+  "en": "Let's see, we have|{qty} so far.",
+  "source_sha256": "df43fd9d85394c536ffb8664211016bb5bb1cebb4280b2ef3405bcc6a057718c",
+  "status": "draft"
+ },
+ "080.0": {
+  "en": "Harmia",
+  "source_sha256": "7f1a9c399e7c1766d8f82c153d6455374e54b41c7675e440e80739406a7d4681",
+  "status": "draft"
+ },
+ "080.1": {
+  "en": "We've collected quite a lot!",
+  "source_sha256": "992e155c3100bcec77da4f37e1cc7568b3f9c72a8c3d749c4acbd377a4653484",
+  "status": "draft"
+ },
+ "080.2": {
+  "en": "Collect Harmia for rewards at the Harmia shop in the residential district.",
+  "source_sha256": "6cf68e8f461eb0cb797d6a79d4aee0131169575413ddc9271b72585d07327f72",
+  "status": "draft"
+ },
+ "080.3": {
+  "en": "Let's see, we have|{qty} so far.",
+  "source_sha256": "df43fd9d85394c536ffb8664211016bb5bb1cebb4280b2ef3405bcc6a057718c",
+  "status": "draft"
+ },
+ "081.0": {
+  "en": "Harmia",
+  "source_sha256": "7f1a9c399e7c1766d8f82c153d6455374e54b41c7675e440e80739406a7d4681",
+  "status": "draft"
+ },
+ "081.1": {
+  "en": "Too many to count!",
+  "source_sha256": "a7c4eed0f8a36ee38fa60713612e1dd4e471092895eadd29bd3d540f14eb18ba",
+  "status": "draft"
+ },
+ "081.2": {
+  "en": "Collect Harmia for rewards at the Harmia shop in the residential district.",
+  "source_sha256": "6cf68e8f461eb0cb797d6a79d4aee0131169575413ddc9271b72585d07327f72",
+  "status": "draft"
+ },
+ "081.3": {
+  "en": "Let's see, we have|{qty} so far.",
+  "source_sha256": "df43fd9d85394c536ffb8664211016bb5bb1cebb4280b2ef3405bcc6a057718c",
+  "status": "draft"
+ },
+ "082.0": {
+  "en": "Skill Boost",
+  "source_sha256": "390794b87f948e37313f5cb1a8c58e6a445434c276c251a22b835bdc817aaa2b",
+  "status": "draft"
+ },
+ "082.1": {
+  "en": "This fills your gauge in one go so you can use skills sooner.",
+  "source_sha256": "2e8534ad2490b57e6aaccc0774df214da25719a1312b365af7efd12262971bc0",
+  "status": "draft"
+ },
+ "082.2": {
+  "en": "{i069} x  {qty}",
+  "source_sha256": "a7e4956b6b9b11269cc6106946d5836e638fb1b726b9f13a81d0d22a0ea9569d",
+  "status": "draft"
+ },
+ "082.3": {
+  "en": "I use {i069} in battle. When I get the chance, anyway.",
+  "source_sha256": "b800d88184b285795ff0d0a8f8b42667668559ce38645d61ced64b61018155be",
+  "status": "draft"
+ },
+ "083.0": {
+  "en": "Scrap",
+  "source_sha256": "da66e1e0a0d5988b13265373e102157fde207374dc50287dd0c594a281220625",
+  "status": "draft"
+ },
+ "083.1": {
+  "en": "We haven't found any {i070} yet.",
+  "source_sha256": "2121e95fb12cf1b5fa0740f0565fe35c2e802e5a248e41926e0d45d6001e8967",
+  "status": "draft"
+ },
+ "083.2": {
+  "en": "Useless scrap metal. Someone at the weapon shop recycles it, though.",
+  "source_sha256": "b3ba67a65165911e247e09e18885a2e7255198543f35ae77a7d9a7dfe29da902",
+  "status": "draft"
+ },
+ "083.3": {
+  "en": "{i070} x{qty}",
+  "source_sha256": "9c9c8e7b8c5b58f4a9cf251a239c3bb5b74433441654244cc91c3adbc5fcc119",
+  "status": "draft"
+ },
+ "084.0": {
+  "en": "Scrap",
+  "source_sha256": "da66e1e0a0d5988b13265373e102157fde207374dc50287dd0c594a281220625",
+  "status": "draft"
+ },
+ "084.1": {
+  "en": "We have a little.",
+  "source_sha256": "a2e2a62e3da4014d9b70b6a2559c667ba5de0d8275aa53dff7f78e35be7cdf82",
+  "status": "draft"
+ },
+ "084.2": {
+  "en": "Useless scrap metal. Someone at the weapon shop recycles it, though.",
+  "source_sha256": "b3ba67a65165911e247e09e18885a2e7255198543f35ae77a7d9a7dfe29da902",
+  "status": "draft"
+ },
+ "084.3": {
+  "en": "{i070} x{qty}",
+  "source_sha256": "9c9c8e7b8c5b58f4a9cf251a239c3bb5b74433441654244cc91c3adbc5fcc119",
+  "status": "draft"
+ },
+ "085.0": {
+  "en": "Scrap",
+  "source_sha256": "da66e1e0a0d5988b13265373e102157fde207374dc50287dd0c594a281220625",
+  "status": "draft"
+ },
+ "085.1": {
+  "en": "We've picked up quite a lot!",
+  "source_sha256": "cdfa7bd6a27b4fa17f611efa3f52fb7113d0025fd320019385cdad17034c4eb3",
+  "status": "draft"
+ },
+ "085.2": {
+  "en": "Useless scrap metal. Someone at the weapon shop recycles it, though.",
+  "source_sha256": "b3ba67a65165911e247e09e18885a2e7255198543f35ae77a7d9a7dfe29da902",
+  "status": "draft"
+ },
+ "085.3": {
+  "en": "{i070} x{qty}",
+  "source_sha256": "9c9c8e7b8c5b58f4a9cf251a239c3bb5b74433441654244cc91c3adbc5fcc119",
+  "status": "draft"
+ },
+ "086.0": {
+  "en": "Scrap",
+  "source_sha256": "da66e1e0a0d5988b13265373e102157fde207374dc50287dd0c594a281220625",
+  "status": "draft"
+ },
+ "086.1": {
+  "en": "There's more than I can carry!",
+  "source_sha256": "0908afbc2dc4b49e69685accbd743f84499ba1cc414df498f35318b9c3ad13b4",
+  "status": "draft"
+ },
+ "086.2": {
+  "en": "Useless scrap metal. Someone at the weapon shop recycles it, though.",
+  "source_sha256": "b3ba67a65165911e247e09e18885a2e7255198543f35ae77a7d9a7dfe29da902",
+  "status": "draft"
+ },
+ "086.3": {
+  "en": "{i070} x{qty}",
+  "source_sha256": "9c9c8e7b8c5b58f4a9cf251a239c3bb5b74433441654244cc91c3adbc5fcc119",
+  "status": "draft"
+ },
+ "087.0": {
+  "en": "Thief's Kit",
+  "source_sha256": "e52927e63eb5087a035a1ced613ebe89bebd61bc816846756f4f3ef6f0195af6",
+  "status": "draft"
+ },
+ "087.1": {
+  "en": "We got this on our last adventure. Rufrain refused to sell it.",
+  "source_sha256": "e5b3c8cb5ffba230a0df61d11d87ccae4c74b0842eeedfa0d815988940925dec",
+  "status": "draft"
+ },
+ "087.2": {
+  "en": "Rufrain wouldn't let me sell it. \"A thief's life depends on it!\" he said.",
+  "source_sha256": "d193a16ef254ddc24c2f452a26f5081b90afb84964cc905fa16e060d358deeef",
+  "status": "draft"
+ },
+ "087.3": {
+  "en": "Every thief needs a kit. I can pick most locks with this.",
+  "source_sha256": "f8071dbf0fe189c5740a6040f468fa553a10863a6cd83703df88ac1a681c07c2",
+  "status": "draft"
+ },
+ "088.0": {
+  "en": "Thief's Kit",
+  "source_sha256": "e52927e63eb5087a035a1ced613ebe89bebd61bc816846756f4f3ef6f0195af6",
+  "status": "draft"
+ },
+ "088.1": {
+  "en": "Rufrain bought this in town when I wasn't looking. What's it for?",
+  "source_sha256": "57ab27943a1734186e0053098033c3ef43b8206a36335daae60e909db3549dd9",
+  "status": "draft"
+ },
+ "088.2": {
+  "en": "Rufrain bought these on the sly. When did he manage that?",
+  "source_sha256": "e56b452dc45b8ebac3749b17627badb662e5a5358f2fe8dd05a85ba22c7d64f2",
+  "status": "draft"
+ },
+ "088.3": {
+  "en": "Basic tools of the trade. I can open most chests with these.",
+  "source_sha256": "32a45f07da64f100f6b5b229f9f25ba035b6e2415c5c9f991c30a3f9a8a0eb06",
+  "status": "draft"
+ },
+ "089.0": {
+  "en": "Open Lock",
+  "source_sha256": "3b51aacc6fc49c1dee3bd3f46991983cca7cfd39f90afb3e59ddd38132ca2c08",
+  "status": "draft"
+ },
+ "089.1": {
+  "en": "A book with a picture of a key... A key catalog?",
+  "source_sha256": "79c332ba064afb62d9f8f7f962f91d397eb4d87456431abdd3680585c3b9276e",
+  "status": "draft"
+ },
+ "089.2": {
+  "en": "Open Lock. I can cast it without a book, but it pays to know the basics.",
+  "source_sha256": "6bb91769743c0f8b49cee48d3fefb9b806add5c3cdaa4ab8f97f38345db2cf22",
+  "status": "draft"
+ },
+ "089.3": {
+  "en": "Opens magic locks. We got it last time. Aria sneaks a peek when she forgets.",
+  "source_sha256": "082b6b08393dd0b91d9782a4b6c877d95bff2d9bd814dc729da88fdff65310e3",
+  "status": "draft"
+ },
+ "090.0": {
+  "en": "Open Lock",
+  "source_sha256": "3b51aacc6fc49c1dee3bd3f46991983cca7cfd39f90afb3e59ddd38132ca2c08",
+  "status": "draft"
+ },
+ "090.1": {
+  "en": "A book with a picture of a key... A key catalog?",
+  "source_sha256": "ab8dcd9ebf0fcca801a7ff42e998a19108edd9259c72f42d8c6aacb384fc02ad",
+  "status": "draft"
+ },
+ "090.2": {
+  "en": "Open Lock, for magic locks. Master gave it to me, said I'd need it often.",
+  "source_sha256": "73e51a8a7ebcbf802c0fc2b76dbf6f6cf58b37875d264c29f9206a4eb055de79",
+  "status": "draft"
+ },
+ "090.3": {
+  "en": "A spellbook. Aria said she needed this one to open magic locks.",
+  "source_sha256": "ccd6a62de606706670e15eb69d3e8a05488628df5625fe46521e387da168acfd",
+  "status": "draft"
+ },
+ "091.0": {
+  "en": "Voice from Above",
+  "source_sha256": "9d57b9a9fbaabf62f30257c54a4b701a21b7e85c84992e90e4bf22bd01f9eb0e",
+  "status": "draft"
+ },
+ "091.1": {
+  "en": "The world is much bigger this time. There are at least five dungeons. Find them all!",
+  "source_sha256": "30791771521e756d77d419193eef41784080abb51193d8f951bc812d259117bc",
+  "status": "draft"
+ },
+ "091.2": {
+  "en": "Find {i067} around the world and trade them for rare items at the Harmia shop. Good luck!",
+  "source_sha256": "7765f5077a39f45da4d26fb48122207ce97ffe9e7837e21618b8494b545f0449",
+  "status": "draft"
+ },
+ "091.3": {
+  "en": "There are many more battle commands now. Try them out and learn what each one does!",
+  "source_sha256": "bad79524e75f6a182aa3fa18be4acdaeae4cbbbf5d971ed0e161d333a8316018",
+  "status": "draft"
+ },
+ "092.0": {
+  "en": "Voice from Above",
+  "source_sha256": "9d57b9a9fbaabf62f30257c54a4b701a21b7e85c84992e90e4bf22bd01f9eb0e",
+  "status": "draft"
+ },
+ "092.1": {
+  "en": "Having trouble? Try playing with just the cursor and the confirm button.",
+  "source_sha256": "111f3929c42fafe7561fc45b72517bded0262fae4db277fdd741381c57d84615",
+  "status": "draft"
+ },
+ "092.2": {
+  "en": "Hard to click a mechanism? Stop moving the cursor. It'll snap into place.",
+  "source_sha256": "a765d0ddeaa1ba1488f15c6ae55a0ae43d6bf9bab3c3e09bb70ba36d13680a47",
+  "status": "draft"
+ },
+ "092.3": {
+  "en": "Battles too fast? Press Start to pause before issuing orders.",
+  "source_sha256": "9af5d5fc980ddae1a8fa5e5517f80446848d2305cb4294ea2093aa5e10df4da6",
+  "status": "draft"
+ },
+ "093.0": {
+  "en": "Old Man Apple",
+  "source_sha256": "1f490f4255a81fecc716af0729d98f70b3cd90497a34f466639c435502dfa5a9",
+  "status": "draft"
+ },
+ "093.1": {
+  "en": "Old Man Apple! I love this book. Mom used to read it to me all the time...",
+  "source_sha256": "6d6badd7771023c2e3c7ee5e2d99aff96635484e2d33d28541567833ad500428",
+  "status": "draft"
+ },
+ "093.2": {
+  "en": "Old Man Apple! It looks innocent, but the story was so wild it went out of print.",
+  "source_sha256": "ce38cc826abc7594653ca68e8ecea139962ed2217bd302bb7c01f123db03a5ae",
+  "status": "draft"
+ },
+ "093.3": {
+  "en": "What the heck?! An old man fighting an apple monster for 200 pages straight!",
+  "source_sha256": "7b62c8d8e021c4980bf20f8404bfe43c0562de0d1bac0dc13dae65a909f4981c",
+  "status": "draft"
+ },
+ "094.0": {
+  "en": "Platinum Crown",
+  "source_sha256": "20b3e40fa9d83339ac8fbfb8aa7095db5d43ebe1a7411a2845a29114080b75ca",
+  "status": "draft"
+ },
+ "094.1": {
+  "en": "Hail me! I am the king!! Wh-why can't I stop talking?!",
+  "source_sha256": "b1ad30e1f3c1ee0922f1e726b3ab27aae97f4385ceec8d112369bdb4aa85b429",
+  "status": "draft"
+ },
+ "094.2": {
+  "en": "A crown, hmm... Even Til looks quite regal wearing that.",
+  "source_sha256": "b1f53d5d8262324944b74fb38d1f77fad7e4e6bd8ddb86d3d592b3ce710fe209",
+  "status": "draft"
+ },
+ "094.3": {
+  "en": "Pricey crown. Nice work, and the gems... Huh? Something odd about this one.",
+  "source_sha256": "335e00306d37394aaf16bca98d66c60302b35f3ced9dfff043172557ebb5a625",
+  "status": "draft"
+ },
+ "095.0": {
+  "en": "Platinum Crown",
+  "source_sha256": "20b3e40fa9d83339ac8fbfb8aa7095db5d43ebe1a7411a2845a29114080b75ca",
+  "status": "draft"
+ },
+ "095.1": {
+  "en": "Lovely silverwork! That crown suits you, Aria. You look like a princess.",
+  "source_sha256": "7ad07232ff5d4869e87ed7faf26420f8b1a0618b2a2a49f0f17f9c27669d2be4",
+  "status": "draft"
+ },
+ "095.2": {
+  "en": "Oh ho ho ho! Call me Your Majesty!! I-I can't control my own mouth!",
+  "source_sha256": "052a2694d743c283b992d4fb6b153ea1b863c9e0cff39d6ce4e09a531fa4cfc5",
+  "status": "draft"
+ },
+ "095.3": {
+  "en": "Royal jewelry... Looks expensive, but that gem has a dangerous gleam.",
+  "source_sha256": "c4fc6198f83fde951295f1ae01b23902e0dd0a674e110b48623044411aeed80a",
+  "status": "draft"
+ },
+ "096.0": {
+  "en": "Platinum Crown",
+  "source_sha256": "20b3e40fa9d83339ac8fbfb8aa7095db5d43ebe1a7411a2845a29114080b75ca",
+  "status": "draft"
+ },
+ "096.1": {
+  "en": "Wow, that's an expensive-looking crown. How does it feel, Rufrain?",
+  "source_sha256": "516e02c4de20ba024ec89b2894dc82ff49fcb45675e15917579a36a1d4311a28",
+  "status": "draft"
+ },
+ "096.2": {
+  "en": "A lovely crown, certainly. Do I sense a touch of magic in this gem...?",
+  "source_sha256": "65ce99f46fb504ec49c16cedd2c482ce722263e110a9ccfb6c47aef423136044",
+  "status": "draft"
+ },
+ "096.3": {
+  "en": "You peasants! Lay all your treasures before me!! Wh-what am I saying?!",
+  "source_sha256": "f6d8e31aa4cc2fbdfc3ac6e2728789581eeaaab70b17ba637a2633f8bd04160b",
+  "status": "draft"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "AREA5A.OVR:0070b2": {
+  "en": "I can sense a battle...|It's farther in.",
+  "source_sha256": "1eb7ff0be8218e54d7007175664ab469b29766587bbcdb212d2e88bd1930cca4",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0070d1": {
+  "en": "Tch. That bastard Ragnarok...",
+  "source_sha256": "db385ea292c51652bd9259dee91c5f09b7fe04401a03f6c2ba4e20909503348c",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0070f2": {
+  "en": "All right, let's go!",
+  "source_sha256": "42fbade5f9a51d5c92b134cc18b5d5cd4bf594be2c3f3cf48f13d18ef8e1885f",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5A.OVR:007346": {
+  "en": "What the hell was that...?",
+  "source_sha256": "66e9fcf6123c64016e5c8cee708013453354257e20a3c67ca65a68687ef72a77",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00735b": {
+  "en": "I saw something familiar...|It felt like someone's memories|were pouring into me...",
+  "source_sha256": "00969b2bc45f323b2e1420ce3fa405bcc175e7ac74d3b6ae0fd15da52a0327e1",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0073aa": {
+  "en": "That must've been Sheel's memory.|A piece of Sheel's... heart.",
+  "source_sha256": "f7cf1e901c5cbd04e9c398318b71fd485daf456e9522724599cea33b0231bad7",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0073e5": {
+  "en": "No...!|If that's true...",
+  "source_sha256": "63aa86d5437f1e5ffab5b58a39ed8c703422b121c8fc08081ae7376e89ecd680",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00740c": {
+  "en": "If it's true... what?",
+  "source_sha256": "92aad4cae7f88b8e649911b8de24360e2c28288fa7b34211d422d222d1e707fe",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:007425": {
+  "en": "If that crystal is part of Sheel's heart,|then her memories of us...",
+  "source_sha256": "c97f31a2c1764a0b18cbe25926c870fa42d32053bdc765265d5a9938755938d5",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00746a": {
+  "en": "She's starting to lose them...|She's losing|her human heart!",
+  "source_sha256": "cd74259054b55e94fce7cb3b3bb3782dababeb926e94f2b54b76702104648da1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00749b": {
+  "en": "Damn it... Are you serious?",
+  "source_sha256": "f3a4c7fc1bf89e75a374c8a242ec55fbd4bcf888bbd4bb499037c7824639ba8b",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0074b4": {
+  "en": "We have to hurry!",
+  "source_sha256": "9868ec9c25e3e4c97a570a9b2280fe093d88f56f220f420724b7d49baf6443a1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0074c5": {
+  "en": "At this rate,|Sheel won't be Sheel anymore.",
+  "source_sha256": "77a74915519bfd02cb684978074a021893263f8f71fb84deabfb4f0d8fb85203",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0074f2": {
+  "en": "Sheel will turn|into a real|monster!",
+  "source_sha256": "580f19301a9f86183ac1abc27dc5e77965e28ecc34bfb160caeda038328b3b3b",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:007523": {
+  "en": "I understand.|Let's hurry!",
+  "source_sha256": "fab02242acc1126c5598530e784ce2646c9b5091bd170baedb8830afa9d0d2f7",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0078fa": {
+  "en": "It's a monster.|Wow... Someone took it down in practically one blow.",
+  "source_sha256": "d1cf715b1cab1844a20320e67ab41e5b6ac07035a7e47df9474b1217266afdee",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00792f": {
+  "en": "Did Ragnarok do this?",
+  "source_sha256": "46b96c21df31c337725b2414aed38cf6f289154d486598864af5cb3ce558a371",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA5A.OVR:007950": {
+  "en": "Even though the beast is dead,|I can still feel its tremendous power.",
+  "source_sha256": "b5ffb6410c6ea465cbc5ddafa282212dcfe9203ec44486bd75621d13606f00eb",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:00797f": {
+  "en": "He took out a beast that strong in one blow...|Ragnarok's more of a monster than I thought.",
+  "source_sha256": "25adff5b51aa639b44fc3f64e7abeaf1bfc115dc61730bebd33b8895685b59e6",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0079c2": {
+  "en": "There's only one wound on this thing.",
+  "source_sha256": "8f2938aeb8a82c45fb6dc796c9f702792bf7c79a2846ebf44d0cbf35a3bacc65",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA5A.OVR:0079e3": {
+  "en": "One hit was all it took...?|Damn that bastard Ragnarok!",
+  "source_sha256": "239b42b384d50efbb9e83fe71da7afc01019207c1d01e97c4d09e4836dcd9611",
+  "speaker_id": 4,
+  "status": "draft"
+ }
+}

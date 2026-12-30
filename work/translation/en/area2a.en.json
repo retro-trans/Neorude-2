@@ -1,0 +1,2372 @@
+{
+ "AREA2A.OVR:005c62": {
+  "en": "What's...|that...?",
+  "source_sha256": "f7fd30de506cd264c3702de65df6d4bea67caf81e828398429ca845a8a01d277",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005c79": {
+  "en": "I wonder.|I've never seen writing like this.",
+  "source_sha256": "9fef0a49282abf8c2e967dbdaf69e748c3961c0bee53350e5d827f4700fd39eb",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005c9a": {
+  "en": "Can you read it, Rufrain?",
+  "source_sha256": "cca47f1a63700b6550c967a941d40c6ff8bdb8a2f7f65daf18770c88f1048169",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005cb3": {
+  "en": "Hmm...|I forget how you say it...",
+  "source_sha256": "09d6348b03d94beae7851a659cfec103485b5803016c2f0b492971463c08243d",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005ce2": {
+  "en": "But I think it means|something like \"Shoes off.\"",
+  "source_sha256": "b3be018bc02dae07e1a96307fc08ab75dc9e458bf144e25019845966fa8eaedf",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005d1b": {
+  "en": "What?!|We're supposed to go barefoot?",
+  "source_sha256": "1001a09819feca1dbe8119134369eb5cd5e0f92ebb6a2611d1b2e8f9bdca4fdf",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005d3c": {
+  "en": "Yeah, that's right.",
+  "source_sha256": "558f681d95f09be40f1fde7bb1ef7ef289c54eb69edabe72818a47f4dc355617",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005d4b": {
+  "en": "Back East, you're supposed to take|your shoes off before you go inside.",
+  "source_sha256": "9854d64b4ae1651f0afcfc6e104ed25a90876f5c4bb67087e8bb2685c46a4990",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005d88": {
+  "en": "What's... the East?",
+  "source_sha256": "1ed7f47fc92dae4b6713e5d093fe1ca797f750845907f648ce4bb6d66c7f9898",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005da5": {
+  "en": "It's a country far, far to the east.",
+  "source_sha256": "c0c57e00600fcbdf3a0c65df6f36bd420bae012c5b9b2f5d4d10918ca2390572",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005dcc": {
+  "en": "So...|What do we do?",
+  "source_sha256": "5e87ceff30577f342b25d355da56fa0af9e7ccd1ffb8fa144c096a4fc947348e",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005def": {
+  "en": "Let's see...",
+  "source_sha256": "362d86018749cf346d92b2455284b5fad2ac2355d7042529fc4105dbbbc0423f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005dfe": {
+  "en": "Let's take our shoes off.",
+  "source_sha256": "c89b66a084e06101a91856360a17c8b8aafabf0b25297a741df0eaaf08f50e14",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005e13": {
+  "en": "Really?|That's a surprise.",
+  "source_sha256": "f817cfc22290301afee2c4869c812ccc7f25f2556a4092e4fb1b8d361e21dece",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005e2c": {
+  "en": "I thought you'd say, \"Walking around barefoot? How filthy!\"",
+  "source_sha256": "39207615dc19a7a37cd7f135b9ab15d2a12df23d996725c9af7803d7364e620b",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005e69": {
+  "en": "Just the opposite.|If everyone takes their shoes off, it must be clean inside.",
+  "source_sha256": "aa9f4d6cb03bb3580a165872bbbf64a21be1f2cbd5aeb7ea9160856b34515f23",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005ea8": {
+  "en": "At least it's got to be|better than some grimy dungeon.",
+  "source_sha256": "9a1ec690a1eeefa3476afeab9c1a14fe3d0deaf751fa53229e375bc5843a1f51",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005ed5": {
+  "en": "You think so?",
+  "source_sha256": "40f78eb6ffa5c59f38203b2a2ab6ce6c8e259a595462f94fcd95910bbd7e56e5",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005ee8": {
+  "en": "Come on,|let's get moving!",
+  "source_sha256": "795fc78be3474b71092412c8b3d18d1323b3477f8f16bbd4fe4758a4bd508f62",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005f03": {
+  "en": "Hey!|Hurry up!",
+  "source_sha256": "700e4c958f5e7c8fcacd924faa0c81c58e86dc3fa72785058cbf8a5b5c1f631d",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005f1a": {
+  "en": "J-just a minute!|There are so many straps...",
+  "source_sha256": "f4fcf56da96bfdcfbaca151323dd3091f71efa1c25c5f3c411fb131873d0d127",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005f55": {
+  "en": "That's why I told you|not to buy those silly boots|with all those straps...",
+  "source_sha256": "67a2207b7b3d10ceb264cbb63db7d98778e503dfc1452ae26ee601f74dd55400",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005fa0": {
+  "en": "Til...|Do you need help...?",
+  "source_sha256": "9f2cff420511cf972cc4c3564860ac3ef1ce7a0a7b887be0d4205355120e418f",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005fc1": {
+  "en": "No, I'm... There! I got them off!",
+  "source_sha256": "fdc26bc02c9b8cfbb8f7f9a0be7b46e63f6b3a5a23e90f99863bd60649cf544e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005fea": {
+  "en": "Come on, let's go.",
+  "source_sha256": "50fadde13b7bc6bacaf2791dacc41f20c164e47b5c3677bcfea738e9016f8bb8",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:005fff": {
+  "en": "It's a country far, far to the east.",
+  "source_sha256": "e3c3fa1f98da9a8dcb7b28309625a11d308e53d81b684189699c7843019b1989",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006026": {
+  "en": "Hey, wait a minute...?!",
+  "source_sha256": "ea27db6650b59893c7b847914bb88697be16a840c2b1b6122c3d3c4c00398406",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006041": {
+  "en": "My shoes!|Where are you taking them?!",
+  "source_sha256": "5de1be0a3ea1eb16ce1278ef8c987b1c08eb85225d01d70d6297fadbaa395913",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006068": {
+  "en": "Oh, boy.",
+  "source_sha256": "f5f63d487d14f8d89437912222327e95df928df04aecd8c7746e94f73679760c",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006071": {
+  "en": "There they go.",
+  "source_sha256": "cc5b20466fba0d98fb0abcca79256ec3360d60ed9026a3b8712cfa7d020f03a6",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006088": {
+  "en": "Aria...|Are you angry...?",
+  "source_sha256": "9ec618ae652684e8fbda7949785737ed67073fb2ce2a2e9e4cfba5881b2e4184",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0060a9": {
+  "en": "Of course I am!",
+  "source_sha256": "4402ea77137213793c2f439afd72a657ec4839f92f7d5f032692ed911205bc76",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0060be": {
+  "en": "I spent 34,000 golda from our last adventure|on those shoes! They're brand new!",
+  "source_sha256": "99a399a6df1f893ea25a5c4be199e88207ff0a38a3905b6c5f4c04d483d4c458",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006113": {
+  "en": "That's more than my sword cost...",
+  "source_sha256": "03f434ed260666963709fc8b652e6bced02c4488180d51448ade346b09576a99",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00612c": {
+  "en": "All that cash on shoes...|I can't tell if you're cheap or if you just love to splurge.",
+  "source_sha256": "490b4e1c65b38df24a235f0d8d4ceee7267a176617f007bae4b322f65698774b",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00616f": {
+  "en": "What's wrong with that?!|I like to dress up sometimes! I'm a girl too, you know!",
+  "source_sha256": "43735b1a133b609b1868260745b15bed9583c83ad8f1631f2a6f2e84dba1dd99",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0061bc": {
+  "en": "Do girls...|dress up...?",
+  "source_sha256": "f87544f60cfa4ddae89b9cb2364ed0e1d124840361d9b8e5eda48c13ca258825",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0061e5": {
+  "en": "Anyway, Aria, shouldn't you be going after them?",
+  "source_sha256": "e73f99b0417020cd740596366bfdbf6781fa0fdfe9f62d735875b5c7f6786f4e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006216": {
+  "en": "Oh, right!|We're going after them NOW, got it?!",
+  "source_sha256": "9cd931c27e0bc4144bf1c61ef7f0737aac197157a90aa5fe572a09f8c760bf74",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006249": {
+  "en": "Can't you tell?!",
+  "source_sha256": "84b442dbfecc0535a500aafea1f67b08f6d18eb70fdf669057a634c9992ebf0a",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006298": {
+  "en": "Yeah, you could hurt your feet walking around barefoot.",
+  "source_sha256": "79760196aa5bff0be42c8a7543d4ef4b9d59a3932a2a94c9c49b9c1f98ce138b",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0062c3": {
+  "en": "Exactly! And those shoes weren't cheap!",
+  "source_sha256": "4e41fb1a9aa559b844f3e80cb174ffc2d213c6f307dda7bc857bbf8cf2a3754b",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00635b": {
+  "en": "Hey, you aren't going outside like that, are you?",
+  "source_sha256": "0360f217a28c27197546dcbe75be8652b1f5651e8c75509f400b6b166a979bac",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006380": {
+  "en": "I don't mind.",
+  "source_sha256": "942c003915ce5be97f6f40eeb8d287448fa31f38ed28b3b0e23adde55f232782",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0063dd": {
+  "en": "Do you hate going outside barefoot that much?",
+  "source_sha256": "2ccea3d5f9dcb026a246f82f1cdeeb7692ff017269678d95d0063ec4757ba68e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006400": {
+  "en": "I {w9}ab{w9}so{w9}lute...",
+  "source_sha256": "c2c60f9eafed0d1ed46212022b871ad90c919a743da49179e6ff419f75c46a6a",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006411": {
+  "en": "...{w9}ly{w9} HATE{w9} it!",
+  "source_sha256": "0d814b4693d132dfe671e42af0ea889b680edf8eb3c46cabcb793c89120a83e6",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00642c": {
+  "en": "I'd better stay inside. Aria will be mad if I go out barefoot.",
+  "source_sha256": "73260b13d3194969fb8d3e1205a9d86ec2bf2fd6f69ca03fc4f9518952c1e3a1",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006459": {
+  "en": "I am NOT going outside!",
+  "source_sha256": "65031649ece4b85842aef2c1c9dc4e018a20168bc976438f5c6a3903f98460c7",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006472": {
+  "en": "Let's find our shoes before we go outside.",
+  "source_sha256": "19528f7502bdaeba74a254a09f1e76f6490ff6c9f60936f874729268adf98966",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00649b": {
+  "en": "Is this Eastern writing too?",
+  "source_sha256": "01fe6834cb3f0ed2e1d53cbb5a8e901c0d9975bf431ed984d8aa88c7554d4f87",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0064b4": {
+  "en": "How am I supposed to read|these strange symbols?!",
+  "source_sha256": "6f8aa65da878078aa047b144fa58307d50d5d997cf05b1b686119edbf2f17365",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0064df": {
+  "en": "These symbols mean{s6}...{s2} I forget.",
+  "source_sha256": "f306cc95ad54cf747d6fb95dd607262e85dd4977e3b26dbf255113ec4cfec720",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006506": {
+  "en": "Whoa there!|That's one hell of a welcome.",
+  "source_sha256": "9f1df4fc5a950ba454d5144ceae39876f4143c742b6c639cb87ab7880e6ee51e",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006529": {
+  "en": "Are those supposed to be spears?",
+  "source_sha256": "ff11ae223147fdc0e42270f0bbdef64b11bec0c216b6616519ce11dfb0f7ee44",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00653e": {
+  "en": "They're funny-looking spears.",
+  "source_sha256": "2f2f70f1e8dd0578465802f44a3fa4ed3793c9859ad55103d155fe55fca59997",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006555": {
+  "en": "Are they tree branches?",
+  "source_sha256": "d1cff8401facbc1f04ab93cf17e6c63b54e48bcf507620ee5c2018ff8b82543a",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00656e": {
+  "en": "That's bamboo. It grows in the East. I hear it's really hard to break.",
+  "source_sha256": "880a158a6258f58124f2df3024fb56adbb15655bd0310d99174325bd4ca3fcdf",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0065a9": {
+  "en": "So all you have to do is sharpen one end and you've got a weapon.",
+  "source_sha256": "3742f9b99f00f91a3c7657f2614e89abfc29ea95efc5a2dcf61e766df0911ce9",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0065de": {
+  "en": "Wow!|You know a lot, Rufrain.",
+  "source_sha256": "862f85889e27e01c58cd6874dffd21e3a7f0e983a31b67340ab22163bcd88d05",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006603": {
+  "en": "...You're not just making this up, are you?",
+  "source_sha256": "58603d6f38458996c750a5087f80dfd303647c148521fe8a6a2d8d4664014117",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00662c": {
+  "en": "Making it up...?",
+  "source_sha256": "c1b5f40b15b8e7af51e72b9f2c0abdafb0b3335c3c13db7d1dd661785cdb0a9a",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00663d": {
+  "en": "Argh! It's true! Take my word for it for once!",
+  "source_sha256": "73fe88760803af27012ae6e62eae3262bad6ce3afe1c4a65f27a19cb58728de0",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00666e": {
+  "en": "Let's keep going. Just don't touch those.",
+  "source_sha256": "dc87729834ba09cdf450069e52bbca1d27203f60da5faeb2168d54e21c27c7e6",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00669b": {
+  "en": "My shoes!|How far are you taking them?!",
+  "source_sha256": "f84fcd27bda8b11f8d36a305d9ba9ba17def0c0122ac23410340d480f1e28128",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0066c0": {
+  "en": "I wonder if that person in the kimono|collects shoes.",
+  "source_sha256": "cd05636b10f6071254c7346fe61774ecdc054b3f5d5f9b101e0a8093701a9fde",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0066eb": {
+  "en": "You might be onto something.",
+  "source_sha256": "bc18c0ad935f64bae6c914898b128e20929e5f168038522873f0f32e86061a1a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006704": {
+  "en": "We think stuff from the East is exotic.|Maybe folks from the East feel the same way about our stuff.",
+  "source_sha256": "372c7a4789ea25bdbe151e49f3e5d02f2e580a504508773c71424b8fe53fc9f7",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006763": {
+  "en": "That's no reason|to steal my shoes!",
+  "source_sha256": "4b7c9fea85410cbe31d895feb4c3a1eecddff38108f6584bbd4c404c82acb524",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006794": {
+  "en": "Well, fair enough.",
+  "source_sha256": "73b88152f6df51acd10bc394c660672821b110650134109aaf1b4a62d4b0e0a9",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0067a7": {
+  "en": "I did it!",
+  "source_sha256": "018e1431a3f6a76648404494ea5dd9431dc6d449fa88e079fb7e2a43694e64c3",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0067b2": {
+  "en": "Whew! I made it through somehow.",
+  "source_sha256": "74faefd8ed12429613a3f01458ffc08e77c6620578a6745021f0db51da5856c4",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0067cf": {
+  "en": "Oh yeah! Nailed it!",
+  "source_sha256": "001a01dfbdc478cd3cb87c4a679f17b311a57da12c95b5e34a9138721554de78",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0067e8": {
+  "en": "Ow, ow... I'm a mess.",
+  "source_sha256": "76ee73957dcb99e5da750171be2138a719d8e85d95b9ae7b952173b7b1a8b932",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006801": {
+  "en": "Ouch...|I'm never doing that again!",
+  "source_sha256": "f52ff7f05bad54d16dbab21ec3ba604310d7dfde593ee75b9d089c0251ff9021",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006826": {
+  "en": "Gah... I'm cut up all over. Damn it...",
+  "source_sha256": "ea4401c78f9872a3456978e8aca3d837972b1b83af932fb400e1e00031f859f8",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00685f": {
+  "en": "That's pretty deep...",
+  "source_sha256": "694de7173b5efeaa1c795c55941f890aa26ae94ea7a9bd37663c70ec511a9632",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00687a": {
+  "en": "It's pitch black.",
+  "source_sha256": "4c1a5caa88850efc36704f33de5a935b9873a302bc98e0b9b1685d898599a539",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:006887": {
+  "en": "What happens...|if you fall in?",
+  "source_sha256": "4f27b5ea3ff19a88e44c17c97d4af34c29d3fca5320ae50e80659a677856330e",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0068a8": {
+  "en": "Who knows?|A bottomless pit, a bed of spikes...",
+  "source_sha256": "4b0e839f014a959a154c335836a8429503863e9e2d65dcf889ff37ab0db42e4e",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0068cb": {
+  "en": "Either way,|you won't come out unscathed.",
+  "source_sha256": "5df81ec27b9dd64328a733657298d463a8644f97e8a3ed822e54a48af0a4ac5f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0068f4": {
+  "en": "No choice. We'll have to go around.",
+  "source_sha256": "2f2d31cd6d6577d9a130a43834456e2b2c9463dd9652ea101a1e8dbaac40468f",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00690d": {
+  "en": "Hey,|where are you looking?",
+  "source_sha256": "66d576c90f9b39b38dc06f003486e4985fe672464b9e0852a92cbf23a7f5393f",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00692a": {
+  "en": "The shoe thief went straight down the hall!",
+  "source_sha256": "3264886f5c7574247ab858b9d2029946a838060ac53efa7b42b6754418c3ef38",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00695d": {
+  "en": "It's time for the MUSIC QUIZ!",
+  "source_sha256": "6301e9eb4de4a280004d38ee403b3f371664fd0a2bdb83cc13965db549b0e52b",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006976": {
+  "en": "Sit on the cushion you think has the right answer!",
+  "source_sha256": "2009ce144873d301760ffdb0420f223b0b89a2274954f2b39bb69376e9d21a13",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00699d": {
+  "en": "Next question!",
+  "source_sha256": "ec3b230fcfe7ec4d66abd3a3d620d37228e7adf393ff5d510f119ccb11bcd6c7",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0069b4": {
+  "en": "Cue the intro!",
+  "source_sha256": "69ede0ff9710ef05a36832aae7a76aa85444d6275e88903b56225fdcae975f60",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0069c9": {
+  "en": "What?!|Where did that come from?",
+  "source_sha256": "66ebc95632bf8a2c0651bfcc15ed0ed2e84c8d3b8494c77fd20e23e583516038",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0069ea": {
+  "en": "\"春\"...?",
+  "source_sha256": "b660b7a3badc0c2d4def67ff844f1ddcb1c00db73923419b2ba5302bb4774416",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0069f9": {
+  "en": "What does that symbol mean?",
+  "source_sha256": "d5386c609f107370d80d43501a4c75209fbed724bf3fbf81c1d40853c8660f60",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006a08": {
+  "en": "Is this a cushion?|What a tacky color...",
+  "source_sha256": "793c5513685318ccc69368e5a71d2944e3d55c7f3d3fb27c9842c907d4315354",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006a33": {
+  "en": "\"春\"...?|It looks like an Eastern pictograph. How do you read it?",
+  "source_sha256": "2990b383b72d86ed5b9b64de436170a26b2db6c8c8a274ce6acd045a4b2afbcf",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006a6e": {
+  "en": "It's an Eastern floor cushion called a zabuton.",
+  "source_sha256": "985e8c9e87625f7de03811a5b8576eb1d7d50555d89b1168abd906ff75893939",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006a8f": {
+  "en": "\"春\"...|Now, what did that mean again?",
+  "source_sha256": "ca9d63f69a35b118485ce9d7a06fdaeb195c4a4fe9cf43af2b7713e2e0e2579a",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006abc": {
+  "en": "\"夏\"?",
+  "source_sha256": "ca03921711e88beb80bb7dd412667cb85f3e0499e30da0a28b6b8b1b8989041a",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ac7": {
+  "en": "That's writing... right? Maybe it's a picture.",
+  "source_sha256": "b553022274b3658b1ababc8bfa0a8c80ea7362ab8abf399d3bf4be2b96088288",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006af0": {
+  "en": "A cushion?|There's a strange symbol in light blue.",
+  "source_sha256": "0b8d0f4b2e3bf7f83ec805620d998a33f41f86e908eae4174aa91cc610e8a5c3",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006b23": {
+  "en": "\"夏\"...?|I wonder how you read it.",
+  "source_sha256": "e1f6d500a8bd821dbc969dfe320a43061d628eeade74ea358f6dcc7e1590177d",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006b46": {
+  "en": "A zabuton.|It's an Eastern cushion.",
+  "source_sha256": "28564f0b823ae70e07ecb361e574577bea1a0eb3a16bf6837aa976dfe301f0a4",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006b6b": {
+  "en": "\"夏\"?|You say it \"natsu.\" I forget what it means, though.",
+  "source_sha256": "9d819c2e6277a01feff7968a69c8711f4b278972425431ba5eaaa3c54c3e0345",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006bb0": {
+  "en": "\"秋\"?",
+  "source_sha256": "5fdd11900af48a93f258e6e67442ee1a051fcde62e6965356be2826dc867d06b",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006bbb": {
+  "en": "I don't understand Eastern writing.",
+  "source_sha256": "4d577535bf9d64d124aa3b135b99fd83f445b363ea60f567165b47fdc473ede5",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006bd8": {
+  "en": "What a creepy orange cushion.",
+  "source_sha256": "a52fec80b5c28c8392ebb81b373bbc07185a8e80b6f6c3767b59d25b4b0a3114",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006bfb": {
+  "en": "\"秋\"?|They use odd symbols in the East.",
+  "source_sha256": "0da0bd2e028b95efc554bfdbf8aeb353bfa75be460abd82863ec9cfe2c17f763",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006c24": {
+  "en": "A zabuton.|It's like a cushion from the East.",
+  "source_sha256": "0cf1ee223c9b29ace486e2d2f6eb95f6a6b41451e0330361b9589c071cf1739b",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006c53": {
+  "en": "\"秋\"?|Hmm...|I forget what it means.",
+  "source_sha256": "8c1329a1e02d5473b06b5cc71e17e8c54f9f31d41f7bd72ee4b6425f19aa5f57",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006c86": {
+  "en": "\"冬\"?",
+  "source_sha256": "1212af592d071e36feac355f0c495d5c52a94aecd2aa55bd8157de27bb30234e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006c91": {
+  "en": "Is this Eastern writing?|I wonder how you read it.",
+  "source_sha256": "11eff23d818172a0c71b0dee2698b2a544bd0cfdcb5ee80dd7e5b8686cd7e49e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006cb4": {
+  "en": "Oh, a white cushion!|It's awfully flat, though...",
+  "source_sha256": "a7f908dccc69153a9ffb280c62ce54ce532bb018781045a296fe392af39fa4f1",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006cf3": {
+  "en": "\"冬\"?|I wonder how you read it.",
+  "source_sha256": "7fa0a57cae3e5dae9f1733af12c8a4ba367978ae4bd1272cdb5dbf4fb72520ac",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006d12": {
+  "en": "It's what they call a zabuton in the East.",
+  "source_sha256": "f0efff0ff041288f0420c697f75c2480d877b310d836d75c70e150f25671edf0",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006d33": {
+  "en": "\"冬\"...|Now, what did that mean...? I forget.",
+  "source_sha256": "85ba9d04eb56e27ed5c89069842496f80e82ba23dff8a4bf757f6d99e5b0f809",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006d64": {
+  "en": "Congratulations! Every answer was right!",
+  "source_sha256": "6ccef5f033f928e026becb011fe212e3a832533ce2309a0eac033ce7d7aa7d25",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006d8f": {
+  "en": "Hup!",
+  "source_sha256": "646c39b0ac697bf95a5c03942e9f9a00501ef2208104e7a2ce7afd8e4204894d",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006d96": {
+  "en": "There we go.",
+  "source_sha256": "4507f51f8d4796cea6daa015e98864063bd3f40ea723a841d1b108b5840116ee",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006da1": {
+  "en": "Oof!",
+  "source_sha256": "c3d630f3b359c9f62ac2c24d139b00760eab53e3791702ab0c85803a98a3edcb",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006daa": {
+  "en": "Heave-ho!",
+  "source_sha256": "9183d13a6338049e71976101adf6f6bfa964de49c40ade45e8e22d632a92d1b1",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006db5": {
+  "en": "Whew...",
+  "source_sha256": "4b472a7c1f5f4a834fe7fb4e36bbfa43f0a9776f3d2db2a3a6bf178e2df3a704",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006dbe": {
+  "en": "Down we go.",
+  "source_sha256": "38d6db74419406760a3f87bfaed75ebbe9dc852eda3b4d734d61c2ed5044a7f1",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006dcb": {
+  "en": "Ahhh...",
+  "source_sha256": "ea38a15ec3b38f622dd5f77a08e6469d26391dedfbad751facc746b4b648d8a1",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006dd4": {
+  "en": "There!",
+  "source_sha256": "c3d630f3b359c9f62ac2c24d139b00760eab53e3791702ab0c85803a98a3edcb",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ddd": {
+  "en": "Time for a break.",
+  "source_sha256": "658ac5826ea9bb4fd76ffe6da57b933a4b82cd5f02d96efd56a83e9b4b556c98",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006dea": {
+  "en": "Aah...",
+  "source_sha256": "f91f21169f3fac180c3659e00d433eb2e73d133badbe1fb8dea3e866a0d98862",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006df3": {
+  "en": "Time for a rest.",
+  "source_sha256": "4bac9c1350d064faf3c147de35a282321a53d2d593b14d66531f0681a8dceed3",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e04": {
+  "en": "Oof!",
+  "source_sha256": "39dd872e15b10df3f0ec2bbcebd824a7876aa8fe0b055ee83d497e1dd8eb7286",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e11": {
+  "en": "Huh? It won't open.",
+  "source_sha256": "2fb7bfda4ae9eea3b1c25d4328fa6ad4251a61e30debaeee91efff2019dbe4a9",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e26": {
+  "en": "I can't open it.",
+  "source_sha256": "5f0aaebb6f7609e262f6b4e92df52cb0b65811dc6101ed3f61910857c732ce22",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e33": {
+  "en": "Huh. It's not locked, though.",
+  "source_sha256": "293e5314d2f164f7c15c191a6ab66f10a96f2da566bb554de9a2a0b5ccc18a1c",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e54": {
+  "en": "Is it locked?",
+  "source_sha256": "8299e9174b1e6ece63af32e5640ec70806333131c9654430a9312ff5878e89bf",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e6d": {
+  "en": "What? It won't open!",
+  "source_sha256": "fe232d7449ae61024134657f90d9cc9971f239a04402ee1e0ad9da788c2be624",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006e88": {
+  "en": "It's not locked, but it won't open.",
+  "source_sha256": "e10686402fb408a013b7acb12f950ba1b2667cf3ea478ce885bd7805c2531811",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ea9": {
+  "en": "I can't open it.",
+  "source_sha256": "8920b32293c0c4aa14616a59c255ee9831ed6599d667f67f18b1463c23375312",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006eb6": {
+  "en": "Why won't it open?",
+  "source_sha256": "605a775877e3039af863f18c785dcb3ae2e2bbe16eabf2687f115d171509f04c",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ecb": {
+  "en": "Is there some other way|to open it?",
+  "source_sha256": "a62815602bade1aad36f207148e043860d47623ab0bb84ba7a559aa6c83b1f21",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ef0": {
+  "en": "It didn't open...",
+  "source_sha256": "19c1b775506e6ddd7e788e16354d83f4784bbe2fcbdfd6b2b1a9d030ac1d63b2",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f05": {
+  "en": "How do I open it?",
+  "source_sha256": "0d652424b87f4c36a46b98174f2f27374dc86e0c31dc2706958bcfea934f5802",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f22": {
+  "en": "It won't open.",
+  "source_sha256": "f5630bf2998e0067bcefd79852a5c0b6d71fc03b8dfe3b8aeec3b595dc20e2c0",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f2f": {
+  "en": "It's empty.",
+  "source_sha256": "4b147952227fdd2d28f38fea2c4d5b75367b23a782b191198735d2efe1104ab7",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f3a": {
+  "en": "There's nothing here.",
+  "source_sha256": "be1d0ddf4108b017dba3d51f8afd6233f84000f292f642c770814698079143c0",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f47": {
+  "en": "There's nothing else here.",
+  "source_sha256": "281ca11ef0fb03d3d510e8d4d49ff5a37c34c386a1ad3b7fd8faaf2bcd91d1dc",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f5a": {
+  "en": "I already got it.",
+  "source_sha256": "5eff9be6bcda62472663a48a6d7e1efcaf38bbfcb845afac44744de9d327c515",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f6d": {
+  "en": "I picked it up earlier.",
+  "source_sha256": "6dbe00e205604cc29e86f0848d65f91d7352df4a6a926f60b61d7a0ff8174251",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f7e": {
+  "en": "I took it earlier.",
+  "source_sha256": "00c3927ce1cf164606309dc547a37458f7b6865b59d878a63072d1a196957878",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006f8f": {
+  "en": "There's nothing else here.",
+  "source_sha256": "1832840d0b8e85ecbac3d317fea5681c022a64f4ac9dbe11bce6051e46acef9d",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006fa2": {
+  "en": "That's everything.",
+  "source_sha256": "2f7dd0ecc1f585146e047b8156e74e80870794800b6a1f0badac0fa4388861c0",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006fb3": {
+  "en": "There's nothing here.",
+  "source_sha256": "f5dd80743ba62ebd9c8a720d97c49019b3b375a60b5ef2d618318b4e4fee5afc",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006fc0": {
+  "en": "Nothing looks out of the ordinary.",
+  "source_sha256": "bd39458c3fe48bb6a19e5260458690b0098cbfabffebc94c365d6d362540b4b2",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006fd9": {
+  "en": "It's empty.",
+  "source_sha256": "fd191aa3f6fa82ec9cd21b6d4f2d57fc222b5e9de65abf74a795cef5fe5a943e",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006fe6": {
+  "en": "It's empty.",
+  "source_sha256": "4b147952227fdd2d28f38fea2c4d5b75367b23a782b191198735d2efe1104ab7",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:006ff1": {
+  "en": "春夏秋冬...?|How do you read that?",
+  "source_sha256": "3094fafe9fdf83a7110ddaa25e9fe68a3ee5209de5d23dbf182a6b69b8df5656",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007014": {
+  "en": "春夏秋冬...|What do those symbols mean?",
+  "source_sha256": "23b6032c4879d0855a31a38a64d44cfcd5ed3c1851761ea3795af99a26f1da39",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007041": {
+  "en": "春夏秋冬",
+  "source_sha256": "590ca96c7b471475a0dbac0ac8f4fe27f452055bdd855ccf14fe9250defa1c60",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007099": {
+  "en": "There's nothing here.",
+  "source_sha256": "f5d98b5479c3efece4e24d71f7d9655426868fd87992dbde88c51dd70b40bd7a",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0070a8": {
+  "en": "There's nothing in it. It's empty.",
+  "source_sha256": "2732719a67fe1708923c515bd67f71a4105e4074ee4d282c23601c2fafc2763d",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0070c5": {
+  "en": "Tch. It's empty.",
+  "source_sha256": "04e2fcc3a79d3bf3bd85be66c5a2262fb99e1e3724d58f7011df424de27f5a60",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0070da": {
+  "en": "Look, flowers on display!",
+  "source_sha256": "eed11cc28d4b2c78920d49fab0139677ab434374ab0df270506108a82aa4a237",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0070ed": {
+  "en": "Don't they look a bit odd?",
+  "source_sha256": "e1ec130674f48d6a1f2b947b1c8670dfb4c22a6fedc00a00fb3a03317ac3619f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007106": {
+  "en": "Flowers...?|They smell nice...",
+  "source_sha256": "de54d2d1bc539fdfa65af1a4f23ec260a590da1d84989f55c54677f505632d7d",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00714a": {
+  "en": "Oh, now I remember!",
+  "source_sha256": "1307b3cd5d81932c69ab71d1dd08e73d3d79953dda5f2b521fda0ddb9c0b66b6",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007163": {
+  "en": "It's called ikebana.|It's an Eastern custom. You arrange flowers to suit your taste. I think.",
+  "source_sha256": "d264992a0c823f9d56fc6a3dd7bdb2919b51819acfa6b6487542ae9d952aaef7",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0071b4": {
+  "en": "Arrange them? How?",
+  "source_sha256": "5364ae005f8030547d3ebc14d8794d30c4c1cd877b7636f184f88f9e4b1481b4",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0071d5": {
+  "en": "You snip 'em.",
+  "source_sha256": "61064367f8ebd189049eb134d82e71b229f686caa8e5bdbd94ea4b9e6afa9742",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0071e8": {
+  "en": "That's all?",
+  "source_sha256": "c328b5d57839e30e9d9af10f2a9d42a0d93c03e7106c8c6eed09a65063677511",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0071f5": {
+  "en": "Yeah, just cut 'em and put 'em on display.|Sounds easy when I put it that way.",
+  "source_sha256": "41240d47730bd4a71a5ccc56aba190951310f5efc7807a942cb31304a917a64d",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00722a": {
+  "en": "...",
+  "source_sha256": "56f6d16ab14077ba198ac522977632ea530545b43b5574ec756a57a45a448198",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007235": {
+  "en": "Why doesn't one of you try arranging them?",
+  "source_sha256": "be38047f43a62f10dd8efc368cf47aaabb824a364784cb097d909278a94a250a",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007254": {
+  "en": "Oh, but Til...|Maybe you'd better sit this one out.",
+  "source_sha256": "4e202ca4190220bf2cd20c7994b58de4e10c064772d0a8eeb524b94cf7afe2fb",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007281": {
+  "en": "...Why?",
+  "source_sha256": "54bd6f9ee4d6d35ab55b9298e3834bea9b3b3ff90c908cc6dba4caa11ce383e0",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007290": {
+  "en": "You'd see why if you tried, but please don't.",
+  "source_sha256": "04234f38946a88c2fec4e608db5271a6d20b639ae7d04d9420daf707841c169d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0072c7": {
+  "en": "Maybe I overdid it a little...",
+  "source_sha256": "fdc67d434f29c382a17a575cd5c9d3eefa969608a05bf0d912b7053f8cb5aecd",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0072e6": {
+  "en": "I knew you were clumsy,|but I didn't think you'd lop them all off in one go!",
+  "source_sha256": "5f52434723b3ba68570c90c8ebc938b2cf6d0e993c47adb636e95f9cbdb2f3d6",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007337": {
+  "en": "You never know when to stop. You cut the whole lot off!",
+  "source_sha256": "5eb5a7cb84eeef97bec99f1334648b2858ce975c8d6e524740c79504fe5fb16a",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007374": {
+  "en": "You're good at this too, Rufrain.",
+  "source_sha256": "641f1355c1c6b17be855d16ec7c799d8d167e994845f826b40c3586224971bbc",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00738d": {
+  "en": "Hmm... It's missing something. Can't you do a little better?",
+  "source_sha256": "a70288b47a10abe2d0bddef1e3f4a2966fe7759d0558a9b12b868c2c5b0c1533",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0073ce": {
+  "en": "Only 300 points for this masterpiece? I'll never understand Eastern taste.",
+  "source_sha256": "e42830d4a69746857e6ed6cd321cd128ae23b663629e572a238e278766ff6331",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007405": {
+  "en": "I knew it!|Aria's the best at this sort of thing.",
+  "source_sha256": "c066c941e2597786d3bc313a2aab180fddfab9b753550e761e3400a3c8ca78a2",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007430": {
+  "en": "Hmm...|Not bad for my first try, is it?",
+  "source_sha256": "1f5b1a2debb606cb190d75ca9cb84f503233ec255bc2a9a33ee9ce2900d93eda",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007459": {
+  "en": "Hmph...|What's so great about it? I don't get it.",
+  "source_sha256": "658c947e388ed22de2f0ceb8688cf36740c837195eb3e9136ba93d0732fa7cf1",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007488": {
+  "en": "All right!",
+  "source_sha256": "4333130c1e9791e7df1d4be94b9a91ed6cd064e4f48b7d31e1677c0366a06303",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007491": {
+  "en": "Oops...",
+  "source_sha256": "8267bf944b730a4628c347f8decf0b4e0f0c17d0b970766025255e261b240b52",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00749c": {
+  "en": "Hmm, a little here...",
+  "source_sha256": "17359d6edc072dea0ee2c0377818bfe513407cd7bcf136a9c060852ec720d1f5",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0074b1": {
+  "en": "How's that?",
+  "source_sha256": "b044aa46c0a51fce8c88c12bc21d5a2a973f0fd9b1f20334ed3723686e4d1b29",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0074c8": {
+  "en": "Let's see... I'd do this...",
+  "source_sha256": "d9a295c4bccb913fa47dffa6f3b3bbfbef8e47d04a75793f438021798a120d9a",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0074e1": {
+  "en": "Well?",
+  "source_sha256": "f9cba47182d26930da4877016b3e2abec96db2f16832143e33ae4d4ed1b64d57",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0074ec": {
+  "en": "\"All machines open\"?|What's that supposed to mean?",
+  "source_sha256": "5ce3aee05904e657d4b844b8a47bab60f418aaa4b512fe45b8a076b193064de4",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007517": {
+  "en": "A tapestry...? What an odd pattern for one.",
+  "source_sha256": "386eb2133faa3f56746f5d7316fbaba8abdee52d885ba7ea2d388f6e18547103",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007546": {
+  "en": "There's a rule about things like this.",
+  "source_sha256": "85bf8cf66c3ee9f657fe47119926f30ce70ac0ec675d79e186e752dbf8f6352f",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007569": {
+  "en": "See? I knew there'd be something.",
+  "source_sha256": "0651c17d396896dd4069b1cbddd2ebe7fe4e10f9b3dd0a3cb1134e4e2c07bde3",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007580": {
+  "en": "I wonder what this is for.",
+  "source_sha256": "4ee8e67f0df89a8b5342d8ebed88c2390e80ab1667f69440fe5da94d002a96fb",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0075a3": {
+  "en": "Do they have tapestries in the East too?",
+  "source_sha256": "b8433e4751cb4fca4c5133e9ab494a0de50e34e5324fe8da4efe0ac8df1ffc50",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0075ca": {
+  "en": "There's a rule about things like this.",
+  "source_sha256": "cb78e6ffaa2a48c3008f730f8f6af1cb16599b6c8fb628b4d845c9f9c41e623c",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0075ed": {
+  "en": "...Nothing, huh?",
+  "source_sha256": "3de5a37490f3233cdb66068d187fdeb185c71adb51ad2a4733c98d6db17b1f47",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007600": {
+  "en": "Cut",
+  "source_sha256": "bb12c4f6cc1a7b470809c30b40f62b5b6d43f4b7ba2f14b1f01b8acdbf3c7886",
+  "speaker_id": "2.0",
+  "status": "proofread"
+ },
+ "AREA2A.OVR:007605": {
+  "en": "Is it a bed?|It's so soft.",
+  "source_sha256": "5d0f56e4309e0238bc82b7d7d265c56968cd04ddb722277756416dd8930b2d6b",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007628": {
+  "en": "But why would you lay it right on the floor?",
+  "source_sha256": "c2484c5af878cd5972ca0db8ebce69def4498229d934810e58ac1e57102626f5",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007651": {
+  "en": "What's this?|A giant cushion on the floor...",
+  "source_sha256": "6208dc58dfcf111bfe78604a84ed16ab1893dc9aea3816951f97742f1982d024",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00767e": {
+  "en": "Oh, right.|I think beds in the East|look something like this...",
+  "source_sha256": "e0fe3bf3665f812ceecb6b9862d5bcaae54077deb4870115235fd05d90d55315",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0076bd": {
+  "en": "This is...",
+  "source_sha256": "9cc61852c424832dfe29ec0afdbf56a46b2dc06313e8d9f30800a566be379de9",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0076ca": {
+  "en": "I get it! It's for sleeping!",
+  "source_sha256": "c37f36a0250f57b7652b9fbb3469c08dd6e801fd1fa384989f331b2c23ed57d5",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0076e3": {
+  "en": "Mmm... So comfy...",
+  "source_sha256": "fa9026904ef8578827a3486813efd1a5db8bb9285fdb9ae9fabf987e3984f34b",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0076fc": {
+  "en": "Comfy...?",
+  "source_sha256": "a9d12cccba98997ac1aa25ba7b0cf8b754a91eb02337bffcf7347c10ec21b528",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00770f": {
+  "en": "...It's comfy.",
+  "source_sha256": "8dadc10d5047a67ff4a759bb10e501fc465ba0dff7e7f9b40f4c5e22c4b35d31",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007722": {
+  "en": "What are you two doing?!",
+  "source_sha256": "4584f410a6658d617a95c3b2dd3244f19c06da5bcecf5a36dbe0818796128d92",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007741": {
+  "en": "What do you mean...?|It's comfy, Aria.",
+  "source_sha256": "631d4815115aef09bdcec11cc8d0416bc7519f6e51b62d95e50fe2209b91eb58",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007766": {
+  "en": "Who in their right mind sleeps on the floor?!",
+  "source_sha256": "6b573435d4d951d71dfbb568ecc671bf5e30674ecd3e6872b7c359fb7dc01524",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007783": {
+  "en": "Sheel...|It's fine to copy people,|but pick a better example.",
+  "source_sha256": "7d4f8fdc1ba9b495d1a432866961ad1243298ba8d3d665f9b7cdf3d6fbb11834",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0077c4": {
+  "en": "...",
+  "source_sha256": "56f6d16ab14077ba198ac522977632ea530545b43b5574ec756a57a45a448198",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0077cf": {
+  "en": "I'm sure it's for sleeping, though.",
+  "source_sha256": "33cce5f9cef4550746a24666671da9d1b5a81c43a23fd688ee6323e0aa9f4633",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0077f6": {
+  "en": "I think this is for sleeping.",
+  "source_sha256": "27c0dba25fce226c47aaf8a126a53692e005931b8401ededbbc95c6217a7e1ae",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007813": {
+  "en": "I don't care how comfy it is.|Who just lies down on the floor?",
+  "source_sha256": "dff10f1cb25042e560c02c79db4385a753d13181411a4b2020b85e4a15ca9d1c",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007850": {
+  "en": "Now I remember!|It's a kind of bed called a futon.",
+  "source_sha256": "d224ac68fcb6d964379c05b9904cda073706b451c7465ab950d0cfad8f7f4277",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00787f": {
+  "en": "I guess Til|wasn't so far off.",
+  "source_sha256": "f35f18ae5cfff311b7f6d123bdea0d4940cd964310d5b3a6f56789e59aefbbbb",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0078a6": {
+  "en": "Rustle, rustle... There's nothing here.",
+  "source_sha256": "f9946bd6b823514ef72a61fe212a989dd6e2785ae033188c73c6effe4ddfb3d5",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0078c1": {
+  "en": "You have to be thorough|when you search a place like this.|You never know what you'll find!",
+  "source_sha256": "f6b9fe41c43d58c5619d19ba70b2cdca180f5c06f13e72c7b32ee5099903b1b1",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007908": {
+  "en": "What a mess. Nothing but useless junk...",
+  "source_sha256": "2ec8cb87195e8abec8b6c70e41fd7d7701ad29de6b3276cc15a945b55c5afeb9",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007949": {
+  "en": "Oh!",
+  "source_sha256": "87879116b219a05c2f33b2276f255022a49795759b9838df1d8bd2f7c7995d9c",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007952": {
+  "en": "So {i067} was in here.|I didn't even notice...",
+  "source_sha256": "8484c867be8dacb343b2748378a1a3f5ae40a8b6ce9bd8ec7584a216c5a855fa",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00798b": {
+  "en": "This is where we found {i067}.",
+  "source_sha256": "6b51a19062a35a7d90ba0718983894f459a5fa08e4113a08a1867687ae741901",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0079a2": {
+  "en": "Here's where we found {i067}.",
+  "source_sha256": "d311419c106f00d9d5518c8e873aab46e98a1e1539c01485a4f09e121fd3db43",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007a18": {
+  "en": "So what was this thing|after all?",
+  "source_sha256": "3f1356c172baf4a64dfbd6b8db8211bcc779e604a4e812524086d2fe76800094",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007a37": {
+  "en": "It's just a screen... right?",
+  "source_sha256": "3b116ed8e1e327e0624ea9026a62c3f083bb231dd1639813629b8b63d408f156",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007a50": {
+  "en": "They did hide treasure here! I knew something was up.",
+  "source_sha256": "9031e9289a423d8c2d9da15398748f42d5c7bb3faa596871c1e79d350625bb35",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007a87": {
+  "en": "I don't know what it is, but it seems fine.",
+  "source_sha256": "9c23e7213c152aa61d41623745438fc04249490194201115d1455658356571d6",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007ab4": {
+  "en": "Just a screen, maybe?|What a tacky shade of gold!",
+  "source_sha256": "dd508fb0c0d8be47f1252a7bbcd2c09d8c20199f1d83b208d2482945ff1e0eff",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007af1": {
+  "en": "I bet there's something behind it.",
+  "source_sha256": "629785eee7fd75074007d5d271a2c1b73af2f83090deb5c4b7ca7f366378ad94",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b06": {
+  "en": "Oh!",
+  "source_sha256": "87879116b219a05c2f33b2276f255022a49795759b9838df1d8bd2f7c7995d9c",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b0f": {
+  "en": "What was this again?",
+  "source_sha256": "500c1481684dfe4a02581055753b52381183826c3647318628529f643a26280e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b26": {
+  "en": "Haven't I seen this somewhere before?",
+  "source_sha256": "8d828582597aadb57052273f4d968e7b42641076345f38508e97ac62d1ee7574",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b47": {
+  "en": "I think it's called an andon.|It's a lamp from the East.",
+  "source_sha256": "d72f4ab58496365e10e206d840a5230adeb94572f3f89c2bb790a95762c8ec48",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b76": {
+  "en": "Something smells good.",
+  "source_sha256": "b4c734f254bfa30c4344122ec2e0e280ff16f2e77c2a442c468281532dfd301a",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007b8f": {
+  "en": "Huh... There's nothing here.",
+  "source_sha256": "8547c67c72f9e5cdbf163443cd9343a0528cd91e7e0ee9e0e4d4ca0eb1bc4ed8",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007ba8": {
+  "en": "I don't see anything special.",
+  "source_sha256": "b4a533e5739844d144293b1886e7107eb027564eea6b703954c879a74342d8a8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007bbf": {
+  "en": "Hmm...|There's nothing worth taking here.",
+  "source_sha256": "9e3025e0c64d003b7b1eeaf4aaf53341a6d9cd83b224e421b02339fcc9fddb36",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007be6": {
+  "en": "I'll look again.",
+  "source_sha256": "fb1417e1900ac114b0d143f3f756b59aa380e168612f1b0e97628fca9608578e",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007bff": {
+  "en": "Oh! Right here!",
+  "source_sha256": "e85cee861b19be48039d81af3c48b39211d8c938e4203cdfa8b019f026082c14",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c18": {
+  "en": "There's nothing left.",
+  "source_sha256": "087867ffe399c06181725cac4b72849caeccc1657b320703b478f76652c819dd",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c2d": {
+  "en": "There's nothing else here.",
+  "source_sha256": "e29e1539d3277223390b7cb8d8db173dcbd197a23b076da11ece26e5c3a0ec98",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c42": {
+  "en": "That's the lot.",
+  "source_sha256": "281ca11ef0fb03d3d510e8d4d49ff5a37c34c386a1ad3b7fd8faaf2bcd91d1dc",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c55": {
+  "en": "I can't check it from here.",
+  "source_sha256": "4f6acdd8968b4e022de7a3abbd06aa44558303ff78e66e9bc742eebef56c858e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c72": {
+  "en": "I can't get a good look at it.",
+  "source_sha256": "86447fc7e569713e0051af35174377e2c9e196679083d6fb210b987810e7a0f9",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007c8d": {
+  "en": "Let's find a way to the other side.",
+  "source_sha256": "4c10deb243851b679a463d95dc2d7762b5a0ec737e46e3cf491fee985d1e92a7",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007cae": {
+  "en": "We can't check it anymore.",
+  "source_sha256": "d7536116b4a1da97478bb6ea2f55097e9aa7fb74cb160e1ffb3284f94611d321",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007cc3": {
+  "en": "We can't risk falling in that pit again.",
+  "source_sha256": "fb8de3a102bbd42809cadd3a3b6905d526af342396de0080d180ca07a872d3ff",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007ce4": {
+  "en": "I can't check it at all, huh?",
+  "source_sha256": "dc242586428766b1f5275eca194bf5eb860e19a236f1e2abe0e1b75541542ea6",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d01": {
+  "en": "There's a chest over there!",
+  "source_sha256": "6d19f26947e651a06ade792230a49a13c8cee496a2cec9399cc02c87cdd2d72f",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d1a": {
+  "en": "Hey, there's a chest right next door!",
+  "source_sha256": "18d62d42ebf263de72e3e8f06770936d733e005ed1e86f6e5a3d4561158c718a",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d3d": {
+  "en": "Hey, a chest in the next room!",
+  "source_sha256": "916e1264352658fe2490751560d8ffa212e00ec3a85c9d99b0bbdf2ad1d7a767",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d60": {
+  "en": "I got that one already.",
+  "source_sha256": "20665522724f9a7c09e4dc93d783a40e0e8b22974f30e695713fb8df2c603b8e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d77": {
+  "en": "I picked it up earlier.",
+  "source_sha256": "6dbe00e205604cc29e86f0848d65f91d7352df4a6a926f60b61d7a0ff8174251",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d88": {
+  "en": "We don't need to check it again.",
+  "source_sha256": "807b6152965c604ec41f2dde6b052dcae2000ce9439af5035d9c04703cdb4a18",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007d9f": {
+  "en": "Hi, fu, mi, yo, itsu...?|Only hi, mi and itsu are red.",
+  "source_sha256": "c94b15c773b6e3a07fb240de46007c980566b3e016737f17512176758906e69b",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007de4": {
+  "en": "Hi, fu, mi, yo, itsu...|Some are red and some are black.",
+  "source_sha256": "f134b73af0aa39a09b2f2bd8937bf9ec9acea9d85f28030be6ca967aa750143a",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007e1f": {
+  "en": "Hi, fu, mi, yo, itsu...|That's how they count out East.|Hi, mi and itsu are red. I bet it's a code.",
+  "source_sha256": "1be04f226bfb9bfb8edf8c4c223de3ed483c0fd1340b85f480ae17695cfa8a62",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007e94": {
+  "en": "Whoa!",
+  "source_sha256": "c8028ac6163a2718301acd16a1ea7f23833019bba426f687ab27f68219e8c4ed",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007e9f": {
+  "en": "It's really slippery!|Careful, Sheel!",
+  "source_sha256": "5bb946d72b281e9726f482be2a60f6d6b9ba3dbfe1dd746c0ae5f18d6425040e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007eca": {
+  "en": "Aaah!",
+  "source_sha256": "d9fcaf53e44cfc664277cbf4b8018aef49d5a7f681e5fbea2742570338f36912",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007ed5": {
+  "en": "Ouch...|This floor's like ice!|What a dangerous trap...",
+  "source_sha256": "707556193cd8c07ca2479fc277dd596af809dcde28afb2b304f659969a38ed17",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007f20": {
+  "en": "...Are you okay, Aria?",
+  "source_sha256": "9ae6ad8704ddb090e3031a093952603f640f8c2b512762e2bb2d29be0ffaa811",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007f3f": {
+  "en": "Yes... More or less.",
+  "source_sha256": "7735b630e19cc38a08f8bc7b96708df4d674166f2ac069d3576b8abe8970c0d1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007f58": {
+  "en": "Whoa!",
+  "source_sha256": "fe525c48b88e8320ae7fa815df039f655afff4e84a180a55b8d70b72ba4808cf",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007f65": {
+  "en": "It's slippery! Don't run, Sheel.",
+  "source_sha256": "09104a409d795d5d44a5e705244f7d23796d02118e369b1ad39851bd055b005e",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:007f90": {
+  "en": "It's pitch black... Shall we go down?",
+  "source_sha256": "7da80d78654cc79efbf881db9233423fbbc29e6e17a4c567199fd723fbb554fd",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007fa7": {
+  "en": "I can't see the bottom. It's pitch black.",
+  "source_sha256": "ca45a8e57b49b37bcc7c30dded06980ddd1afb0fc097df9c44bff56382f13384",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007fc4": {
+  "en": "A well, huh... Suspicious. I smell treasure...",
+  "source_sha256": "e9b6fe0457f26cba598c9905c2ddbe7793c405ccea036f81526889fb23ca70ea",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:007ff3": {
+  "en": "Ugh... It's pitch black...",
+  "source_sha256": "fe5c018149686fb7aa8e185b4e64634e3a63cac09dd6abce5d73cc7ac0f5b152",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00800c": {
+  "en": "Til... Are you scared?",
+  "source_sha256": "9c15074855d36c7f64c9fa5287d837201bc3de6b3919d327c3d3e11486bada8a",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008021": {
+  "en": "Not scared, exactly... Isn't total darkness kind of creepy?",
+  "source_sha256": "5a7c987fc9da56e7bd5bf29f030e311494d1f6fa46a57f14b1509668043289f2",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008058": {
+  "en": "It... is?",
+  "source_sha256": "7fea4eb968da51d570d406de191cf4ae286c06ec986081c16b2be2639b8700f8",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008069": {
+  "en": "Let's go down anyway.",
+  "source_sha256": "9266ca6d4ea04b3ef06165b15761a6fb30107d72414b60c644aac105e049b568",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008080": {
+  "en": "I might as well go down and take a look.",
+  "source_sha256": "94dfa6a1dd1e981f154e7e973a71cb100c10f105ee58ccca1128e82253b10808",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00809d": {
+  "en": "Is this some kind of container?",
+  "source_sha256": "897b95a9a54194bb4274de5f6d9250a9728a2f6f0355129be0b9722921abae7d",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0080b8": {
+  "en": "Is it for holding something big?",
+  "source_sha256": "5d4f68dbdfb16fafa881cd94d1cfa19953fcda3341126f855c144ebbdb0636b5",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0080df": {
+  "en": "If I remember right,|you keep water and stuff in it.",
+  "source_sha256": "d9b969d46c683d395c8301efac011a96a649bab1d6b3cafcc960ca3b01f29dbd",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008104": {
+  "en": "Ow, ow, ow...",
+  "source_sha256": "9e4bc5dfc16b0e00cd9f30e222e38299beb9f1254e6e318cc1ef2f750340953d",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008115": {
+  "en": "Where are we?",
+  "source_sha256": "fcd73a6bf65ecaa3b36d55b7703c13429ad690548a5ca187241267d5697ec37e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008120": {
+  "en": "Nice work, Til!|You do come in handy sometimes.",
+  "source_sha256": "91a00dd8f65456535e8ee24682c44a4acde8f10041ee6d2c9a408d3dad57a86f",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008151": {
+  "en": "Hey, are you all right?|Did you hit your head?",
+  "source_sha256": "63f99776dcb8fe54701c4436c01b4c1138effeeda5c6d4faf2ecb75c9f3e14aa",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008182": {
+  "en": "Til...|Are you okay...?",
+  "source_sha256": "2ebde1fd045378848d79c20f75526dbb1f3acd967e9685fa2dbf79cd58df8607",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0081a3": {
+  "en": "I'm fine! Really! This is nothing.",
+  "source_sha256": "04e74222df80fb496c0a9c8aaca7ebd5a61f31ac42c1c89f5358d8bb6ad9a373",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0081ca": {
+  "en": "True.|Only a complete idiot could get hurt by such a silly trap.",
+  "source_sha256": "abbbb1dd4302c5b45cfa039aebf7ca0f16c21e8144dcc2818b09c3829a0c33d8",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00820d": {
+  "en": "Was that trap|really so silly?",
+  "source_sha256": "8d787cbd41b2351f910a13f97867522b2c0fd7c4ec527f94aa5f8682560a6d9a",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008230": {
+  "en": "You might even|call it a classic.",
+  "source_sha256": "ee027e2d84de2487c7006dde940334b7ea1460c5bae6e8d5fb20d950092f166d",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00824f": {
+  "en": "A classic?",
+  "source_sha256": "4fbcfd8ad82bc1e07549968c3acba22a3e13a4fe3945c4299c755bb1727c3823",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00825a": {
+  "en": "Doesn't that kind of gag take you back?",
+  "source_sha256": "f9cba98a9be02a91476eb0859d2f42dbfdceb0338d5a1f2d3d33007f3809aa0a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00828b": {
+  "en": "What's that noise?",
+  "source_sha256": "4ef4dde34ea440ed85a0ea55d9a50c8dfbc5d5a274207c339f821a2163e02638",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00829e": {
+  "en": "What's that sound? It's close by.",
+  "source_sha256": "5786dca6e8f4085a4b1ea17a1693e1e0675691be407ec3ad12dc58a9ae878b95",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0082bf": {
+  "en": "Something's moving somewhere. I guess we got it right.",
+  "source_sha256": "005d56a4400e2de5a54c93e5a53ac4e677fc20ed1b8d18a49031aa4a7ec1359c",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0082fe": {
+  "en": "Ow, ow, ow!",
+  "source_sha256": "746abf9212a21f37b519007f0852c355640a3d20f17b6965a69bac05de4b14bb",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00830b": {
+  "en": "Where the hell are we?",
+  "source_sha256": "a0a0aeafe1af1257be5f5f9e261dc4906adecf20e6c3ca1af817f8cce3d345df",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00831e": {
+  "en": "Underground, maybe...",
+  "source_sha256": "1d290207ac9d36f4893694d9140debfcce03ded5deb80c8a4ac00e789335f49c",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00832f": {
+  "en": "I think there are monsters here too...",
+  "source_sha256": "6f814fe150b5522e7ea6d9187abceb08556c43d6c2e20980af50062334a8b866",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00834c": {
+  "en": "Anyway, we'd better get out of here.",
+  "source_sha256": "6274562409f752ffc0d54f42739059408fd2e9fdbdd53ad0a6a3092fcc6ba492",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00836d": {
+  "en": "I told you not to look up!",
+  "source_sha256": "2d3565da2b14373cb40e17242a40eb9d2cd76f7f828608f4e892e4ee9f1f2d58",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008394": {
+  "en": "Ow... I wasn't looking!",
+  "source_sha256": "d5b132928d00cf26197aa1558166a58ce8968eaa8245e3a035c272c692f1f520",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0083b3": {
+  "en": "......",
+  "source_sha256": "091c1a04c5f6df88660dd0484e1b5c2d914fe991ef1b40dfe5194f45c34025c1",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0083c2": {
+  "en": "Is everyone okay?",
+  "source_sha256": "3aded7bf7831ecae37c25ae6e9e4f38e81d0f84ba36f82a5742e670ea414e5c1",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0083db": {
+  "en": "Yes, more or less.",
+  "source_sha256": "a58654b072b5c22031bacfa29df8829fd530f671f27d4b4ae643e59df5e6121b",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0083ee": {
+  "en": ".....",
+  "source_sha256": "787ed4abe0e8d1af7b9b5fbc7c9dfa9729c5ac44f338290e6e62cd961010b3b0",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0083fb": {
+  "en": "What's wrong, Rufrain?",
+  "source_sha256": "ae23fc551e7a3b1d445d2c87c4be671e4d3bf79e05160a239feebefec99e01d3",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008418": {
+  "en": "Oh! Uh, nothing. Nothing at all! Back to the adventure!",
+  "source_sha256": "b3a6163ef43c309a9f4253359fbe3a6b79d5c1d3e9418af3422f938db4666986",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008457": {
+  "en": "Whoa, a monster!",
+  "source_sha256": "889878bdf037f7a288a19e99106cea65bb2ac93d78e2f879040e31dd08f37716",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008470": {
+  "en": "Eek! A monster!",
+  "source_sha256": "f041c0586f282227555a8d8c8c0d2c7c8a1a71d99ec4a3bcf0f5d015a6badbf8",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008489": {
+  "en": "Tch! A monster!",
+  "source_sha256": "ed2aa014acde83e580656c589e0d6aacfd7fc2da1b392e219ffb9d9fc0fb5976",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0084a0": {
+  "en": "Great! We can use that to get out!",
+  "source_sha256": "15e8e77efdf1c4950adbcdb10c3238f7b5d77f074774ac35fa724bce43b47f64",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0084bb": {
+  "en": "A rope!",
+  "source_sha256": "8a2c3488c4ae9ec7b83237aaeb83630dc29736957112679b2173c54faf300972",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0084ca": {
+  "en": "Hey, I think we can get out that way.",
+  "source_sha256": "e6403cd072d1735f2b934e0ed8638b83d26d3212a8a0de67b7f896a307c39532",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0086ca": {
+  "en": "Huh?",
+  "source_sha256": "d8a451ff3552e1666b2cc4ac36810b0b3521e8a52e726cd696f85ead84b4eca7",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0086d1": {
+  "en": "!",
+  "source_sha256": "9a2953f21efd39f4e82823d2f5cf089dbe132b281397f9ceacdd97fed5f531c7",
+  "speaker_id": "2.1",
+  "status": "proofread"
+ },
+ "AREA2A.OVR:0086d6": {
+  "en": "!",
+  "source_sha256": "9a2953f21efd39f4e82823d2f5cf089dbe132b281397f9ceacdd97fed5f531c7",
+  "speaker_id": "2.2",
+  "status": "proofread"
+ },
+ "AREA2A.OVR:0087a8": {
+  "en": "How much farther are you going to run?!",
+  "source_sha256": "f4ac34aa7a2d5cddd1ec1a635c8ecd22cfdda79466f91f2b3d4c64f8ac5a87c9",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0087c5": {
+  "en": "Wow, that person's fast!",
+  "source_sha256": "08095bf1a550f4664482fdf9005711598aacf87f71eccf86c126b1680dec4e81",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0087d8": {
+  "en": "The hall should end just past that room.",
+  "source_sha256": "eda02cc0bf9e72f28cedb81ca42b9e4e580b2cdfaaef6b92509fd9e2cccea928",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008801": {
+  "en": "Let's corner the thief and get our shoes back.",
+  "source_sha256": "76a9e03c7526b8b9159cf151f8ad2e699a05fca9ba4ca11efba3aa00069f34bc",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00881e": {
+  "en": "Just wait till I catch you!",
+  "source_sha256": "7eff5f2d150ad8a0bb8086e9f6dedcf21ba8fcc5a4ac8194e78fddcd407944cd",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008841": {
+  "en": "Dressing up|is hard work...",
+  "source_sha256": "571f412028d4ce6b508c966b87cc09968d805c1a9109343106cb3903c6cc701f",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008862": {
+  "en": "It won't open.",
+  "source_sha256": "feb2e13954c8853df7cb77b1c5922001fd7cc0e4f977ddb1b359a2c40550f7a6",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00886d": {
+  "en": "It's not locked, but it won't open.",
+  "source_sha256": "b5e9155f0dd6ff6e1a3c1fe7e1b7e283154a6dd0c76484c4c44f8668c40397cf",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00888e": {
+  "en": "I can't open it.",
+  "source_sha256": "a2d105828dfdb8d20058d55127a760e4cb513cec1b33baff3469deae284db1a2",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00889b": {
+  "en": "So this door doesn't lead|to the next room.",
+  "source_sha256": "dd00ea39bfd49fb6e653c30907cbbdc23737680018680473409f0b15f4d5812e",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0088d0": {
+  "en": "I thought it was a normal door, but it was just a trap.",
+  "source_sha256": "850e09745f05e002e3028d3c4ce064368ff3188326ea07af781313b989cb63cc",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0088ff": {
+  "en": "That lever was out in plain sight. I should've known it'd set off a trap...",
+  "source_sha256": "2019e033a7f3b06f31206b12aa298dc4cb59047b731ccc24d06f8fe06c9697c8",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00893c": {
+  "en": "Now this is a real prize!",
+  "source_sha256": "ff528ceac2931d254b919a57e63aa2acab5db0e0200ac2571efc6ff683f309b0",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00895b": {
+  "en": "I guess coming to this crazy place was worth it.",
+  "source_sha256": "8fff6c741954fafcfc5c231f3f4d087d7f8051f58690c56a4c28148b1d08f1ca",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008994": {
+  "en": "Great! Let's get out of here and sell it!",
+  "source_sha256": "dc8aa4e6f850711941d00e0e5bcbcb0971a6c3624161491d187f00e1cb26da5d",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0089cf": {
+  "en": "Wait, Rufrain! Let me use it first!",
+  "source_sha256": "9d938a88d4bf73bb1620213776b269ae9f00f55a61238480b3f34d7646832a08",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008a0c": {
+  "en": "Til, this sword's|not like an ordinary one.|Can you handle it?",
+  "source_sha256": "3b09b3a29c40ed552be30bf0f76cbdcd17b729561595ebbfe21a86f23fcd1a70",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008a4f": {
+  "en": "I won't know until I try, but I think so.",
+  "source_sha256": "c65adad4559a3c0d7dcbd157ce703b223e5c9ae43516f6db46a2db382612de2c",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008a82": {
+  "en": "Hmm... Then is it all right|if Til uses it for a while?",
+  "source_sha256": "0bc2bb5f48bbcc13d1c33afc7a3e39dfd81df88767f8bcbbf734630a54950e5d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008abd": {
+  "en": "Well... Fine. Just take good care of it, okay?",
+  "source_sha256": "fee03af648993f1ab5e4983616a3714348a9e745fd73cc1ba8e70e57895d22ec",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008ae8": {
+  "en": "Let's get out of here, then.",
+  "source_sha256": "286bb1893332f6947c4d465e5a52c941e9ed46ed12c9436164df19c543b1f250",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008b13": {
+  "en": "Hee hee...|Did you want something, friends?",
+  "source_sha256": "42228f4b520d2ff774ea7ed4ee0f3f0963a8083f6b58c776d457bfbe4b3d0d52",
+  "speaker_id": "3.11",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008b40": {
+  "en": "Who... are you?",
+  "source_sha256": "bd5ee2667285056f544daf1e502c07175e5d77c87578ce49dd3860d5c43a152c",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008b4f": {
+  "en": "I'm Im, the one who plays with time.",
+  "source_sha256": "6df925d271b4c1076d10de81e1379e2e3a53021b2c56dab6e21323878a1334aa",
+  "speaker_id": "3.11",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008b6a": {
+  "en": "Im?|The one who plays with time?",
+  "source_sha256": "0d39e0318d12f16918e477536956db8a1c5015330dd05b0065830f1d44b09ef1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008b81": {
+  "en": "My teacher told me about Im, the spirit of time...|The only being who can control time.",
+  "source_sha256": "a7b5cb80562ff2fccdbb3bec818ceea88fb3ae51bca849f8c51c78d533cbdfbf",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008bd0": {
+  "en": "So you've heard of me... Well, wouldn't you like to have me?",
+  "source_sha256": "6983a6275233eb86fb89c5b76496d424b0a2aac8023d829995b15901fb1171ac",
+  "speaker_id": "3.11",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008c09": {
+  "en": "I'll be yours on one little condition...",
+  "source_sha256": "8b6519952327f99e4243f4feb2ca03a2c0d84dbb229009294de84984d986c6be",
+  "speaker_id": "3.11",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008c3e": {
+  "en": "You have to beat me first♪",
+  "source_sha256": "3ace3fb9d36e222889b31f76f75bb955a5092d9877fb4b5351ad9393398d4899",
+  "speaker_id": "3.11",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008c55": {
+  "en": "Wow, you really are strong...",
+  "source_sha256": "07b4ee9efbf5c1370ff8cffacac2274806ec0d20ff0f1e7b7f74f1ec05d8e27d",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008c70": {
+  "en": "All right.|I'll help you, just like I promised.",
+  "source_sha256": "58fe08289aa6892d898570fddccd1c15d757807ec7516aafc2aceee86ac22204",
+  "speaker_id": "4.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008c95": {
+  "en": "Let's see...",
+  "source_sha256": "e2defe3c37f02dab32dba51629abf084707570a0e21de18e9304f8698179aba2",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008ca6": {
+  "en": "There's writing here...",
+  "source_sha256": "6055a5914cad7bd5e7141197ff5f40586e4b2137c8be171b48d47ccc7f7bdead",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008cc3": {
+  "en": "\"Yukidomari.\"",
+  "source_sha256": "ad11c89369378a2e87dadaeaf181a266301dc0e2be84014b9c21ddc3d214079c",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008cd4": {
+  "en": "\"Yukidomari.\" What does that mean?",
+  "source_sha256": "e54406422b1b716313189b781acdf462e40b5a5d653b88ae646936cf6f02fe7c",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008cf9": {
+  "en": "\"Yukidomari.\" What's that?",
+  "source_sha256": "dc8f91aea6e1417117222fbea31853179692580223b0d3d6be4623adcbd7137b",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008d16": {
+  "en": "What did it mean again?",
+  "source_sha256": "443ad05e72447d4408ddbe33b1fc0cbcaeb07b98038511045a4cf1b09bfa1564",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008d2b": {
+  "en": "I wonder what that means.",
+  "source_sha256": "77416ac0e1a1f8b8487aaa186c82e6efacc33ea9e377440d17b72559978951b3",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008d44": {
+  "en": "I can't read this writing.",
+  "source_sha256": "bb4e46b281c502da40f296db030ff7fe831246f990d4fe9fd5eab6436a2b718d",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008d5b": {
+  "en": "I hear it means|the hall ends here.",
+  "source_sha256": "a820e545a0934cb18dda427083c3054165a05d7916a28b6ac371670fe091a4bf",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008d92": {
+  "en": "It's Eastern for|\"This hall ends here.\"",
+  "source_sha256": "9a1ea08b9626f6a11b64abd7fd1e878127f001cd760970cf2371beb53f53e272",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008dcd": {
+  "en": "That's right!|It means the passage ends here.",
+  "source_sha256": "d21b9f15f273e2f6089b7301be334b89ab7f3bb6b732bb1b658cddd79607ff18",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008e08": {
+  "en": "This entrance is shut too!",
+  "source_sha256": "dad401f0d0f917dccd47c69f0962a6c581c90f5d3fda3a22686336a92d3ce5c3",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008e2f": {
+  "en": "But the way we came in|is closed...",
+  "source_sha256": "6c04cf754dc035040a28685ef7cd258eb2cea1414a62f03f2ee0ed22de64e0f0",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008e58": {
+  "en": "Wait, are we|trapped in here?!",
+  "source_sha256": "cc269fdd29090da707efe67bcae8be356947cb6b543156e52ce8d092f5520139",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008e93": {
+  "en": "Oh...|That's a bit of a problem.",
+  "source_sha256": "b34f9751b70bbc292d7b007c30e203d6a5e73d84c00a9ae4bc670ee719eb2e7d",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008eb4": {
+  "en": "I guess we'll have to find a way out.",
+  "source_sha256": "dd9f062f3bd04b1d81d83cc28cba993f2555c99b1eb5af08b1f87a04a0a5ea29",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008ed1": {
+  "en": "Are you in trouble... Til?",
+  "source_sha256": "6731d2e096553c2f6e02f7adae38f240559759f8fe6d8da264e2570b76187c5d",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008eec": {
+  "en": "Just a little.",
+  "source_sha256": "34b096a3f53deb0c72fc48cad0a12eefc5820a48a39d63e7331f51cbc83dac12",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008eff": {
+  "en": "Those two have|no sense of urgency at all.",
+  "source_sha256": "f4d68d9e240d55a2a95bc1d938239efbd8e48238adaeff9e36347cb3e23c73e5",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008f22": {
+  "en": "Let's check anything that looks suspicious.",
+  "source_sha256": "29d9d300435af488f3d3a9d23aedc82c4cfe2bb025df2045b84e7fede2c08f22",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008f49": {
+  "en": "Hmm...",
+  "source_sha256": "a1dabe9fef00bda0e751e2cddc806a75c5b4fba7b0b5132b36cea03dd6ebd99b",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008f52": {
+  "en": "Aaargh!",
+  "source_sha256": "76eb5d982e5bc5a58de603936623e134d138cc34e126482ae263eb5006623e75",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008f61": {
+  "en": "It's on the tip of my tongue!",
+  "source_sha256": "8e9a57c4edc9db2d9fccfc4b1abdbc0f30e1bcc00294664d94e430e760066631",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008f7e": {
+  "en": "I remember now!|It means the passage ends here!",
+  "source_sha256": "e879ff3220c073a5ffc3346dc9b224dea5412d8678fe12bcc10ac9585f981cc8",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008fbf": {
+  "en": "H-huh?",
+  "source_sha256": "a56beec53360de90adc832fc67ccbb853bad0213b194ac349a47123c86cde179",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008fce": {
+  "en": "What?",
+  "source_sha256": "51eab21e3b31cd268c26fb770dbbf4edd4133260acbb14c5d1403fd1b39a4d03",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008fd7": {
+  "en": "Hm?",
+  "source_sha256": "0545caaa706fcbbef427e1b697edcd1805298a23b5e9db4828a1836213990f44",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:008fe2": {
+  "en": "Why won't it open?",
+  "source_sha256": "f0f856d8a2e35f16a71914cfdbfbb5cd05bcc029c5f2cd43987d998f8d37ebcb",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:008ffd": {
+  "en": "Maybe it's a trap?",
+  "source_sha256": "7a93b93e515191080a0615e9b4c213e524ffec97ffb3365da2371d8e1eb27170",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009010": {
+  "en": "I don't see a lock on it.",
+  "source_sha256": "5bcb8016198aa7fadfc900b2c8d9bdfb264ee1bbe453465bafa018fedd6df8ac",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00902d": {
+  "en": "It looks like|it's a one-way door.",
+  "source_sha256": "c93e7a2523cff17bb36c85456dcaa001358c64fb5fab87f10cb77dd52cd29898",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009050": {
+  "en": "Why would they have a weird door like this?",
+  "source_sha256": "e3191d3b8beec6056318328bbb2f7f395b631c09ae6eb48f0572ec17cb17c677",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009077": {
+  "en": "There's a lot of stuff in the East|that makes no sense to us.",
+  "source_sha256": "bdf7f1de73db678965ba9c935074dbca70ea01f14b071557a714f6520d1e8bcf",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0090b6": {
+  "en": "Makes no sense...?",
+  "source_sha256": "64549e2be62021205cb3ad39d4fd841fbc9a29f97b5232406e6fe8267dca523c",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0090cf": {
+  "en": "Yeah, all kinds of things.|Sukiyaki, geisha...",
+  "source_sha256": "799af06f5c09d2c233e1c909630d0d07c1fe4a6cb82d828ee6b904bcb6da5156",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009165": {
+  "en": "Let's try the door next to it.",
+  "source_sha256": "eca2746dcb5902a994ba35d880b963846f831709c2ba264101f0c3357487af55",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA2A.OVR:0091ad": {
+  "en": "This door won't open.",
+  "source_sha256": "ffc2ee3934c105b0f8818b186b346562b3e15a76d0fb5f100b6c5f5d7f1d8ce7",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0091c2": {
+  "en": "It's a one-way door.|It won't open from this side.",
+  "source_sha256": "e407e6574f3ab993d01c6d2d8bd59753c4743755fa4d4affa010528e1bf89240",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0091f3": {
+  "en": "That one won't open.",
+  "source_sha256": "01dd130e6fde3a09d14d8237b0ec24276e8e3e89e903827f9107475d1ad2794e",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009206": {
+  "en": "I've got you cornered!",
+  "source_sha256": "9a2d2c18a46c8528aa60e5066763ec7cde1a1846042bc3a57cd5f8cc9906519d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009217": {
+  "en": "Whew...|Is this game of tag finally over?",
+  "source_sha256": "1113c8e76704f6786eab8ff11dc0f90a1bdcbf6d3295d410c1fb9e754b3f7695",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA2A.OVR:00923c": {
+  "en": "At last, I can get my shoes back!",
+  "source_sha256": "14db294e9341d28bebc8bda6adb231c9093ff47fa9d1ebcbd1d93c25e3bc4023",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009257": {
+  "en": "Now there's nowhere to run!",
+  "source_sha256": "532e46032fdb026a6fddce2fedd5b5917834e053fdf9f9c6e959177a3d4e666c",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA2A.OVR:009270": {
+  "en": "I... I yield!",
+  "source_sha256": "dffcd44748fa767e8f873bb4d38b237f61c71b737b489f7955306d98c2630915",
+  "speaker_id": "3.26",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009287": {
+  "en": "Now, if you'll excuse me...",
+  "source_sha256": "22b41fb3704770fdc47da13df1d7081c677ccb57cceb40f7f1398f791966133e",
+  "speaker_id": "3.26",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009296": {
+  "en": "Yes!|We finally got them back!",
+  "source_sha256": "af1743a20cb1fa6af0dad0c5c4bab8aa0b9f2a7491747ead7e11131d68266f17",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0092b1": {
+  "en": "At last, I've got them back!",
+  "source_sha256": "c0c4291c454706c141ff14ff24fb77b588472aa1423fc614951ee1496f88c57b",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0092ce": {
+  "en": "We finally got 'em back, huh?",
+  "source_sha256": "680eb01752e3881e94acb8fbd6f35335bc3114253d227ff7a1ce6993b44f4472",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:0092eb": {
+  "en": "Whoa, the wall spun around!",
+  "source_sha256": "3db40df43871f5eab932042fb53e4e4e060ee501b6b0f92565a8a8f137cf1453",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009300": {
+  "en": "So this was the secret passage!",
+  "source_sha256": "44116668500e7d651117650e23d7b4d41cb23d616e58da9051af2a7340d1b681",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00931b": {
+  "en": "Aha!|One of those revolving walls.",
+  "source_sha256": "c43c2ed9225a396ba20444f85d2433cd0cb0f86c523d81efdb90261c36a816b6",
+  "speaker_id": "2.2",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009371": {
+  "en": "It won't attack us again, will it?",
+  "source_sha256": "e559fb138fc11f705fcb11d0c5c9386cc7f64c6152a06ae7713f015a06fb3bb1",
+  "speaker_id": "2.0",
+  "status": "draft"
+ },
+ "AREA2A.OVR:009386": {
+  "en": "It's quiet now.",
+  "source_sha256": "2c579d280c19cea4acb4c00ccc99174eadb8b3c30d888f55960141d0619eb760",
+  "speaker_id": "2.1",
+  "status": "draft"
+ },
+ "AREA2A.OVR:00939b": {
+  "en": "It's settled down.",
+  "source_sha256": "da3269a30f26f93334e21b8338309e242530578458ef2ca92f334fbcbe0816de",
+  "speaker_id": "2.2",
+  "status": "draft"
+ }
+}

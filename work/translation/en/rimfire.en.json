@@ -1,0 +1,252 @@
+{
+ "rimfire.00": {
+  "en": "%Rimfire's Tale",
+  "source_sha256": "c5017ac1cddaff5170417018bafad975ae1c0873ef5aa4b5554f8dfc7ae7f139",
+  "status": "draft"
+ },
+ "rimfire.01": {
+  "en": "My name is Rimfire! Rimfire von Carneades!! I am the great sky pirate whose name thunders across the southern skies!|Huff, puff... A bit much to start off shouting like that.",
+  "source_sha256": "25269561a714886ceae80c5171658de0d1cfd0c6e0a130e40ed21a7977f1c1fe",
+  "status": "draft"
+ },
+ "rimfire.02": {
+  "en": "\"Cap'n... What came over you? Introducing yourself out of the blue like that...\"|Oh, shut up! Can't a one of you read the room? I go to the trouble of greeting the player in person as a mark of respect... and you look at me as if I've lost my mind!",
+  "source_sha256": "91f35430a7fc60e11ed5214d62f9148d9229baf270440cf395fa161dcb841d96",
+  "status": "draft"
+ },
+ "rimfire.03": {
+  "en": "\"Never mind that, Cap'n. Are we really going on?\"|\"Sonic soldiers prowling about... It's getting ugly in here. Let's turn back!\"|Oh, ugly, is it? All the more chance there's something worth taking left in here. Onward!",
+  "source_sha256": "f7ae47d7bc5a6aff3b21dd338d1a3b4757dc3db42f012202139ab0b398db0994",
+  "status": "draft"
+ },
+ "rimfire.04": {
+  "en": "You there... Alto, was it? Take the lead. That'll teach you to look at me funny.|\"Aww, Cap'n!\"",
+  "source_sha256": "333f8b17247ac1b7cdb4c9d8b292f2870e2f38581392f2b3152ce0762d7de072",
+  "status": "draft"
+ },
+ "rimfire.05": {
+  "en": "Oh, I forgot to mention, we've broken into some ruins. And I'd say we're a hair's breadth from the treasure.|Now, I'm a sky pirate. Poking about in ruins isn't my usual line of work, but this time... Well, there were circumstances.",
+  "source_sha256": "11adb6f51fa1f23f710acb35c1902c035f76d50aa10c4570a8206b9ff5d4d0b1",
+  "status": "draft"
+ },
+ "rimfire.06": {
+  "en": "\"Cap'n, is there really an airship in these ruins?\"|There is!|\"Really?\"|How should I know?! Stop asking!|\"...Cap'n.\"",
+  "source_sha256": "4c64a7c91a6492b239edff7bef4301a3c3ae7924494ee579f7292ccae778ceb0",
+  "status": "draft"
+ },
+ "rimfire.07": {
+  "en": "What choice have we got?! We'll have to trust that fellow Norngest's tip.|\"About an ancient airship sleeping in these ruins?\"|\"We get shot down and right away we get a tip like that? Sounds too good to be true.\"",
+  "source_sha256": "46bf024e2f5309778d666c4f31cc38692185c516bd2f5337b3294d87b821d830",
+  "status": "draft"
+ },
+ "rimfire.08": {
+  "en": "I know! But fishy or not, we've got to go. What kind of sky pirate goes about without an airship?|\"Cap'n... I want to get back to piracy.\" \"Down here in the damp, my sun-kissed skin's going to crawl with bugs!\" \"Adventurers who go into ruins like this for fun must be downright perverts.\"",
+  "source_sha256": "282d81ca301cacd5e1bb6bb543c1471305d0460c789cf75334b3c58489701167",
+  "status": "draft"
+ },
+ "rimfire.09": {
+  "en": "Enough. I feel the same way. I do, but we're here to find a new airship. Until we do, quit your whining and march!|\"Aye, aye...\"",
+  "source_sha256": "faaad5e96e3c993e97889b3dd2a326def0001a26dcf416cc9ef26be562af5094",
+  "status": "draft"
+ },
+ "rimfire.10": {
+  "en": "... ... ... ... ... And so we pressed on, until...",
+  "source_sha256": "78bb23756b1a9bc17aade3951831ed484491c4ff3fc43aff18577a523269444c",
+  "status": "draft"
+ },
+ "rimfire.11": {
+  "en": "\"Cap'n! We've reached an enormous door!\"|I can see that, Alto. Why announce it?",
+  "source_sha256": "a39e5c19fa5abff95b71402783e4d836508449d025427aa08100ce0991da1081",
+  "status": "draft"
+ },
+ "rimfire.12": {
+  "en": "\"Well, see... We've got no graphics. I thought the players might not know unless I said it out loud...\"|Graphics? Players? What nonsense... Are you feeling quite right in the head?|\"Cap'n! That's cold!\"",
+  "source_sha256": "caf6849952c459b58a26abc5b1d95daa96cfdf16668ef3f37992992b67394ce0",
+  "status": "draft"
+ },
+ "rimfire.13": {
+  "en": "Never mind. Let's go in. Open the door! Rrrrrumble...|\"Cap'n, are you doing sound effects too?\"|Of course! We're lucky if we get so much as a sound effect in here. Rrrrrumble... Clunk.",
+  "source_sha256": "b9da2b09c11d494cf6ef757efb7f030d6e36604296ad4ec57d73d0c5275c4451",
+  "status": "draft"
+ },
+ "rimfire.14": {
+  "en": "\"Cap'n, the door's open.\"|Good. In we go. Tap, tap, tap...|Oh! What's this?!",
+  "source_sha256": "b51deb3bd78a4990c3d4ae34befc0c4a9a1f0916f1763d32621c89d9bba48d6f",
+  "status": "draft"
+ },
+ "rimfire.15": {
+  "en": "The chamber was the work of a lost civilization. The walls and floor shone with a light of their own, casting a pale glow on a vast pier. And moored there...",
+  "source_sha256": "1e8bf74058da0d91b1100329d7cb711cadd5e81982fa03c89493d1edc7902ed1",
+  "status": "draft"
+ },
+ "rimfire.16": {
+  "en": "\"Cap'n, this is no time to read the narration aloud!\" \"An airship! An airship!!\" \"There really was an ancient ship asleep down here...\"|Indeed. Such graceful lines, such a gleaming white hull... A beauty. A ship of the ancient Cursed Sound civilization. A work of art!",
+  "source_sha256": "41bfd400b8597ce43bbc6d9423875dbcb28fdab5906d8f33a55888e10f29bd42",
+  "status": "draft"
+ },
+ "rimfire.17": {
+  "en": "\"We did it, Cap'n!\"|Aye, and it's all thanks to me. You may show your gratitude.|\"...\"",
+  "source_sha256": "1aeac0a25b668d7b1fe745258b395c4508267805b5c73e5cda3f0540edd94758",
+  "status": "draft"
+ },
+ "rimfire.18": {
+  "en": "Well, let's get aboard. Hm? The hatch won't open. I'd rather not scratch her, but there's no helping it. We'll pry it open. Lads!|\"Aye, aye.\" \"We're on it...\"",
+  "source_sha256": "003850240caa05fa596350502ba93a8f11e265c952a197c8e51037f378a1d119",
+  "status": "draft"
+ },
+ "rimfire.19": {
+  "en": "Together now! Ready, set...|\"W-wait just a moment!\"|Hm? What's that?",
+  "source_sha256": "2e6ef71780bab9dcff29258b0cebc0293dcb3f866203efba3b4a2cb13f797a56",
+  "status": "draft"
+ },
+ "rimfire.20": {
+  "en": "\"Cap'n, I hear a voice!\" \"A g-ghost?!\"|\"How rude! I am no ghost!\"|\"Cap'n!!\" \"L-look at that!!\"|Oho?!",
+  "source_sha256": "2680a65dd509070e2735e4f4b8388c14e96f9df2cc03b5b4de016c809a0bf170",
+  "status": "draft"
+ },
+ "rimfire.21": {
+  "en": "\"What do you think you're doing to my body?!\"|Where did this child come from?! She appeared as if she'd gone from additive transparency to fully opaque!|\"Really, I can hardly believe it!!\"|And she's floating in midair! Who is this girl?!",
+  "source_sha256": "7abbefc9ed11507b536e2c14f185f6ef90fd23ef85fe9cb007afa6fc00f42fb5",
+  "status": "draft"
+ },
+ "rimfire.22": {
+  "en": "\"Me? My name is Freemel. I am the will of the ship and the airship itself.\"|The will of the ship? Sounds familiar. The sort of premise you see in comics and novels all the time...",
+  "source_sha256": "d0ba99099c18ae01432ea399de70d05d352a133d8ca6d59a88179bdebcdd7bf6",
+  "status": "draft"
+ },
+ "rimfire.23": {
+  "en": "\"Y-you're imagining things! Everyone on the dev team says it's the most original premise ever!\"|Liar. The game's almost done and I bet fewer than four people have read the script.|\"That's for the sequel! On the first game a few more... Oh, what does it matter?!\"",
+  "source_sha256": "07c0bfedbd9f2d82e2846535023781cf2c8b539fc587ea07b7905dfa9fd3b4b8",
+  "status": "draft"
+ },
+ "rimfire.24": {
+  "en": "\"You're the problem! What business have you here?!\"|A sky pirate comes all the way down to these ruins to see an airship. What else could I want?|\"In other words, it's me you want?\"",
+  "source_sha256": "e23333c9ceee1e7572ac29a91fa3e98af4bfcc7c6f11865d9acbcf9f56d28be2",
+  "status": "draft"
+ },
+ "rimfire.25": {
+  "en": "Aye! You'll be our new airship, racing across the open sky. Delighted, aren't you?|\"That remains to be seen... If you want me, I'll have to test your strength!\"|What?! What's this light?!",
+  "source_sha256": "6b6ee8011473facf64b6f6636c9fca79969c68fc8a328cc92bc8c5359ce6c49c",
+  "status": "draft"
+ },
+ "rimfire.26": {
+  "en": "Gah! Everything's changed! Where are we? I can see blue sky!|\"This is a world shaped by my mind. Here you may cut loose to your hearts' content.\"|A world of the mind?! But every detail is so precise, so lifelike... Is this the power of an ancient ship?",
+  "source_sha256": "d2b6589f605e2f9e96b9ba14779263d5fc94defad23e6e7f879d137a6dd00442",
+  "status": "draft"
+ },
+ "rimfire.27": {
+  "en": "\"Now to see whether you're truly worthy of taking my helm...\"|Wait! What's that presence?!",
+  "source_sha256": "980f2735105f2e7d23109f717a11c6172861598cd853c2187193c6ea860df406",
+  "status": "draft"
+ },
+ "rimfire.28": {
+  "en": "\"Go on, put them to the test! Ordonicus, General of Cursed Sound!!\"|Space is warping! Is something about to appear?!",
+  "source_sha256": "34548295478d163cc28b5c13f6e842f7b44ee08913adf1645c51aa7bff637dc0",
+  "status": "draft"
+ },
+ "rimfire.29": {
+  "en": "\"KIOOOOOOOO!!!!\"",
+  "source_sha256": "e41ec3c95917eda56a630a8876cd241596389fd899d21caf4d3ee634e76f7a37",
+  "status": "draft"
+ },
+ "rimfire.30": {
+  "en": "Tch! There it is! It's enormous... And a General of Cursed Sound?!|\"C-Cap'n! It's a monster!\" \"A giant sonic soldier!!\"|Oh, you're here too? Go quiet on a text-only screen like this and I worry you've gone off somewhere.",
+  "source_sha256": "127a33979dfa6dea3f93c33c613b55cea43dcbe7bc1d8478229af4cbf298d812",
+  "status": "draft"
+ },
+ "rimfire.31": {
+  "en": "\"Cap'n, what are you talking about?!\" \"Run, Cap'n!\" \"You mean to fight a sonic soldier that big?!\"|But if we don't beat it, we'll never get that airship.|\"Even so, Cap'n...\"",
+  "source_sha256": "ebcd7253f2c87178c63e7b5d58de3504b110f3f15a38744bf5512f3449064ac4",
+  "status": "draft"
+ },
+ "rimfire.32": {
+  "en": "\"Hee hee... Do give it your best. Now, if you'll excuse me...\"|Damn that Freemel! She's gone! Does she think our fight isn't even worth watching?!",
+  "source_sha256": "4bf1528cedbb0f7325c4dd0136a990fa1f32d93e057d1b74cb6aa6eb126890ac",
+  "status": "draft"
+ },
+ "rimfire.33": {
+  "en": "\"C-Cap'n... The General's coming this way!\" \"Get out of there, Cap'n!!\"|\"GROAAAR!!\"",
+  "source_sha256": "5e9d6e2f92ca03e9f22f21ed768e53315e4f214462a5078c9d315d1585fd4f20",
+  "status": "draft"
+ },
+ "rimfire.34": {
+  "en": "\"Eek!\" \"Aargh!!\" \"Ah?!\"|Alto! Rousseau! Rigaud!!",
+  "source_sha256": "e1fdffd52d7be4b083321b8c2b7524b68d54738d3589e4139a96e36ec95f5fb8",
+  "status": "draft"
+ },
+ "rimfire.35": {
+  "en": "Ugh... All of them in one blow... You monster... Is this the end for me too...?|\"GIOOOO?!\"",
+  "source_sha256": "f4903600c1ce63fee57a3c670df6e74c1eaca065dac498b6a664f90c5d369174",
+  "status": "draft"
+ },
+ "rimfire.36": {
+  "en": "What?! The sonic soldier flinched! Was that a magic arrow?!|Who's there?!",
+  "source_sha256": "0bd327a9ba74778c07ca3be1c4c26cd74bfeeaabfeed6d229ed518c53a4bf5a7",
+  "status": "draft"
+ },
+ "rimfire.37": {
+  "en": "\"Rimfire?!\"|\"Are you all right?!\"",
+  "source_sha256": "5557b309fcc285c2da3ffcf078611e8ca3b9b8503b9f63843329b622c4d0f8dd",
+  "status": "draft"
+ },
+ "rimfire.38": {
+  "en": "What?! You three adventurers who keep nosing around us! What's the idea?!|\"Heh, we can talk later. Let's go!!\"",
+  "source_sha256": "591d6c6ca969cdadc032d10af1c253b67bfa75bb572863bab45946bc43ed287a",
+  "status": "draft"
+ },
+ "rimfire.39": {
+  "en": "Tch! Nosy meddlers! We're enemies, you know!!",
+  "source_sha256": "8ef9887fb39209692c170b379e17c3f0d7eefd1b9350399080c3d8485a05d5f9",
+  "status": "draft"
+ },
+ "rimfire.40": {
+  "en": "\"KIIIOOOOOOO!!!\"",
+  "source_sha256": "0c4992d9521f57c454e24842c2903cce1aba6024be789dde74461f290c7d554f",
+  "status": "draft"
+ },
+ "rimfire.41": {
+  "en": "\"Here it comes!!\"|Damn it!! Even if we win, I'll never, ever let you have that airship!!",
+  "source_sha256": "0faa874b65622730cbb13290e1116bca7f7ecb7c4d3b4419a78b11fa3bcbe1ba",
+  "status": "draft"
+ },
+ "rimfire.42": {
+  "en": "Written by Nohohon",
+  "source_sha256": "bc0427d4eed853cbcd5eb62c4feffc8702c0391e2a5d9439f605e6d130464baa",
+  "status": "draft"
+ },
+ "rimfire.43": {
+  "en": "Programmer - Ace of Games",
+  "source_sha256": "8e8ce77278b0241dfdd2d117281b679166f4aad383450a5b2104225c6b3fbe19",
+  "status": "draft"
+ },
+ "rimfire.44": {
+  "en": "Music and more - Hyakutaro Tsukumo",
+  "source_sha256": "2be303358711f469d84ae21760c654ff714199fcb5ca2d99b733462d78a0719e",
+  "status": "draft"
+ },
+ "rimfire.45": {
+  "en": "Background capture - Nohohon|Original background art - Sanzenten",
+  "source_sha256": "5fbc999270e2104dac3795992d1bebd7d8b21347ee5252ce03bdbad0f7c46df8",
+  "status": "draft"
+ },
+ "rimfire.46": {
+  "en": "The guy who made us do it - Ten Stick",
+  "source_sha256": "eaca1f20def450ab56cea6f520a0bae7a218f0b257a1a8c8c1eefc561ef4ac86",
+  "status": "draft"
+ },
+ "rimfire.47": {
+  "en": "Special thanks - Nobody in particular",
+  "source_sha256": "1dcef1453dc3d625d6b0567e1f265d7f88c42d2f511caf87f0ce99ac1e7b18b4",
+  "status": "draft"
+ },
+ "rimfire.48": {
+  "en": "Rimfire's Tale    The End",
+  "source_sha256": "f09fc2b7a89b5c516712e612e0d46d78e3c4444ee185646bc6db563a25f5cd27",
+  "status": "draft"
+ },
+ "rimfire.49": {
+  "en": "#",
+  "source_sha256": "6ddbe8a6f8246ed2a88976563a3afaf409221ec84e07997dbce96061147d3eea",
+  "status": "draft"
+ }
+}

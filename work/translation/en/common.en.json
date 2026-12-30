@@ -1,0 +1,447 @@
+{
+ "SLPS_011.12:090a76": {
+  "en": "It's empty.",
+  "source_sha256": "fda81fed4e6fad63be00108b28c9cfb7915053124f57442c1dd4a4d3fc529bef",
+  "status": "draft"
+ },
+ "SLPS_011.12:090a85": {
+  "en": "Nothing inside.",
+  "source_sha256": "43aa69782ebd0daaba3ec10b1183e7bd09d2c5f1bf074f39172d657a72b88534",
+  "status": "draft"
+ },
+ "SLPS_011.12:090a9c": {
+  "en": "Nothing in here.",
+  "source_sha256": "6432aa012d0f49588ae6da7e0218a2e6c40f9bc984755e8ff6871effb3ba3505",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ab1": {
+  "en": "Empty.",
+  "source_sha256": "23f958dc64dcbe5397e2c4a791d50806e5bc0b62c6f63e1598f834ffef3ccbde",
+  "status": "draft"
+ },
+ "SLPS_011.12:090aba": {
+  "en": "Nothing left in here.",
+  "source_sha256": "52129a2a3c9278ea4316826510eacaaca6fd6f0983b655153e3e98ac514c5863",
+  "status": "draft"
+ },
+ "SLPS_011.12:090acf": {
+  "en": "Completely empty.",
+  "source_sha256": "3e7e204db28754d65aec97f2adfa910667436c6e770d3e90ef2f9cfdfb85bb90",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ae2": {
+  "en": "Empty...|Nothing in here.",
+  "source_sha256": "9415601bda257e646ae58a00e31750c4057f8e931a81034fe1da5bc0af9249c8",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b01": {
+  "en": "Nothing left.",
+  "source_sha256": "38cca6aaffb58fca960fc8fd0f64b17a4c4651b70623eb7ee7f4b2e4fd1394e3",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b16": {
+  "en": "Not a damn thing inside.",
+  "source_sha256": "78d5c7dbbe627b4c3f5fbe2d183c13cc8a134049d6bb9e4574d80100b0f32df7",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b35": {
+  "en": "It's locked.",
+  "source_sha256": "7f0167a5463d776714c3855cc28fee41588277140a691af29754020fa07466d1",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b4a": {
+  "en": "Won't open.",
+  "source_sha256": "28afea81ec44a74013048ecea2a97ccfb30a76c985efa6cfca5ce2716594e3ed",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b57": {
+  "en": "Is it locked?",
+  "source_sha256": "0c1e918a526e5fc6dd72fb3217e4acfaa7a9fc9727d76f2881f9b824d6dde8b6",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b74": {
+  "en": "There's no keyhole or anything!",
+  "source_sha256": "10e10ec7095ccaed72b8ce836cb18b21c1cf2fba73588e27b56788f6d3c87d3f",
+  "status": "draft"
+ },
+ "SLPS_011.12:090b93": {
+  "en": "It's locked.",
+  "source_sha256": "15292b71322a5ded251f277933d61fbd52c5183562cd8ab72f3a0f08fe63d230",
+  "status": "draft"
+ },
+ "SLPS_011.12:090baa": {
+  "en": "It won't open.",
+  "source_sha256": "a2d105828dfdb8d20058d55127a760e4cb513cec1b33baff3469deae284db1a2",
+  "status": "draft"
+ },
+ "SLPS_011.12:090bb7": {
+  "en": "Could it be locked?",
+  "source_sha256": "6463ec59f35227c77ede183b99f9c8c2e7b74e09727dd8f449a37ee5c90f2a53",
+  "status": "draft"
+ },
+ "SLPS_011.12:090bd6": {
+  "en": "It seems to be sealed|with magic.",
+  "source_sha256": "dbdfb8040414f8c4a22c77dc7cfb773afc26fc979922b8d09bbeafb1376636a9",
+  "status": "draft"
+ },
+ "SLPS_011.12:090c01": {
+  "en": "Used {i033}.",
+  "source_sha256": "e1851b6a2f9204361c0212df49aba32112221cb753f307c78b09277035ee91db",
+  "status": "draft"
+ },
+ "SLPS_011.12:090c10": {
+  "en": "No good. I need a spell|to break the seal.",
+  "source_sha256": "aced47a453c1767df186b0adbe9a0d9dbf2360d2290b8a0579b60619d0d779b4",
+  "status": "draft"
+ },
+ "SLPS_011.12:090c3d": {
+  "en": "This spell's too weak.|I need a stronger one.",
+  "source_sha256": "4cfdeec6812db9c5a316f9f67bfe30253a7eb02e7aac89d1ac297b893f836774",
+  "status": "draft"
+ },
+ "SLPS_011.12:090c7c": {
+  "en": "Locked, huh...",
+  "source_sha256": "8a0a43dc476edec18ca3ccd612c7f552e7f0bff7b0023190f29503a3e94f3c54",
+  "status": "draft"
+ },
+ "SLPS_011.12:090c95": {
+  "en": "Tch, it's locked.",
+  "source_sha256": "0151af3eb36cfd7cc16cb462d9048812ef49fd4e6cfc2a5e309c0c200aa0daef",
+  "status": "draft"
+ },
+ "SLPS_011.12:090cb2": {
+  "en": "Is there a lock?",
+  "source_sha256": "00d8a5335fb086b1ea628566d71a9a9b147dbfc56f69caaf0e98d71b689ae670",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ccd": {
+  "en": "I'll need some tools|for this one.",
+  "source_sha256": "8ed0fcef2070a437871597a7f5c5c56ba688e85e6ff38d9f7b9cacd6125ba28a",
+  "status": "draft"
+ },
+ "SLPS_011.12:090cf8": {
+  "en": "Used {i032}.",
+  "source_sha256": "029658ad6758a4c91f90028872eeff0b35a9bb87a2c0fee3a06e072c7a193b12",
+  "status": "draft"
+ },
+ "SLPS_011.12:090d07": {
+  "en": "These tools won't cut it.|That's one tough lock.",
+  "source_sha256": "dd0dfdfe64e92fb14cdf225539872d88878dd7f2fb7c9ed94d94ba806048c723",
+  "status": "draft"
+ },
+ "SLPS_011.12:090d46": {
+  "en": "Hmm... No lock,|no tricks in sight...",
+  "source_sha256": "3b0b66e783832e45baa7944535da5beb7756c177766162c7bd54eb9ffa133eaa",
+  "status": "draft"
+ },
+ "SLPS_011.12:090d7f": {
+  "en": "No good. Probably|sealed by magic...",
+  "source_sha256": "67d1e4122cefd8a3bf7f25d175ff2b2861343c36699afce59ff0cea10e64a367",
+  "status": "draft"
+ },
+ "SLPS_011.12:090db0": {
+  "en": "All right...",
+  "source_sha256": "e7ed5f5bebc9d5e2d038adc385300facf45a1143b2957b858f7f41e9865055c0",
+  "status": "draft"
+ },
+ "SLPS_011.12:090dbd": {
+  "en": "It's open!",
+  "source_sha256": "9aa4eb462c5cb8ec099035d64e2434862712647cadf2b0c059c3f27324320787",
+  "status": "draft"
+ },
+ "SLPS_011.12:090dc8": {
+  "en": "No good. It's too sturdy.",
+  "source_sha256": "0bcd8eb34bb724d8178a50990ae44bfccc43e777d2a8701b0364baccb3294403",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ddf": {
+  "en": "Used {i033}.",
+  "source_sha256": "e1851b6a2f9204361c0212df49aba32112221cb753f307c78b09277035ee91db",
+  "status": "draft"
+ },
+ "SLPS_011.12:090dee": {
+  "en": "It's open.",
+  "source_sha256": "91e4773410442b04fe6809d40ae0f4b5136caad0f79afa057d5dc5fac864e89d",
+  "status": "draft"
+ },
+ "SLPS_011.12:090df9": {
+  "en": "Used {i056}.",
+  "source_sha256": "56803248009aac5cfd7ac89affcba38d694b0003b355a4c4b0abc8a2e81f9d4e",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e08": {
+  "en": "I did it! It's open!",
+  "source_sha256": "5f1d077badfb7afeb28ffb4e8780ef35ced64277c66cd3c2496f070d471c8e89",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e1d": {
+  "en": "For this one...",
+  "source_sha256": "5497d8f4ff8b42459d6884717f7b4f10bd930ee6f195c9519beef829b5ab5337",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e32": {
+  "en": "Used {i032}.",
+  "source_sha256": "029658ad6758a4c91f90028872eeff0b35a9bb87a2c0fee3a06e072c7a193b12",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e41": {
+  "en": "There, it's open.",
+  "source_sha256": "a7d49513d00053ac96e0c793b98369a7334efaabbb59b05874436e7257780a99",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e4e": {
+  "en": "Now that's a tough lock...",
+  "source_sha256": "71851bc55577a3c9ceaeadd7efc80f7a8b23b9a2cbc917766ee89091b5e807e3",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e6f": {
+  "en": "Used {i055}.",
+  "source_sha256": "12e01a45044c7899a9ebedfd9d18acc8887de6f7ac916a86cbb98c33d6643833",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e7e": {
+  "en": "All right! It's open!",
+  "source_sha256": "39ae95eed6f07e5bfb6b129ed41202c2385f990551df5713256780fcb99203ad",
+  "status": "draft"
+ },
+ "SLPS_011.12:090e97": {
+  "en": "It's locked.",
+  "source_sha256": "7f0167a5463d776714c3855cc28fee41588277140a691af29754020fa07466d1",
+  "status": "draft"
+ },
+ "SLPS_011.12:090eac": {
+  "en": "Won't open.",
+  "source_sha256": "28afea81ec44a74013048ecea2a97ccfb30a76c985efa6cfca5ce2716594e3ed",
+  "status": "draft"
+ },
+ "SLPS_011.12:090eb9": {
+  "en": "Is it locked?",
+  "source_sha256": "0c1e918a526e5fc6dd72fb3217e4acfaa7a9fc9727d76f2881f9b824d6dde8b6",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ed6": {
+  "en": "A door...? It has no knob|or anything...",
+  "source_sha256": "ec29ec263ef0eccd1cf9db927c54c6e93ea82b059c37c3fd2276b74b3c7f5b53",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f09": {
+  "en": "It's locked.",
+  "source_sha256": "15292b71322a5ded251f277933d61fbd52c5183562cd8ab72f3a0f08fe63d230",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f20": {
+  "en": "It won't open.",
+  "source_sha256": "a2d105828dfdb8d20058d55127a760e4cb513cec1b33baff3469deae284db1a2",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f2d": {
+  "en": "Could it be locked?",
+  "source_sha256": "6463ec59f35227c77ede183b99f9c8c2e7b74e09727dd8f449a37ee5c90f2a53",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f4c": {
+  "en": "It seems to be sealed|with magic.",
+  "source_sha256": "dbdfb8040414f8c4a22c77dc7cfb773afc26fc979922b8d09bbeafb1376636a9",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f77": {
+  "en": "Used {i033}.",
+  "source_sha256": "e1851b6a2f9204361c0212df49aba32112221cb753f307c78b09277035ee91db",
+  "status": "draft"
+ },
+ "SLPS_011.12:090f86": {
+  "en": "No good. I need a spell|to break the seal.",
+  "source_sha256": "aced47a453c1767df186b0adbe9a0d9dbf2360d2290b8a0579b60619d0d779b4",
+  "status": "draft"
+ },
+ "SLPS_011.12:090fb3": {
+  "en": "This spell's too weak.|I need a stronger one.",
+  "source_sha256": "4cfdeec6812db9c5a316f9f67bfe30253a7eb02e7aac89d1ac297b893f836774",
+  "status": "draft"
+ },
+ "SLPS_011.12:090ff2": {
+  "en": "Locked, huh...",
+  "source_sha256": "8a0a43dc476edec18ca3ccd612c7f552e7f0bff7b0023190f29503a3e94f3c54",
+  "status": "draft"
+ },
+ "SLPS_011.12:09100b": {
+  "en": "Tch, it's locked.",
+  "source_sha256": "0151af3eb36cfd7cc16cb462d9048812ef49fd4e6cfc2a5e309c0c200aa0daef",
+  "status": "draft"
+ },
+ "SLPS_011.12:091028": {
+  "en": "Is there a lock?",
+  "source_sha256": "00d8a5335fb086b1ea628566d71a9a9b147dbfc56f69caaf0e98d71b689ae670",
+  "status": "draft"
+ },
+ "SLPS_011.12:091043": {
+  "en": "I'll need some tools|for this one.",
+  "source_sha256": "8ed0fcef2070a437871597a7f5c5c56ba688e85e6ff38d9f7b9cacd6125ba28a",
+  "status": "draft"
+ },
+ "SLPS_011.12:09106e": {
+  "en": "Used {i032}.",
+  "source_sha256": "029658ad6758a4c91f90028872eeff0b35a9bb87a2c0fee3a06e072c7a193b12",
+  "status": "draft"
+ },
+ "SLPS_011.12:09107d": {
+  "en": "These tools won't cut it.|That's one tough lock.",
+  "source_sha256": "a43b710f52fbce80ad0f685a192b9a99f4f5158f824152caf3ba042e2ba02387",
+  "status": "draft"
+ },
+ "SLPS_011.12:0910ba": {
+  "en": "Hmm... No lock,|no tricks in sight...",
+  "source_sha256": "3b0b66e783832e45baa7944535da5beb7756c177766162c7bd54eb9ffa133eaa",
+  "status": "draft"
+ },
+ "SLPS_011.12:0910f3": {
+  "en": "No good. Probably|sealed by magic...",
+  "source_sha256": "67d1e4122cefd8a3bf7f25d175ff2b2861343c36699afce59ff0cea10e64a367",
+  "status": "draft"
+ },
+ "SLPS_011.12:091124": {
+  "en": "All right...",
+  "source_sha256": "e7ed5f5bebc9d5e2d038adc385300facf45a1143b2957b858f7f41e9865055c0",
+  "status": "draft"
+ },
+ "SLPS_011.12:091131": {
+  "en": "It's open!",
+  "source_sha256": "9aa4eb462c5cb8ec099035d64e2434862712647cadf2b0c059c3f27324320787",
+  "status": "draft"
+ },
+ "SLPS_011.12:09113c": {
+  "en": "No good. It's too sturdy.",
+  "source_sha256": "0bcd8eb34bb724d8178a50990ae44bfccc43e777d2a8701b0364baccb3294403",
+  "status": "draft"
+ },
+ "SLPS_011.12:091153": {
+  "en": "Used {i033}.",
+  "source_sha256": "e1851b6a2f9204361c0212df49aba32112221cb753f307c78b09277035ee91db",
+  "status": "draft"
+ },
+ "SLPS_011.12:091162": {
+  "en": "It's open.",
+  "source_sha256": "91e4773410442b04fe6809d40ae0f4b5136caad0f79afa057d5dc5fac864e89d",
+  "status": "draft"
+ },
+ "SLPS_011.12:09116d": {
+  "en": "Used {i056}.",
+  "source_sha256": "56803248009aac5cfd7ac89affcba38d694b0003b355a4c4b0abc8a2e81f9d4e",
+  "status": "draft"
+ },
+ "SLPS_011.12:09117c": {
+  "en": "I did it! It's open!",
+  "source_sha256": "5f1d077badfb7afeb28ffb4e8780ef35ced64277c66cd3c2496f070d471c8e89",
+  "status": "draft"
+ },
+ "SLPS_011.12:091191": {
+  "en": "For this one...",
+  "source_sha256": "5497d8f4ff8b42459d6884717f7b4f10bd930ee6f195c9519beef829b5ab5337",
+  "status": "draft"
+ },
+ "SLPS_011.12:0911a6": {
+  "en": "Used {i032}.",
+  "source_sha256": "029658ad6758a4c91f90028872eeff0b35a9bb87a2c0fee3a06e072c7a193b12",
+  "status": "draft"
+ },
+ "SLPS_011.12:0911b5": {
+  "en": "There, it's open.",
+  "source_sha256": "98c6b60fe2ff52d7f1c9ed082d547e1e6ca7a07f7d0fe9c7777e3426113f8abb",
+  "status": "draft"
+ },
+ "SLPS_011.12:0911c7": {
+  "en": "Hah!",
+  "source_sha256": "ff2f64930c8971b907f36a0f9cb9b1f9e48b9e1606912d05d5cd41725e212c22",
+  "status": "draft"
+ },
+ "SLPS_011.12:0911d0": {
+  "en": "Just a wooden crate.",
+  "source_sha256": "5733eca03b7a95f5db88e5ed9ffb961a3ee7023794562a0a69ab8e47f1e310fe",
+  "status": "draft"
+ },
+ "SLPS_011.12:0911e5": {
+  "en": "No magic. An ordinary crate.",
+  "source_sha256": "2c22498b3fe583372ecd78c5abb76e18e5002a93e35123b4cd5e3b18db5f86fa",
+  "status": "draft"
+ },
+ "SLPS_011.12:091208": {
+  "en": "I wonder what's inside?",
+  "source_sha256": "4700e4bdd7af7066ccd77bbdf387eb4fb3fbfc06d0879f12f4c3ed687ce5656c",
+  "status": "draft"
+ },
+ "SLPS_011.12:09122b": {
+  "en": "Feels like there's|something in here...",
+  "source_sha256": "3fd1e73f0f37b9fe63dcb7fd2bbc963cf69fa0d924c1ac0b25aaf3e0730df7ae",
+  "status": "draft"
+ },
+ "SLPS_011.12:09124c": {
+  "en": "No tricks here...",
+  "source_sha256": "65bf6de890c449d7702ba8bb6c04b4f6f32280c01e5c2a76c8567fec77597dbc",
+  "status": "draft"
+ },
+ "SLPS_011.12:091269": {
+  "en": "Hmm... I smell treasure.",
+  "source_sha256": "bb76677425319ec7c9f0961dda8f82f6b484f9bac630401a7b6ac46f2852de59",
+  "status": "draft"
+ },
+ "SLPS_011.12:09128a": {
+  "en": "Knock, knock... Hollow. Empty?",
+  "source_sha256": "ba25015aa2384e70b5981a5a2d0567a191784794fbc2d8bd16a7c9d587bed320",
+  "status": "draft"
+ },
+ "SLPS_011.12:0912ad": {
+  "en": "No tricks here...",
+  "source_sha256": "65bf6de890c449d7702ba8bb6c04b4f6f32280c01e5c2a76c8567fec77597dbc",
+  "status": "draft"
+ },
+ "SLPS_011.12:0912ca": {
+  "en": "Hmm... Just a wooden crate.",
+  "source_sha256": "26341d97d1be8eb5f5aee2797fdc3438c851e82009e01d54d8e91f173c76a239",
+  "status": "draft"
+ },
+ "SLPS_011.12:0912e7": {
+  "en": "Nothing here.",
+  "source_sha256": "f5b068ef071e6c49ee7228b92d5305d551b3ac60e6764ad4d1ba79684f21945a",
+  "status": "draft"
+ },
+ "SLPS_011.12:0912f8": {
+  "en": "Too dark to see a thing.",
+  "source_sha256": "26ea8f3dfc98d7f2f7483e2146ed6ab8416487790d786e8c74168b75856b7496",
+  "status": "draft"
+ },
+ "SLPS_011.12:091317": {
+  "en": "It's empty.",
+  "source_sha256": "5d08b630575670d7f9d19d4f056e2b4c20be77860217c8ae6eab5bad1dfc49a0",
+  "status": "draft"
+ },
+ "SLPS_011.12:091324": {
+  "en": "There's nothing.",
+  "source_sha256": "ca0954690b0cd9ab202a343ec6bc1879097cde5426ce0df09e9258a51bc51402",
+  "status": "draft"
+ },
+ "SLPS_011.12:091333": {
+  "en": "Pitch dark...|I doubt there's anything.",
+  "source_sha256": "84ae35a68f5051d48629f548c47bfcc5591d4f8659cf14eb6e6ae84c5beca841",
+  "status": "draft"
+ },
+ "SLPS_011.12:091360": {
+  "en": "It's empty...|Nothing at all.",
+  "source_sha256": "93f0e41de9543270b4e4b07b550fcd2095692ae621eeca0ebb230cbd968cfd4e",
+  "status": "draft"
+ },
+ "SLPS_011.12:09137f": {
+  "en": "Nothing. Empty.",
+  "source_sha256": "2be2d89283b9a36638c1bbe562fbba0eae28b221aafbc52cdb26163a06c3facf",
+  "status": "draft"
+ },
+ "SLPS_011.12:091394": {
+  "en": "Pitch black...|Nothing here.",
+  "source_sha256": "6c2c210b0c34748a9c1b2d85685cf1f67d5b8d1498db8fe5ef6ddf644aaf507c",
+  "status": "draft"
+ },
+ "SLPS_011.12:0913bb": {
+  "en": "Empty, huh...|Hah! Cheapskates.",
+  "source_sha256": "19cfc7055426eff9fa844911cdb69ddc3078d71ce9653056aefa0aca0f0f818f",
+  "status": "draft"
+ }
+}

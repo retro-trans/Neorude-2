@@ -1,0 +1,27 @@
+{
+ "legend2.00": {
+  "en": "%The Black Warrior and the lovely maiden|went to the Red Angel's temple to fight.",
+  "source_sha256": "fc3a13fdf49224f42f4268721951809742b90f7e24b4092261cfc6edbea5aaa4",
+  "status": "draft"
+ },
+ "legend2.01": {
+  "en": "Their long, fierce battle raised storms,|shook the earth|and sent up great tongues of fire.",
+  "source_sha256": "ac7a5f8fb4a6c316d73fd452490ff986fde75e1efddeddd9a1c3b645b78422bc",
+  "status": "draft"
+ },
+ "legend2.02": {
+  "en": "For a long, long time, people shook with fear.",
+  "source_sha256": "d4d58808b2774448efcb389503ca2b42154307a0a7cacf2e2d5ce00d7a8f2c5f",
+  "status": "draft"
+ },
+ "legend2.03": {
+  "en": "At last the battle ended.|The Black Warrior and the maiden had won.",
+  "source_sha256": "7649ed3fa5f0896fcd5ff88e5d2c5c913ff93fe93cc19bf4779c5bec26294526",
+  "status": "draft"
+ },
+ "legend2.04": {
+  "en": "The people thanked the warrior|and begged him to stay.|But the Black Warrior and the maiden|left in search of new battles...||The End",
+  "source_sha256": "076147ddeee3a9b77ad594e133f1f21f7b19557ee7aca1a8e139d8888dde5574",
+  "status": "draft"
+ }
+}

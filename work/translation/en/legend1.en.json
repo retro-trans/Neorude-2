@@ -1,0 +1,32 @@
+{
+ "legend1.00": {
+  "en": "%Once upon a time, just a few decades ago,|the town of Alfau was known|as the land of the seal.",
+  "source_sha256": "fac801b262586a985ffbff22e6f71a9b07126be58fd77693d648a468b582bfe7",
+  "status": "draft"
+ },
+ "legend1.01": {
+  "en": "For here stood a temple where a creature|from another world, the Red Angel, slept.||Greed drew people to the temple's treasures.|They laid waste to the land where it slept.||At last,|disturbed time and again,|the sleeping Red Angel began to stir,|if only a little.",
+  "source_sha256": "75bb69f90732c900784654ec97b970c012d5e3084f5e1aa1a7aed8c759b425a9",
+  "status": "draft"
+ },
+ "legend1.02": {
+  "en": "Only half awake, the Red Angel|breathed deadly poison,|spawned monsters|and brought ruin upon the land.||In fear and remorse,|the people offered one human sacrifice after another,|calling them sealers, to lull it back to sleep.",
+  "source_sha256": "18dfdcb24728423462dece5b9d4db201d185c4f47a3ee8ccb5a0972a4973f21d",
+  "status": "draft"
+ },
+ "legend1.03": {
+  "en": "This went on for years, then decades.",
+  "source_sha256": "4eec42c1f8e37eb39662b595d2971ccd41e44129d7042edecc3024dd8a220298",
+  "status": "draft"
+ },
+ "legend1.04": {
+  "en": "But the dark days came to an end|when one day a ship|called at their shores.",
+  "source_sha256": "9f19e31e535131caf6baa8a1e184ff7ccd740347cb18c0ee4676c06ce60b1197",
+  "status": "draft"
+ },
+ "legend1.05": {
+  "en": "Aboard was a heavenly maiden|of unearthly beauty,|noble,|full of life|and gentle of heart,|and a fierce black warrior with a great scythe.",
+  "source_sha256": "7a7650574ffed588f03531cbec806e3ae799146bbed817d7dca3c31123408e58",
+  "status": "draft"
+ }
+}

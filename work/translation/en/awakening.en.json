@@ -1,0 +1,17 @@
+{
+ "awakening.00": {
+  "en": "%\"Um... G-good morning.\"||\"Who...?\"||\"Who are you?\"",
+  "source_sha256": "2eca8ac80966d3ade3e0bbbf038bfba48647e0862478fbe359e9f2be6605a586",
+  "status": "draft"
+ },
+ "awakening.01": {
+  "en": "\"Who...?|Me...?\"",
+  "source_sha256": "037a617813d6ce01fb6ab61c6245ab75874bcc45b6cbdabe43a34ba2ab8c8977",
+  "status": "draft"
+ },
+ "awakening.02": {
+  "en": "\"...I'm... Sheel.\"",
+  "source_sha256": "15e6413ed19145ffeab5df7f931c43e21b03b37fd899f6f1111d32f9ae8aca4c",
+  "status": "draft"
+ }
+}

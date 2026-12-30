@@ -1,0 +1,268 @@
+{
+ "/STR/NR2ED.STR#1": {
+  "seconds": 70.4,
+  "candidates": []
+ },
+ "/STR/NR2OP.STR#1": {
+  "seconds": 58.67,
+  "candidates": []
+ },
+ "/STR/TECNO.STR#1": {
+  "seconds": 7.04,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#1": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#2": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#3": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#4": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#5": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#6": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/SCENE1.XDM#7": {
+  "seconds": 120.21,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#1": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#2": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#3": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#4": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#5": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#6": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM1.XDM#7": {
+  "seconds": 8.59,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#1": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#2": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#3": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#4": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#5": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#6": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM2.XDM#7": {
+  "seconds": 229.07,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#1": {
+  "seconds": 133.44,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#2": {
+  "seconds": 133.44,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#3": {
+  "seconds": 133.44,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#4": {
+  "seconds": 133.44,
+  "candidates": [
+   [
+    0.156,
+    0.548
+   ]
+  ]
+ },
+ "/XDM/BGM3.XDM#5": {
+  "seconds": 133.44,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#6": {
+  "seconds": 133.44,
+  "candidates": []
+ },
+ "/XDM/BGM3.XDM#7": {
+  "seconds": 133.44,
+  "candidates": [
+   [
+    1.916,
+    2.372
+   ]
+  ]
+ },
+ "/XDM/BGM4.XDM#1": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#2": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#3": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#4": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#5": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#6": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM4.XDM#7": {
+  "seconds": 217.23,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#1": {
+  "seconds": 214.99,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#2": {
+  "seconds": 214.99,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#3": {
+  "seconds": 214.99,
+  "candidates": [
+   [
+    2.78,
+    3.716
+   ]
+  ]
+ },
+ "/XDM/BGM5.XDM#4": {
+  "seconds": 214.99,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#5": {
+  "seconds": 214.99,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#6": {
+  "seconds": 214.99,
+  "candidates": []
+ },
+ "/XDM/BGM5.XDM#7": {
+  "seconds": 214.99,
+  "candidates": [
+   [
+    0.572,
+    1.252
+   ]
+  ]
+ },
+ "/XDM/BGM6.XDM#1": {
+  "seconds": 243.73,
+  "candidates": [
+   [
+    2.844,
+    3.428
+   ]
+  ]
+ },
+ "/XDM/BGM6.XDM#2": {
+  "seconds": 243.73,
+  "candidates": []
+ },
+ "/XDM/BGM6.XDM#3": {
+  "seconds": 243.73,
+  "candidates": []
+ },
+ "/XDM/BGM6.XDM#4": {
+  "seconds": 243.73,
+  "candidates": []
+ },
+ "/XDM/BGM6.XDM#5": {
+  "seconds": 243.73,
+  "candidates": []
+ },
+ "/XDM/BGM6.XDM#6": {
+  "seconds": 243.73,
+  "candidates": []
+ },
+ "/XDM/BGM6.XDM#7": {
+  "seconds": 243.73,
+  "candidates": [
+   [
+    0.636,
+    2.052
+   ]
+  ]
+ },
+ "/XDM/BGM7.XDM#1": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#2": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#3": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#4": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#5": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#6": {
+  "seconds": 348.32,
+  "candidates": []
+ },
+ "/XDM/BGM7.XDM#7": {
+  "seconds": 348.32,
+  "candidates": []
+ }
+}

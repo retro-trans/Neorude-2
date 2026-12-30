@@ -1,0 +1,705 @@
+{
+ "version": "0.3.5",
+ "files": {
+  "/BATTLE/BATLEDAT.BIN": {
+   "category": "15-bit words, no confirmed script",
+   "format": "unresolved"
+  },
+  "/BATTLE/BATTLE01.PAC": {
+   "category": "archive",
+   "entries": 380
+  },
+  "/BATTLE/BATTLE02.PAC": {
+   "category": "archive",
+   "entries": 444
+  },
+  "/BATTLE/BATTLE03.PAC": {
+   "category": "archive",
+   "entries": 411
+  },
+  "/BATTLE/BATTLE04.PAC": {
+   "category": "archive",
+   "entries": 417
+  },
+  "/BATTLE/BATTLE05.PAC": {
+   "category": "archive",
+   "entries": 416
+  },
+  "/BATTLE/BATTLE06.PAC": {
+   "category": "archive",
+   "entries": 478
+  },
+  "/BATTLE/BATTLE07.PAC": {
+   "category": "archive",
+   "entries": 467
+  },
+  "/BATTLE/BATTLEB0.PAC": {
+   "category": "archive",
+   "entries": 74
+  },
+  "/BATTLE/BATTLEB1.PAC": {
+   "category": "archive",
+   "entries": 265
+  },
+  "/BATTLE/BATTLEB2.PAC": {
+   "category": "archive",
+   "entries": 300
+  },
+  "/BATTLE/BATTLEB3.PAC": {
+   "category": "archive",
+   "entries": 279
+  },
+  "/BATTLE/BATTLEB4.PAC": {
+   "category": "archive",
+   "entries": 277
+  },
+  "/BATTLE/BATTLEB5.PAC": {
+   "category": "archive",
+   "entries": 284
+  },
+  "/BATTLE/BATTLEB6.PAC": {
+   "category": "archive",
+   "entries": 259
+  },
+  "/BATTLE/BATTLEB7.PAC": {
+   "category": "archive",
+   "entries": 350
+  },
+  "/BATTLE/BATTLEB8.PAC": {
+   "category": "archive",
+   "entries": 132
+  },
+  "/BATTLE/BTLSOUND.PAC": {
+   "category": "audio bank",
+   "entries": 2
+  },
+  "/BATTLE/EFFECT.PAC": {
+   "category": "archive",
+   "entries": 327
+  },
+  "/BATTLE/EFFECTAT.PAC": {
+   "category": "English texture replacement",
+   "entries": 70
+  },
+  "/BATTLE/EFFECTBS.PAC": {
+   "category": "archive",
+   "entries": 338
+  },
+  "/DEMO/CARDVIEW.PAC": {
+   "category": "English texture replacement",
+   "entries": 13
+  },
+  "/DEMO/WORLDMAP.PAC": {
+   "category": "English texture replacement",
+   "entries": 120
+  },
+  "/ENDING/ENDING.DAT": {
+   "category": "English staff roll and illustrations"
+  },
+  "/ENDING/T_LOGO.PAC": {
+   "category": "archive",
+   "entries": 3
+  },
+  "/MAINGAME/AREA0A.PAC": {
+   "category": "archive",
+   "entries": 278
+  },
+  "/MAINGAME/AREA1A.PAC": {
+   "category": "archive",
+   "entries": 266
+  },
+  "/MAINGAME/AREA1B.PAC": {
+   "category": "archive",
+   "entries": 199
+  },
+  "/MAINGAME/AREA1C.PAC": {
+   "category": "archive",
+   "entries": 335
+  },
+  "/MAINGAME/AREA1D.PAC": {
+   "category": "archive",
+   "entries": 188
+  },
+  "/MAINGAME/AREA1E.PAC": {
+   "category": "archive",
+   "entries": 338
+  },
+  "/MAINGAME/AREA2A.PAC": {
+   "category": "archive",
+   "entries": 378
+  },
+  "/MAINGAME/AREA3A.PAC": {
+   "category": "archive",
+   "entries": 292
+  },
+  "/MAINGAME/AREA3B.PAC": {
+   "category": "archive",
+   "entries": 265
+  },
+  "/MAINGAME/AREA3C.PAC": {
+   "category": "archive",
+   "entries": 145
+  },
+  "/MAINGAME/AREA4A.PAC": {
+   "category": "archive",
+   "entries": 241
+  },
+  "/MAINGAME/AREA4B.PAC": {
+   "category": "archive",
+   "entries": 124
+  },
+  "/MAINGAME/AREA4C.PAC": {
+   "category": "archive",
+   "entries": 79
+  },
+  "/MAINGAME/AREA5A.PAC": {
+   "category": "archive",
+   "entries": 201
+  },
+  "/MAINGAME/AREA5B.PAC": {
+   "category": "archive",
+   "entries": 185
+  },
+  "/MAINGAME/AREA6A.PAC": {
+   "category": "archive",
+   "entries": 273
+  },
+  "/MAINGAME/AREA6B.PAC": {
+   "category": "archive",
+   "entries": 281
+  },
+  "/MAINGAME/AREA6C.PAC": {
+   "category": "archive",
+   "entries": 169
+  },
+  "/MAINGAME/AREA6D.PAC": {
+   "category": "archive",
+   "entries": 132
+  },
+  "/MAINGAME/AREA6E.PAC": {
+   "category": "archive",
+   "entries": 48
+  },
+  "/MAINGAME/AREA6F.PAC": {
+   "category": "archive",
+   "entries": 364
+  },
+  "/MAINGAME/AREA7A.PAC": {
+   "category": "archive",
+   "entries": 192
+  },
+  "/MAINGAME/AREA7B.PAC": {
+   "category": "archive",
+   "entries": 100
+  },
+  "/MAINGAME/CONFIG.PAC": {
+   "category": "English texture replacement",
+   "entries": 60
+  },
+  "/MAINGAME/GAMEBASE.PAC": {
+   "category": "archive",
+   "entries": 160
+  },
+  "/MAINGAME/MAPDATA.BIN": {
+   "category": "15-bit words, no confirmed script",
+   "format": "unresolved"
+  },
+  "/MEMORY/A1EM9P_0.PAC": {
+   "category": "archive",
+   "entries": 4
+  },
+  "/MEMORY/A1EM9P_1.PAC": {
+   "category": "archive",
+   "entries": 4
+  },
+  "/MEMORY/A6M4PIC.PAC": {
+   "category": "archive",
+   "entries": 17
+  },
+  "/MEMORY/MEMORY.PAC": {
+   "category": "archive",
+   "entries": 1
+  },
+  "/MEMORY/MEMORY1.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY2.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY3.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY4.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY5.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY6.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY7.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/MEMORY8.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/MEMORY/RIMFIRE.PAC": {
+   "category": "archive",
+   "entries": 16
+  },
+  "/OVR/AREA0A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "alternate in original slot": 112,
+    "dialogue": 264,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA0B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA1A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 93,
+    "apparent binary match": 1,
+    "inventory": 343,
+    "field": 21
+   },
+   "exceptions": {
+    "AREA1A.OVR:006da2": "apparent binary match"
+   }
+  },
+  "/OVR/AREA1B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 148,
+    "alternate in original slot": 4,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA1C.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 135,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA1D.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 65,
+    "alternate in original slot": 9,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA1E.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 3,
+    "apparent binary match": 4,
+    "dialogue": 198,
+    "alternate in original slot": 4,
+    "inventory": 343
+   },
+   "exceptions": {
+    "AREA1E.OVR:005831": "apparent binary match",
+    "AREA1E.OVR:005841": "apparent binary match",
+    "AREA1E.OVR:005851": "apparent binary match",
+    "AREA1E.OVR:005861": "apparent binary match"
+   }
+  },
+  "/OVR/AREA2A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "field": 5,
+    "dialogue": 395,
+    "alternate in original slot": 33,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA2B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA3A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 169,
+    "alternate in original slot": 5,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA3B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 113,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA4A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "alternate in original slot": 6,
+    "dialogue": 197,
+    "field": 2,
+    "pages": 1,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA4B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "apparent binary match": 1,
+    "dialogue": 82,
+    "alternate in original slot": 37,
+    "inventory": 343
+   },
+   "exceptions": {
+    "AREA4B.OVR:00422e": "apparent binary match"
+   }
+  },
+  "/OVR/AREA5A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 6,
+    "dialogue": 21,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA5B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 6,
+    "dialogue": 27,
+    "field": 6,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA6.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 3,
+    "dialogue": 1880,
+    "alternate in original slot": 17,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA7A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "dialogue": 238,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA7B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "pages": 1,
+    "alternate in original slot": 237,
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA8A.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/AREA8B.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "inventory": 343
+   },
+   "exceptions": {}
+  },
+  "/OVR/ATBATTLE.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "shared": 20,
+    "apparent binary match": 3
+   },
+   "exceptions": {
+    "ATBATTLE.OVR:0005b8": "apparent binary match",
+    "ATBATTLE.OVR:0025ec": "apparent binary match",
+    "ATBATTLE.OVR:00522c": "apparent binary match"
+   }
+  },
+  "/OVR/BATTLE.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "shared": 25,
+    "apparent binary match": 29
+   },
+   "exceptions": {
+    "BATTLE.OVR:002418": "apparent binary match",
+    "BATTLE.OVR:002d5d": "apparent binary match",
+    "BATTLE.OVR:008348": "apparent binary match",
+    "BATTLE.OVR:009870": "apparent binary match",
+    "BATTLE.OVR:00a0c4": "apparent binary match",
+    "BATTLE.OVR:00a148": "apparent binary match",
+    "BATTLE.OVR:00d1c5": "apparent binary match",
+    "BATTLE.OVR:00d20d": "apparent binary match",
+    "BATTLE.OVR:00d94c": "apparent binary match",
+    "BATTLE.OVR:010c44": "apparent binary match",
+    "BATTLE.OVR:016ce0": "apparent binary match",
+    "BATTLE.OVR:022c90": "apparent binary match",
+    "BATTLE.OVR:02ff09": "apparent binary match",
+    "BATTLE.OVR:0319b5": "apparent binary match",
+    "BATTLE.OVR:03244c": "apparent binary match",
+    "BATTLE.OVR:038ba4": "apparent binary match",
+    "BATTLE.OVR:03a728": "apparent binary match",
+    "BATTLE.OVR:03e02a": "apparent binary match",
+    "BATTLE.OVR:042cb5": "apparent binary match",
+    "BATTLE.OVR:042d45": "apparent binary match",
+    "BATTLE.OVR:044249": "apparent binary match",
+    "BATTLE.OVR:045cd1": "apparent binary match",
+    "BATTLE.OVR:0472a9": "apparent binary match",
+    "BATTLE.OVR:0472c5": "apparent binary match",
+    "BATTLE.OVR:052f65": "apparent binary match",
+    "BATTLE.OVR:0531d9": "apparent binary match",
+    "BATTLE.OVR:053271": "apparent binary match",
+    "BATTLE.OVR:05328d": "apparent binary match",
+    "BATTLE.OVR:0555fc": "apparent binary match"
+   }
+  },
+  "/OVR/DEMO.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "changes": 20,
+    "shared": 12,
+    "spacing": 1
+   },
+   "exceptions": {
+    "DEMO.OVR:0094f0": "spacing"
+   }
+  },
+  "/OVR/ENDING.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "apparent binary match": 1
+   },
+   "exceptions": {
+    "ENDING.OVR:000d70": "apparent binary match"
+   }
+  },
+  "/OVR/MOVIE.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "apparent binary match": 3
+   },
+   "exceptions": {
+    "MOVIE.OVR:00183c": "apparent binary match",
+    "MOVIE.OVR:00194c": "apparent binary match",
+    "MOVIE.OVR:00211c": "apparent binary match"
+   }
+  },
+  "/OVR/SCENE.OVR": {
+   "category": "executable or overlay",
+   "runs": {
+    "apparent binary match": 1,
+    "English sample": 6
+   },
+   "exceptions": {
+    "SCENE.OVR:000cde": "apparent binary match",
+    "SCENE.OVR:00b900": "English sample",
+    "SCENE.OVR:00b914": "English sample",
+    "SCENE.OVR:00b928": "English sample",
+    "SCENE.OVR:00bba4": "English sample",
+    "SCENE.OVR:00bbb8": "English sample",
+    "SCENE.OVR:00bbcc": "English sample"
+   }
+  },
+  "/SCENE/NR2SC1.PAC": {
+   "category": "audio bank",
+   "entries": 2
+  },
+  "/SCENE/NR2SC23.PAC": {
+   "category": "audio bank",
+   "entries": 2
+  },
+  "/SCENE/SCN_34.PAC": {
+   "category": "English timed dialogue",
+   "entries": 153
+  },
+  "/SCENE/SCN_36.PAC": {
+   "category": "English timed dialogue",
+   "entries": 123
+  },
+  "/SCENE/SCN_42.PAC": {
+   "category": "English timed dialogue",
+   "entries": 228
+  },
+  "/SCENE/SCN_64.PAC": {
+   "category": "English timed dialogue",
+   "entries": 246
+  },
+  "/SLPS_011.12": {
+   "category": "executable or overlay",
+   "runs": {
+    "system": 57,
+    "digits or BGM": 2,
+    "apparent binary match": 54,
+    "shared": 89
+   },
+   "exceptions": {
+    "SLPS_011.12:0025f0": "digits or BGM",
+    "SLPS_011.12:00e421": "apparent binary match",
+    "SLPS_011.12:022cc8": "apparent binary match",
+    "SLPS_011.12:0279f6": "apparent binary match",
+    "SLPS_011.12:02a136": "apparent binary match",
+    "SLPS_011.12:02a14e": "apparent binary match",
+    "SLPS_011.12:02a166": "apparent binary match",
+    "SLPS_011.12:02a17e": "apparent binary match",
+    "SLPS_011.12:02a1c2": "apparent binary match",
+    "SLPS_011.12:02a1da": "apparent binary match",
+    "SLPS_011.12:02a1f2": "apparent binary match",
+    "SLPS_011.12:02a20a": "apparent binary match",
+    "SLPS_011.12:02a24e": "apparent binary match",
+    "SLPS_011.12:02a25e": "apparent binary match",
+    "SLPS_011.12:02a26e": "apparent binary match",
+    "SLPS_011.12:02a2a6": "apparent binary match",
+    "SLPS_011.12:02a2b6": "apparent binary match",
+    "SLPS_011.12:02a2c6": "apparent binary match",
+    "SLPS_011.12:02af30": "apparent binary match",
+    "SLPS_011.12:02bfa5": "apparent binary match",
+    "SLPS_011.12:02c401": "apparent binary match",
+    "SLPS_011.12:02e5be": "apparent binary match",
+    "SLPS_011.12:02ecc4": "apparent binary match",
+    "SLPS_011.12:02ed94": "apparent binary match",
+    "SLPS_011.12:03335d": "apparent binary match",
+    "SLPS_011.12:0333b9": "apparent binary match",
+    "SLPS_011.12:033419": "apparent binary match",
+    "SLPS_011.12:033479": "apparent binary match",
+    "SLPS_011.12:038bdd": "apparent binary match",
+    "SLPS_011.12:0433b2": "apparent binary match",
+    "SLPS_011.12:0433d2": "apparent binary match",
+    "SLPS_011.12:04bcfd": "apparent binary match",
+    "SLPS_011.12:05d5a1": "apparent binary match",
+    "SLPS_011.12:06095e": "apparent binary match",
+    "SLPS_011.12:061129": "apparent binary match",
+    "SLPS_011.12:065746": "apparent binary match",
+    "SLPS_011.12:0658da": "apparent binary match",
+    "SLPS_011.12:06648a": "apparent binary match",
+    "SLPS_011.12:06657a": "apparent binary match",
+    "SLPS_011.12:0665aa": "apparent binary match",
+    "SLPS_011.12:0677ae": "apparent binary match",
+    "SLPS_011.12:06af72": "apparent binary match",
+    "SLPS_011.12:06afae": "apparent binary match",
+    "SLPS_011.12:06afda": "apparent binary match",
+    "SLPS_011.12:06b00a": "apparent binary match",
+    "SLPS_011.12:06b036": "apparent binary match",
+    "SLPS_011.12:06b066": "apparent binary match",
+    "SLPS_011.12:06b096": "apparent binary match",
+    "SLPS_011.12:06b0c6": "apparent binary match",
+    "SLPS_011.12:06c7e6": "apparent binary match",
+    "SLPS_011.12:06dd4a": "apparent binary match",
+    "SLPS_011.12:074979": "apparent binary match",
+    "SLPS_011.12:074ae9": "apparent binary match",
+    "SLPS_011.12:0867f1": "apparent binary match",
+    "SLPS_011.12:086815": "apparent binary match",
+    "SLPS_011.12:09598c": "digits or BGM"
+   }
+  },
+  "/STARTUP.PAC": {
+   "category": "English texture replacement",
+   "entries": 259
+  },
+  "/STR/NR2ED.STR": {
+   "video_sectors": 6149,
+   "sha256": "37880dcb7a03658b0b06438deac63f151307e68ebc9b62a8421ac25be3c19e42",
+   "fps": 15,
+   "cues": 13
+  },
+  "/STR/NR2OP.STR": {
+   "video_sectors": 3262,
+   "sha256": "bea536fa185a3e69a828877ba6532e3ea6c8736ccd719cfccb735863b1c213fb",
+   "fps": 15,
+   "cues": 9
+  },
+  "/STR/TECNO.STR": {
+   "category": "English logo"
+  },
+  "/SYSTEM.CNF": {
+   "category": "boot configuration"
+  },
+  "/TITLE/TITLE2.PAC": {
+   "category": "archive",
+   "entries": 37
+  },
+  "/XDM/BGM1.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM2.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM3.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM4.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM5.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM6.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/BGM7.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  },
+  "/XDM/SCENE1.XDM": {
+   "category": "XA stream, audio retained",
+   "speech_review": "see docs/speech.json and coverage.md"
+  }
+ }
+}

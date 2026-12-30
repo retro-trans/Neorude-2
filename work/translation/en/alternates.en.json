@@ -1,0 +1,2322 @@
+{
+ "AREA0A.OVR:005d52": {
+  "en": "Got {i000}!",
+  "source_sha256": "22c608d430534249a3d7da59225475233dc14c6d04ee8928284a5755fc6fdf49",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:005d65": {
+  "en": "Got {i001}!",
+  "source_sha256": "3123cfd7ab952a5074dd8813c69b599883a823a3246399a11e2c0564c1190a21",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:005d78": {
+  "en": "Got {i002}!",
+  "source_sha256": "7f9f248f01cdbc6160ca583856898924faffe67febaa4296a51a96ce985c95fb",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:005d8b": {
+  "en": "Got {i003}!",
+  "source_sha256": "d7f92883c7358ea890a7ad96e2d8059f5a8c51042902dd98118290a0c2444e5e",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:005d9e": {
+  "en": "Got {i004}!",
+  "source_sha256": "43c32e4bd789e49a5274b6d107a756426461bc61daaceddfeafa5b868e2c6d93",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:005db1": {
+  "en": "Got {i005}!",
+  "source_sha256": "ae2a31d676482a3a21da707defc35b4a26af29a26abf149911d73161f437e168",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006019": {
+  "en": "Tiiil!",
+  "source_sha256": "197ec820ab5e20034c031a66c77522d7dbc12edffd16eaffcda24e215e4a0de7",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006026": {
+  "en": "Sorry!",
+  "source_sha256": "c3ded7d6b949a519bbc43cad943748423055ab23262d3bbc57129dd85e7c5b97",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006031": {
+  "en": "Honestly!",
+  "source_sha256": "6abd4ee86639f706b7fb424dcbac17d9e8010434d3b3673b8c21fc02e4de4f53",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006040": {
+  "en": "They live here too?",
+  "source_sha256": "b2cb3c1784b3dece99bde00a9035ebd776f82ab9a99ae0f5083bfce8a1e81c8a",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00605f": {
+  "en": "Gross!|Stay away from me!",
+  "source_sha256": "8c9bde545fca17c2e18c7aaa204bb611b61279e02e1bd5b62f7a07b665b903d0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00608a": {
+  "en": "Even on a floating isle? Those things can survive anywhere.",
+  "source_sha256": "cfabaf4fabc1f22877d216e45d86b0fdb04e489d8c8a3c14d9b79ce351b23e5d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006300": {
+  "en": "I can't open it.",
+  "source_sha256": "8920b32293c0c4aa14616a59c255ee9831ed6599d667f67f18b1463c23375312",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00630d": {
+  "en": "It's locked.",
+  "source_sha256": "beedea3470607efd462adb07d59323743df66ae71f4f1e3ffb02b02b9c95ccb4",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006322": {
+  "en": "I'll pick the lock.",
+  "source_sha256": "e77aec059845472b2b0f57d6ccb0d56eda6b2e55ceff1d7713c2e879368ab921",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00633b": {
+  "en": "Nothing.",
+  "source_sha256": "88f866fe55ea8116cfbc70c56dd3bd980cd04bb6e5bbc0878947cc0687b21ec0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006348": {
+  "en": "Nothing.",
+  "source_sha256": "be1d0ddf4108b017dba3d51f8afd6233f84000f292f642c770814698079143c0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006355": {
+  "en": "Nothing.",
+  "source_sha256": "f5dd80743ba62ebd9c8a720d97c49019b3b375a60b5ef2d618318b4e4fee5afc",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0064a1": {
+  "en": "It's pretty.",
+  "source_sha256": "b1eb3d75c74c7be1e41dd8408547be23e40ffb93067bfd4aad1a35e68f807116",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0064b4": {
+  "en": "I don't sense any magic.",
+  "source_sha256": "a09b894173face381da916797f4784d1d70847ca73d031713a10fc4e1e51ec73",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0064cf": {
+  "en": "A pillar? It's too short.",
+  "source_sha256": "eadd0dc9ef097e7eff5b3d667236e9938fb211a3c272804f3dcd1d939007af32",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0064e6": {
+  "en": "Nothing special here.",
+  "source_sha256": "bbe09650b11789e903f8c30827ed60b1fa2ecbef8a6b4f82ac3b57808241bea6",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0064ff": {
+  "en": "A pillar.",
+  "source_sha256": "8f8c99adfe793203564eb69605072b691a3813cd9769211a1ad0388995653a47",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00650c": {
+  "en": "Aren't pillars supposed to hold something up?",
+  "source_sha256": "25516d174103567e6930c216fed6f1afaa099364747dd7c878f85cb89408bbb0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00653b": {
+  "en": "Will it break if I hit it?",
+  "source_sha256": "a2acc63043fef9e5a0ffa8eb05f32fd69368e8436017d91269d1b4083f2981e8",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006552": {
+  "en": "It's made of an unusual stone.",
+  "source_sha256": "346a38ccc4f3216dd71a4f09a16d7c991b6061c0728f78abf88936a3b172d338",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00656d": {
+  "en": "That's definitely|no ordinary pillar.",
+  "source_sha256": "1658daf9817ad4db3ae5194c3536f90569f2e71868fecc7d417f8ed1aea29384",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00658e": {
+  "en": "There's a round stone bowl...",
+  "source_sha256": "4e9796ae85eac8266e3c955f07d7691fb7987d9ee0aeb2fb403406f1452bb02d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0065af": {
+  "en": "What's this?",
+  "source_sha256": "206e0c33d5c2e86613a8a0c1f9c361f8100ef476039208ca4b40284ce47ed8af",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0065be": {
+  "en": "Same stone as the next pillar.",
+  "source_sha256": "3270caafcb4d9e0d2b6cdaf9ea8e58244cb3249f15fc719898a853403cdcbfb3",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006850": {
+  "en": "Heave...",
+  "source_sha256": "adcd517c3b546b7de66cbc6fbb1c7509e707e8ebb1a6670d9053b0b8eea666c5",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00685f": {
+  "en": "Heavy lifting|isn't my job!",
+  "source_sha256": "c8b9e79ab009ee365614d5e2b9f23e81332997f99d0e097c9ae891f71713ea65",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006880": {
+  "en": "Hmph!",
+  "source_sha256": "0f3a273848bcc734a366610d6bbfd415fa40a295ef6e36b697ed513e76cf0bfe",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006954": {
+  "en": "This dent... Is it a switch?",
+  "source_sha256": "4684ce648183f856a1ebcf7d17652e3422c1d313dfdf5472921b1dcb6c036d89",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006bc9": {
+  "en": "Hmm...",
+  "source_sha256": "e067a3f9390dd9785879878173faf29c83e561308ee1cb088070373b28d4ea63",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006bd4": {
+  "en": "This door's too heavy!",
+  "source_sha256": "c3d7fe8c074374a4cdbabf87b16d5d59c35a668867bb805fc4cdba0bf8845a57",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006be7": {
+  "en": "I don't see a mechanism.",
+  "source_sha256": "1e90652a29503e508d770e35b7018d945d40f9d1f6b85ef4b1e75875747dc286",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006c06": {
+  "en": "Graaah!",
+  "source_sha256": "b3e752156ad7d7f8f74416ffbdfc59a53dd3e2796e84bf0face03b9ce51a4e19",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006c11": {
+  "en": "So{w4}...{w4} heavy{w4}...",
+  "source_sha256": "0772eb28f93b5a228fb35d08531ffadb97a6f9c66f047996c4bfb54c73f08724",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006c28": {
+  "en": "Heave...",
+  "source_sha256": "adcd517c3b546b7de66cbc6fbb1c7509e707e8ebb1a6670d9053b0b8eea666c5",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006c37": {
+  "en": "Heavy lifting|isn't my job!",
+  "source_sha256": "c8b9e79ab009ee365614d5e2b9f23e81332997f99d0e097c9ae891f71713ea65",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:006c58": {
+  "en": "Hmph!",
+  "source_sha256": "0f3a273848bcc734a366610d6bbfd415fa40a295ef6e36b697ed513e76cf0bfe",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0071c4": {
+  "en": "Nothing else.",
+  "source_sha256": "08e46ec0c9a8aae941aa51d94620bd85d9a80c626b013d794d6f75fb25dfce4f",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0071d7": {
+  "en": "Nothing here.",
+  "source_sha256": "cfafb385b315fead2afb6f9b5f70496b592905aa3563822d8b94d815de7fab5b",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0071e8": {
+  "en": "Nothing.",
+  "source_sha256": "d23afb2e7558d242fa3c42bfcf8e9052c6e57b06bbb3cb4d6aa4cab1a617d8cd",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0071f5": {
+  "en": "Something's on top!",
+  "source_sha256": "e540b4ede0a273bd25a388082ec4eecafa03690a76dba9a86c3f31e4eb023298",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00720a": {
+  "en": "What's on that pillar?",
+  "source_sha256": "099206df7c897ea20f36ff88ae0e3cdb96f65e1d7135e05774bd682b028b50b1",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007227": {
+  "en": "There's something up on that pillar...",
+  "source_sha256": "878445a0b943d1c8a2325ffcb92fd1616bf9f631470fa47c8cd6fbbb3fbb0363",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00733e": {
+  "en": "Nothing.",
+  "source_sha256": "6bb103d8f62303d716daab02ebcebf28ffbe841613092c6f012dac55f7f8489d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00734b": {
+  "en": "Nothing.",
+  "source_sha256": "be1d0ddf4108b017dba3d51f8afd6233f84000f292f642c770814698079143c0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007358": {
+  "en": "Nothing.",
+  "source_sha256": "9e17a4af974e448bd24db7bad1420d5be8843f59ad115549faecc8bdbd474a23",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007394": {
+  "en": "Nothing.",
+  "source_sha256": "6bb103d8f62303d716daab02ebcebf28ffbe841613092c6f012dac55f7f8489d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0073a1": {
+  "en": "Nothing.",
+  "source_sha256": "be1d0ddf4108b017dba3d51f8afd6233f84000f292f642c770814698079143c0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0073ae": {
+  "en": "Nothing.",
+  "source_sha256": "9e17a4af974e448bd24db7bad1420d5be8843f59ad115549faecc8bdbd474a23",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0073bb": {
+  "en": "A rock's blocking the way.",
+  "source_sha256": "72fd4739ac5c307dc4ea01409ccce49f857325d8d51d8f443f783d65ef0b9b7a",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0073dc": {
+  "en": "A huge rock.",
+  "source_sha256": "fd1e33d9be4ff466f18e06c81d159110bf61b9017b01c2878ccf32e2bf7e2edc",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0073ed": {
+  "en": "Big rock, huh?",
+  "source_sha256": "efc7b9d6b5818bddcbe011cd325a46ba0ad1b6461b95d49a3c10f79adf376273",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00757f": {
+  "en": "You're right.|The lid's open...",
+  "source_sha256": "dc0e4cbaaf8d08b00581ef9e801ab7c57d540b4136edb5466d5cb2e28427d4a8",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00767e": {
+  "en": "What's this?",
+  "source_sha256": "bf2ae1b307acb6fdda42c7780bf8a0ba82d777b08aec4f479c8e19d8f74511c7",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00768f": {
+  "en": "A machine... maybe?",
+  "source_sha256": "637a4c5d4ea7fd7d62a740747dedbe5ba877a8f322c3e65474a252220cec120f",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0076a4": {
+  "en": "I've seen one of these before...|What was it? Some kind of ancient mechanical soldier...",
+  "source_sha256": "1db4a11ffdfa551d43e558692331b6cd7faa4362337df1e220fb2764ebe352c4",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0076f5": {
+  "en": "A sonic soldier!|Is it broken?",
+  "source_sha256": "aa283ea4564f24521c363c538150c528b9dcf91a6dc41984138f64ea998db2c6",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007714": {
+  "en": "This sonic soldier's broken.",
+  "source_sha256": "9fc306dbf06e978bdd1a029fb6f59e4e6a3d9567a504f36c14c0a5088d095dd8",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007731": {
+  "en": "Sonic unit down.",
+  "source_sha256": "fa1dcf178dd2976792f2e48a7d0fa0bf00b8903423c5f90bbc96737521b0093b",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007744": {
+  "en": "Huh?|It won't open.",
+  "source_sha256": "85b5c30088ec05715f4172c18c2100a51252011f77b6b2a54d44af44ca6eadca",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007759": {
+  "en": "It's sealed by magic.",
+  "source_sha256": "3cca63a6933f47bc9426433357acaf77aead7cef30b189f4f74d326033a99c15",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007770": {
+  "en": "Right!",
+  "source_sha256": "c4acfa5c9bb77f110c5dbc9ec7f6fdd0c9fcc75e32d04bb3eccf458faaf16de2",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007779": {
+  "en": "Tch. Won't open.",
+  "source_sha256": "4daf826e5a55402d0e5bc0089d247d2c654392aa02eb2e01f04020e33897b031",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00781a": {
+  "en": "Nothing else here.",
+  "source_sha256": "237f957f1d81e68fbb5699a3adda6cc941c418fbeebf4d1c2304c857afd7e172",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00782f": {
+  "en": "Empty.",
+  "source_sha256": "a536d99a35a48d6a223a968adce3f5cf2a7d0f95ca5ef122c1e7c23ec0beb3bb",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00783c": {
+  "en": "Nothing.",
+  "source_sha256": "d276daa676060bf6567db9ff618e75b34287be1e392eb79f2d642f754b884e52",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007847": {
+  "en": "We took it.",
+  "source_sha256": "cc3cf95ba56dbbaf67b6a38b6194fe5c96e68d74e00445edcd708195b2c95495",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007856": {
+  "en": "Just a chest.",
+  "source_sha256": "8635156160ec018e44c799de472c39c37ee3119fa8a9f02e37df1351b8201b19",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007865": {
+  "en": "Nothing special.",
+  "source_sha256": "30a0c7465241574f314795e3d6217024158d46b8e1c7286e7bce3dfc697aaafa",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007882": {
+  "en": "Nothing.",
+  "source_sha256": "88f866fe55ea8116cfbc70c56dd3bd980cd04bb6e5bbc0878947cc0687b21ec0",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00788f": {
+  "en": "I already got it.",
+  "source_sha256": "5eff9be6bcda62472663a48a6d7e1efcaf38bbfcb845afac44744de9d327c515",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078a2": {
+  "en": "An ordinary chest.",
+  "source_sha256": "5ddf9f4fd28dbe147c70a5ce7044f07aaa2ca78d2ed1528ff0cf09ee8b7b7ace",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078b9": {
+  "en": "It's empty.",
+  "source_sha256": "ef3348b9b0ef14b3f4fd950570e539fcc01412ebcd521bc5ee10032a56811776",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078c6": {
+  "en": "Nothing here.",
+  "source_sha256": "ebeec8ad000701468789ae56fc4ed2c7e04831837ddffa3a496b00fbd066f717",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078d5": {
+  "en": "No other tricks.",
+  "source_sha256": "383afd692fefd99e3695240a8fe7533378403568228ef894f751c2e111279853",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078ee": {
+  "en": "We got it.",
+  "source_sha256": "30a49cfa7f267609187ad28885e6345f7fc1dc23067d08f2ed7b35ff73a549af",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0078fd": {
+  "en": "Empty.",
+  "source_sha256": "d165af70b4be01a2c6bc4e9fc6885323dc766f66165bfada185bb1fdbf91184c",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007908": {
+  "en": "Empty as can be.",
+  "source_sha256": "71c533f6a25304950f4818c5cb4905b30cc340fcc88a99028dae4ea9fe518d73",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007919": {
+  "en": "No more traps, right?",
+  "source_sha256": "1214d0aad1b1202ccc8c933af117d8161e992e97432a3118ff2d10930b7135b2",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007936": {
+  "en": "Got it earlier.",
+  "source_sha256": "6dbe00e205604cc29e86f0848d65f91d7352df4a6a926f60b61d7a0ff8174251",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007947": {
+  "en": "Got it.",
+  "source_sha256": "6ec608261b0bb208c043d8c9d66807e75a65b7d6a84d3031b2f218df195caac6",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007956": {
+  "en": "It's locked.",
+  "source_sha256": "1ccca74426b45410317ce2981e8e63609ce0adb904a1e5763b8257e3638e262f",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007969": {
+  "en": "Oh, it's locked!",
+  "source_sha256": "12d94cdfb4324081a115e5238966edfd8ede9fb81642f0b36ba359d37055612d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:00798a": {
+  "en": "Locked? Easy pickings.",
+  "source_sha256": "43a4c99ee5f226570acc78c0b0a90fdbbb6e143265c01df9d17a9d57e92b0451",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079ad": {
+  "en": "Picked the lock.",
+  "source_sha256": "3206890baf52c2395b121c955d43f6c9208d71fc2b4cd4ff9c40ef9fb99b78d7",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079c0": {
+  "en": "It's stuck.",
+  "source_sha256": "b249fcc8ef2e6196dd9b22ac66d0ffc4acb7f06e287e5da7a1b0b5e4cc31b857",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079cd": {
+  "en": "I can't open it.",
+  "source_sha256": "a2d105828dfdb8d20058d55127a760e4cb513cec1b33baff3469deae284db1a2",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079da": {
+  "en": "Locked.",
+  "source_sha256": "f9de9b39900f83e5cb81cafec5265799cb7240c8782711dafdc73599ac38acce",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079ef": {
+  "en": "All set.",
+  "source_sha256": "4515891e5711a8a573ceb88a0e51d5e9fa209ed0e6e9b96d037365550548ac08",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:0079fe": {
+  "en": "It's locked. I can't open it.",
+  "source_sha256": "aec86b099f2a210d02f0165d48c19196a3d4ac08c3429872fa2aae9609e0b5b3",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a21": {
+  "en": "It's locked tight.",
+  "source_sha256": "5e2bb2f92550a3e85991ab6f30875ad3cba5278bb3553aa7bfdcae872a95c7aa",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a3e": {
+  "en": "Leave it to me.",
+  "source_sha256": "09f3ee26a90d99ddfee281ee946b19003020e2e6a4b3e1f0341cae3b939ba342",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a51": {
+  "en": "It should open now.",
+  "source_sha256": "823a2b1772405009a5ff8b3623b4769777d48601929df3653da3234e1751c03d",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a6a": {
+  "en": "Why won't it open?",
+  "source_sha256": "0ea5a231c8f583130f45539ba9c7dad0463c17cf9ac902b699c4339259748bd4",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a7f": {
+  "en": "It's locked.",
+  "source_sha256": "beedea3470607efd462adb07d59323743df66ae71f4f1e3ffb02b02b9c95ccb4",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007a94": {
+  "en": "Looks locked.",
+  "source_sha256": "9cd7b08834c5ddb52a5975633d8432cd0e53d9a110e7ef5a7a7cb97947b1d28f",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007aad": {
+  "en": "There, it's open.",
+  "source_sha256": "98c6b60fe2ff52d7f1c9ed082d547e1e6ca7a07f7d0fe9c7777e3426113f8abb",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007d16": {
+  "en": "Too far... I can't tell.",
+  "source_sha256": "6804531fc88718a57a46c793072fab5677423917a8c6d8c3b6052f91bfbe4f28",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007d3d": {
+  "en": "I can't tell from here.",
+  "source_sha256": "0e2ea9fe477aa6ca8ab09e9ff48c43f60ec82835db7add68fc91067cf28f38ce",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007d5e": {
+  "en": "Can't check it from here.",
+  "source_sha256": "7badb201eb7295d988c104203e0fd288e1600d4e588a5fe774c9349c947e60f4",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007d7d": {
+  "en": "I can't see it from here.",
+  "source_sha256": "7378837d13e2e1c8de10fefd06f9ed91ff8672ec74d6ad4de735969e2df3112c",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007d9c": {
+  "en": "I can't see.",
+  "source_sha256": "8b0b4539415fa30804838e5fa5ec995370f64ab4db3843278920c757c5ecd283",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007dad": {
+  "en": "Let's get a closer look.",
+  "source_sha256": "e9e1a2e4cf8adeb2a4ed1d509f4d3c8b8d32d5082df457baab5de475d5550140",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007dcc": {
+  "en": "Oh...",
+  "source_sha256": "64b53b9553b0804800b346e812740b446b99200d8042ef0387419718d1ee493a",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007dd7": {
+  "en": "What's all this?",
+  "source_sha256": "de76463bbd0c3dd565b06353e0aed4d1fb7f805a73d173a37b640619d6eb19b1",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007de6": {
+  "en": "Where are we?",
+  "source_sha256": "d1e71b3f1a59d32589c4a032c22293d1a56f37915b76e34d1cb56a7f7a5f08e1",
+  "status": "alternate"
+ },
+ "AREA0A.OVR:007ff8": {
+  "en": "No... But...",
+  "source_sha256": "c9bc06a6cd586e12b777e1ae0a8e682197c6567cf7374fdabed642851aa8b133",
+  "status": "alternate"
+ },
+ "AREA1B.OVR:006fca": {
+  "en": "Wow, that really got smashed.",
+  "source_sha256": "43547b6b54838f9d3cc87844a6956afa717cf0f1b12ea64ff49f77b02a826afd",
+  "status": "alternate"
+ },
+ "AREA1B.OVR:006fe5": {
+  "en": "What a crude contraption.",
+  "source_sha256": "0ea34093a50077b36a0b318f6dbb7eb2c599aa83c444b8cb4f0b155a94b2b52c",
+  "status": "alternate"
+ },
+ "AREA1B.OVR:00738a": {
+  "en": "Wow, that really got smashed.",
+  "source_sha256": "43547b6b54838f9d3cc87844a6956afa717cf0f1b12ea64ff49f77b02a826afd",
+  "status": "alternate"
+ },
+ "AREA1B.OVR:0073a5": {
+  "en": "What a crude contraption.",
+  "source_sha256": "0ea34093a50077b36a0b318f6dbb7eb2c599aa83c444b8cb4f0b155a94b2b52c",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:00774a": {
+  "en": "Wow...|Look at all those floating squares!",
+  "source_sha256": "000c7666f3b688ac6bd59c4debabd1d77ee663a3e8c768f1d8392e5f2444817b",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:007775": {
+  "en": "...Huh?|How am I supposed to get across?",
+  "source_sha256": "3391089b4c81a948121bb26845e04b61a660be8a859fe499ba6e522b733e903d",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:0077a4": {
+  "en": "What a strange place...",
+  "source_sha256": "919fd1c3b0f9485fdf4b8559f52a7e7f18c45cd5dd1b3455aec421e37217eb5b",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:0077b9": {
+  "en": "And I can sense magic here.",
+  "source_sha256": "b8920656c44f76138a1654deda089c0dda9e3ee131af511e122aa3d1c7e7e8cb",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:0077d4": {
+  "en": "Okay... Here goes!",
+  "source_sha256": "291b2bd44a61e2ea7a34ceb5136a997d8f15d67f602885a69b0f6e973c2867b0",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:0077e9": {
+  "en": "Huh?|I thought magic would move it.|How strange.",
+  "source_sha256": "97c352bfea72e970c4957d11734ad76ef82f7dd177d6dd64ca77ed1680d9df46",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:007818": {
+  "en": "Hmm.",
+  "source_sha256": "61235c2cdccd94da709b021b1b1ad2b58569511e0fbd49ba8a581e8c10e491a6",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:007821": {
+  "en": "What a weird place...",
+  "source_sha256": "00dfc677aebed07f2a6b119d897e8ba30872faa229084e57c3ea5dd18db4e87f",
+  "status": "alternate"
+ },
+ "AREA1D.OVR:007836": {
+  "en": "No way across?",
+  "source_sha256": "501087ae0234e911b9e089b77a357151748e1b61ca3c728dcbfe3ffd9302b12c",
+  "status": "alternate"
+ },
+ "AREA1E.OVR:006c3d": {
+  "en": "It's not|like that...",
+  "source_sha256": "3e45bcee5db527c9281cbb91f0d9cf040e9bd2a7d2d4c86f3590da6f394702d0",
+  "status": "alternate"
+ },
+ "AREA1E.OVR:00855f": {
+  "en": "Catch up!",
+  "source_sha256": "2fddd9f14575e2e980c53dde8ff6535c30d610ad0f8c3303210fe61df95fe6bf",
+  "status": "alternate"
+ },
+ "AREA1E.OVR:00856c": {
+  "en": "Sheel",
+  "source_sha256": "4651f1235f1a62f2b61825d19aafc60b0d0805f3b65db71c3b801777fdc27271",
+  "status": "alternate"
+ },
+ "AREA1E.OVR:0085f3": {
+  "en": "Til!",
+  "source_sha256": "79671625ef72078283418f51b571dea0e17c132531b3cfe28eadd4a818487444",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:006262": {
+  "en": "Wait!|You're going outside barefoot?",
+  "source_sha256": "6e9f55b4606911b55cea94bb1a69bf94861106f2f6043b8bfc9baea0df40bd06",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:006285": {
+  "en": "Don't look at me!",
+  "source_sha256": "10ceaf34cec4f6548fca400be0ecbee128e6d025ad6241b0ad48a944bcf9296c",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0062ee": {
+  "en": "Let's find our shoes|before we go outside.",
+  "source_sha256": "0d0981d96272ce641cd0653514089b34f0a1d0fe7a1f707b5364498bb0114cc0",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:006317": {
+  "en": "We'll find our shoes|before we go out.",
+  "source_sha256": "346e374b2d788f5085e71ebf0f9dca324d2d12dcd9e9948164391d4429146e8e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00633a": {
+  "en": "Let's finish up here first.",
+  "source_sha256": "c7d32437b3afe13b7540651887130a53d14670bf231541d70cd1fe27d09abb25",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00638f": {
+  "en": "You may not mind, Til, but I do!",
+  "source_sha256": "ff9addf2eac9020efa3083d7469aa27d6c64893f3d3a857aea3d10a9ce1f0d6a",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0063b6": {
+  "en": "Sheesh...|You're so picky.",
+  "source_sha256": "3232830b659525e242676f8e538c7f842874958a49da4a7113b5c205408297c8",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00704c": {
+  "en": "Aha! I've got it!|The music represents the seasons. So that means...",
+  "source_sha256": "36209b4c2aedefcea2e6c54a49b5102293bac8fed896bccea6f654471f5ee9e8",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:007123": {
+  "en": "Tasty isn't quite|the word for it...?",
+  "source_sha256": "19fb02c91950b301e0a99d18d0f4f1227b74d681316b1216f1564ddf60df1947",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0079b9": {
+  "en": "Another mechanism?",
+  "source_sha256": "eaa3dddedd858536bceffdc82bd5ed266d1cc6508c1ce46efbf39e59b04c5fb7",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0079d4": {
+  "en": "What's it for?",
+  "source_sha256": "e01612e18b309b3818b86b298f9407460a98409c439c0c7d3f7fd5be8c685b18",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0079eb": {
+  "en": "If I remember right,|it's a lamp.",
+  "source_sha256": "70fe168db7c616ad0a5d4d4c0bbe512878a162465a0f2c06ca4fc4b7c2198bb9",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0084f1": {
+  "en": "There's writing...",
+  "source_sha256": "eedce6d738511793603080ad25758008e399350d2438d38fa5674812afef50d2",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00850a": {
+  "en": "What is it?!",
+  "source_sha256": "bfab6f5c222683c893479cc7a24dcfd8fd8edde545475d3bda703496e597b3ef",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:008519": {
+  "en": "Hmm?|There's writing here...",
+  "source_sha256": "3d42c9d53e633f39a51a6d82199ee8937e2fe5bbf64b26e1101e27455b21ba93",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:008538": {
+  "en": "\"Beyond this door lies|the Thrill Zone!|Step in and scream!\"|Not for the faint of heart.",
+  "source_sha256": "fc7e591bdbb0208a3efe7e298dc70d8f8af73696d94e9449e09ffe4f1ba2223e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0085a1": {
+  "en": "\"Beyond this door lies|the Thrill Zone!|Step in and scream!\"|Not for the faint of heart.",
+  "source_sha256": "fc7e591bdbb0208a3efe7e298dc70d8f8af73696d94e9449e09ffe4f1ba2223e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00860a": {
+  "en": "\"Beyond this door lies|the Thrill Zone!|Step in and scream!\"|Not for the faint of heart.",
+  "source_sha256": "fc7e591bdbb0208a3efe7e298dc70d8f8af73696d94e9449e09ffe4f1ba2223e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:008673": {
+  "en": "What's that mean?",
+  "source_sha256": "1ef5750c618cee4fbca64d272de3e1ce459cc64226097d1673d679519e5bf20e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:008684": {
+  "en": "Somehow...|I have a bad feeling about this.",
+  "source_sha256": "8dd15921bf7dd124c713902f12dafa09dff041eb9cd13dba1c53173f14c358f7",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0086a5": {
+  "en": "Some kind of code...? Nah.",
+  "source_sha256": "fe5ef5419356c8f17560d4edfdb1ff8818b4865e51436bba5da8a88badde8917",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0086db": {
+  "en": "Mmm...",
+  "source_sha256": "1d6a05a3e95a7ea85b8ed74dfad267d3ff183844936017faf942cfbbab2d608a",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0086ec": {
+  "en": "Hey, you!|What were you thinking?!|Get out here right now!|My strongest spell will roast...",
+  "source_sha256": "083929db3ac422fd003de5d90a8f689d61e5fb71f9bae1a7966802209fa943e4",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00874f": {
+  "en": "What was that...?",
+  "source_sha256": "bff22218e4da4f812f88f6d8fd92f8cdab13d280686fabd46233b052e635ae39",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00876c": {
+  "en": "Owww...",
+  "source_sha256": "0684e75ad4a6faa1957fa11b42be55b9e19046695b7b96e6116d34b4b2901ecc",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00877b": {
+  "en": "What?!|You want me to go through that again?",
+  "source_sha256": "825de71cff8cde2b1f6ac7a0867ee76e218756a59696e0bc919474cb316249a6",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:0090fc": {
+  "en": "There was also hara-kiri|and the Banzai Attack.",
+  "source_sha256": "fc2d2942a5716c70f2e789d06a50e9c5558b7cb0c7922cc55a20f4d5b5a21055",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:009131": {
+  "en": "Banzai Attack...?",
+  "source_sha256": "c2cbc5636a6f67e03a0f80b5ddee7733b1d6dd34574c9672ca17e53eb2fefee5",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00914a": {
+  "en": "It's a samurai trick.",
+  "source_sha256": "1cb80a38c408753ecedcd7f4a271298fa4b76e984c0d55857bfa9c5320dfed7b",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:00918c": {
+  "en": "Yeah, it's a samurai trick.",
+  "source_sha256": "f816203f588891989f02640509f5e6ab4f9fcbe17bc6de6c515eda96bcd753b5",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:009344": {
+  "en": "Harmia!",
+  "source_sha256": "6bbc65a8ed8ece25ca5643f42030f5789a66fba3bdc308cbe404cb626e40bc0e",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:009353": {
+  "en": "It's Harmia!",
+  "source_sha256": "9012fa4990b320a6a962f30be947e8e7749cb67c5f97679e1deea691e9e9fbaf",
+  "status": "alternate"
+ },
+ "AREA2A.OVR:009362": {
+  "en": "Harmia!",
+  "source_sha256": "6bbc65a8ed8ece25ca5643f42030f5789a66fba3bdc308cbe404cb626e40bc0e",
+  "status": "alternate"
+ },
+ "AREA3A.OVR:009fd2": {
+  "en": "Got a raw {i058}!",
+  "source_sha256": "1e9f222cd3bbcdd4af1fc136c8f0725082a154d54aa7731baa8438cde70aff41",
+  "status": "alternate"
+ },
+ "AREA3A.OVR:00cfe4": {
+  "en": "What's something like this|doing in a mine?",
+  "source_sha256": "8dc2a075b6790c7219aa8b4508b5389cdf552bf28298accf455a25ebed6d4c83",
+  "status": "alternate"
+ },
+ "AREA3A.OVR:00d00d": {
+  "en": "Did they dig this thing|out of the ground?",
+  "source_sha256": "d0e0f17b0f9ad80e4ba79b620f2a1c363682b4fd132735a991a78799759b568f",
+  "status": "alternate"
+ },
+ "AREA3A.OVR:00d03a": {
+  "en": "It's well made, but...",
+  "source_sha256": "5ae68ac2694e941f12e6d64cb60c5c59703d835940916b0b28f7f92cf5b720e9",
+  "status": "alternate"
+ },
+ "AREA3A.OVR:00d055": {
+  "en": "It's too big.|There's no way|we can take it home.",
+  "source_sha256": "71692ec60969acd0b67a1740242bc0552f52e4ce3ad714b673b0f92fe6b45fa6",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:006516": {
+  "en": "Ice!",
+  "source_sha256": "34efc5ec0539d1218317f127e3c37196cb9f8190c3f996f81f04979055a27ca9",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:006523": {
+  "en": "Wall broke?",
+  "source_sha256": "7f1396d06a75730a2faf15d3de515e0173b8bdfdcff6a2d5d0fe2b1d0f30c87a",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:006534": {
+  "en": "Cold!",
+  "source_sha256": "1a9b5c925953dca3eda414d96663fc589133bb6baf636ba32c007eff60b910fb",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:006cf1": {
+  "en": "...?",
+  "source_sha256": "59b41281a3c4adf896ae0b9e16675b7366144f25c1d2dcd640d823f7d6c83cb3",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:006d90": {
+  "en": "Yes!",
+  "source_sha256": "1c4b01b5069205988bcb133df1cc4e96d957d5203773b9a450285c206292afc5",
+  "status": "alternate"
+ },
+ "AREA4A.OVR:00712c": {
+  "en": "Blue→→←↑↓↓←↑Red?",
+  "source_sha256": "582a443ca207c06a02f1db908dc2e8405f89148c4a2d80358698c67dab307f7c",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0063c7": {
+  "en": "This is where|the ripples appear, right?",
+  "source_sha256": "36404b745e6ff09a75b79348a32fcdae6ccc5a3c5dcbe430c47ced8e99078211",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0063ea": {
+  "en": "Ripples!",
+  "source_sha256": "72bc8d1c9bc7eebcd68f43d92dc3f7227bff053646bac5c35993e8e5c77ddd20",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0063f9": {
+  "en": "Brr...|So coooold...",
+  "source_sha256": "3dcdc9f0461432dddecc0ea42b5dd5094472647f1643363ed038bd31adcbfa41",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006414": {
+  "en": "Come to think of it,|the floor's like a mirror.",
+  "source_sha256": "05d1af1198b45110fb0f512482043515f28cec1604cbbecf9c3d556eb7dbca48",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00643f": {
+  "en": "Oh well.|Nobody's watching.",
+  "source_sha256": "0e1252a9268d0dc423e00e2366ac7f1b1457c5d50d88a0d5b1301fa35cadc713",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006468": {
+  "en": "How about a little of this?♪",
+  "source_sha256": "3c0f97e4f9d33aed909a646e1d03a96bd3b372e980aafb87ececfc7f5a03d5d4",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006489": {
+  "en": "Wait, this is even sillier|with nobody watching.",
+  "source_sha256": "5d68a5564c16b278c1435c2e330c800a87d430b558bc352d5daf784242c5d593",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0064b6": {
+  "en": "Cold...",
+  "source_sha256": "6618d26f0dfc94adcdf7ff7a00a1839e9edf57e78108b351aabe34edf0133a47",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0064c3": {
+  "en": "Aaargh!|I'm freezing standing still!",
+  "source_sha256": "7d7e6a37a2ec374a0adface483680ce262571941144729f9375654446919ab68",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0064f0": {
+  "en": "Hurry up|and click somewhere!",
+  "source_sha256": "c7b51e9da0b9f26f0a418a5fcd7847eb56e7eb7ac5793c6143eed3e43d9ebd39",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006624": {
+  "en": "Looks like a magic seal.",
+  "source_sha256": "690b692b203e59ca5e062360d76626695faac423c36ffe688cf44e3e4c03f711",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006672": {
+  "en": "Huh?|A magic lock...?",
+  "source_sha256": "54b885474c345e16c0e4e300bcb44c6449a5a9e35bdf8c42d75b7307fca508bd",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00684a": {
+  "en": "Sonic soldier.",
+  "source_sha256": "3563d444bc39fd877a1088f278798910872bb0ee2bb538dc69d4be5dbf7ae61b",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00685b": {
+  "en": "Til...|Be careful...",
+  "source_sha256": "8a46121cdc20df355a3473c866853fb167287ce0690ecb423a641e9f92ed5c2c",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006878": {
+  "en": "...It's not moving?",
+  "source_sha256": "9cf5f6c137b09e52571cc86716b00ac037d097e04a6cec7fbb1d02df4b34e7a9",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00688b": {
+  "en": "It doesn't look like|an enemy took it out...",
+  "source_sha256": "57b080b530aec5254f000292e49ddccb613780f14c4f6ad6ae6802c6ef9656db",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0068b4": {
+  "en": "Hmm...|Did an impact shut it down?",
+  "source_sha256": "fb7844b62669b73660de7b8281c0176c32715bb41169ae44443da6fb30ff23eb",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0068e7": {
+  "en": "A hit?",
+  "source_sha256": "0abdb10496f85bc553a4a0fb49f7da57ce0995b7d6bdd8c884f1be42292946e5",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0068f0": {
+  "en": "Maybe these ruins|really were an airship.",
+  "source_sha256": "fb38e695b866ef63ab2c09a67ca2423387cc67e2f5322fc37318605d7c4a06a6",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006927": {
+  "en": "So the crash broke it|when it fell from the sky...",
+  "source_sha256": "1f979aa718787905bb33c71914d212a3b30fa80b958c9b0481ac2771cf71b96d",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00695a": {
+  "en": "Well, it's possible.",
+  "source_sha256": "39413d32a8b32c3443642638577d42a8f03d955ddea435b4dc3d89a99bbb4970",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:00697b": {
+  "en": "Either way,|it won't move.",
+  "source_sha256": "c56c4f2e9d903a9fa9d317d01766414cef2542c7b476a0fa47cc1f5d52697e1c",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0069a2": {
+  "en": "Let's go.",
+  "source_sha256": "e58569c8dc51671bbc73defdfb9aab3317667cfc7e32c1cbbcf5598de64fde69",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0069b1": {
+  "en": "This one's busted too.",
+  "source_sha256": "1114859e0acfaf84a879291bc4fd6dda0c96e003dc9c37ac78ba20db6e8f08a8",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:0069c6": {
+  "en": "A hard blow shut it down.",
+  "source_sha256": "d396c642ecbe2c2502a201ad70217749bcabd6135abc01fc1d7f5ad6f790a398",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006a2f": {
+  "en": "A warrior doll?",
+  "source_sha256": "54dae199bd6eaa40f14658ce99c49035d059be79fb8ceaf78ec9c5e616d84fd4",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006a48": {
+  "en": "A charm, maybe?|I sense a little magic.",
+  "source_sha256": "1b60eca5b6eedbca23d9b07a9fb260d0ddb1934cf39b230e0aad5e80e387ab7c",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006a79": {
+  "en": "What's this? A doll?",
+  "source_sha256": "19585367c6fc542eda651f473cbc911144586f7d1b50ff7c2c5df60021793606",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006add": {
+  "en": "Sonic unit",
+  "source_sha256": "f11c307034d3efd1fd5730be663b0e23f826b056f745593dca33b604c51a91fe",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006aea": {
+  "en": "...It's not moving?",
+  "source_sha256": "9cf5f6c137b09e52571cc86716b00ac037d097e04a6cec7fbb1d02df4b34e7a9",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006afd": {
+  "en": "But it doesn't look like an enemy got to it...",
+  "source_sha256": "fa052c857b3a1ab5d29b189db69e96d9190552c7f095f3eb9c813a3a99dd2e3b",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006b2a": {
+  "en": "I wonder what broke it.",
+  "source_sha256": "9e531c6acf4bcc331ae7edbe90a599af5527fc0f1b906617fe3de96743e2dd4c",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006b4d": {
+  "en": "A sonic soldier. It's still.",
+  "source_sha256": "fb3929581b90d6a52f2d0ffebfec576484423ecdae4c8bf7a65a61d02ef0da7d",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006b66": {
+  "en": "Did an enemy take it down?|But there's no sign of damage...",
+  "source_sha256": "438a43fbcef4e718ef5988559e786995e72f16ffaa27092bcfe53bb0f516a7d2",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006ba1": {
+  "en": "Could these ruins really|have been an airship?",
+  "source_sha256": "dce8231b70bc5fb74f06a850d08bde5bdbd867d6c67253a615c90e07743a8c6f",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006bde": {
+  "en": "The sonic soldier broke when it fell from the sky...",
+  "source_sha256": "24c9cab7ff21e0a93056310510cc17938e674844af1c220582511c26b84febc3",
+  "status": "alternate"
+ },
+ "AREA4B.OVR:006c07": {
+  "en": "But is that really possible?",
+  "source_sha256": "c8ff46d1f283ac262263a32c07e7a2a3a4df7af121545f21ae889a076a6cb9fe",
+  "status": "alternate"
+ },
+ "AREA6.OVR:00a402": {
+  "en": "Heh. Some welcome!",
+  "source_sha256": "fc183315cf4f51d479f88ec677da7993b12f45c81d76bda0c6b30fba712c2d9c",
+  "status": "alternate"
+ },
+ "AREA6.OVR:00d786": {
+  "en": "Take your time.|We stock the finest weapons!",
+  "source_sha256": "01f253d62d1c9855d1c3c7483d5982085479eab20952898281728234fc1d485e",
+  "status": "alternate"
+ },
+ "AREA6.OVR:011732": {
+  "en": "There's nothing left.",
+  "source_sha256": "91e43a28b2eb2a44329bcf26351083bb22ac78be3dd1e22a33345164f621adf2",
+  "status": "alternate"
+ },
+ "AREA6.OVR:0117c6": {
+  "en": "Looks like that's all.",
+  "source_sha256": "f456aedb08ce9c4efd3e88aef2d44ec33b019bbe81eb679f83d85fe876c7582d",
+  "status": "alternate"
+ },
+ "AREA6.OVR:013b55": {
+  "en": "Welcome!♪",
+  "source_sha256": "5c98488339f527e328a4f7bc84a6d41271758b3b8819f94c305df46772d896e1",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01434f": {
+  "en": "You didn't even laugh|at my brilliant joke...",
+  "source_sha256": "80c2978a73884351c1ba01193f62085f5adf6a20f8666844eb27b5d1f0005106",
+  "status": "alternate"
+ },
+ "AREA6.OVR:014380": {
+  "en": "You're quite something.",
+  "source_sha256": "54b28dd25051dd95899e20ca39c8b190581353b4a349c31956393d06140e39d5",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01484a": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "status": "alternate"
+ },
+ "AREA6.OVR:014e28": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "status": "alternate"
+ },
+ "AREA6.OVR:018982": {
+  "en": "Welcome!",
+  "source_sha256": "7c4dddffa90ae89af3820e2cb3becdc85267290024d455d71597ea59a5282de4",
+  "status": "alternate"
+ },
+ "AREA6.OVR:019912": {
+  "en": "Want a shortcut?|Use {b005} or {b008}|to switch instantly!",
+  "source_sha256": "f640b347c0d0a80d911f2e09ecac7b649c648df0bdc0f41d23305c0959259226",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01c369": {
+  "en": "Aw... Gone.",
+  "source_sha256": "a38b47eccd3ae1117f4ec7eb21ea37c1aab5de68e02df792fba3b4684e086505",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01d815": {
+  "en": "Nothing else.",
+  "source_sha256": "66f955fe285d31f7f8aedcf415d3b77727fd2ceacaa06a74ca8a9a9af2c7e477",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01d828": {
+  "en": "That seems to be all.",
+  "source_sha256": "145ce0376c8488d0dbb8a57ac2390e05857077e5a3f14cffe19e42c0c4fd9cf5",
+  "status": "alternate"
+ },
+ "AREA6.OVR:01d841": {
+  "en": "That's it.",
+  "source_sha256": "b6d02bd786ae77da0b928f9f1bc73e505b947de80a14e0b2a7fd7895e0d3635f",
+  "status": "alternate"
+ },
+ "AREA6.OVR:027623": {
+  "en": "Nothing else.",
+  "source_sha256": "9d1df9ab520dc416feb5402246211f1cf66fb166b5452749e9399d169cdf304c",
+  "status": "alternate"
+ },
+ "AREA6.OVR:028fd4": {
+  "en": "Go give it your best shot!",
+  "source_sha256": "a1d25f1a6afdb33be856222d56583342d688a1184b29e92cc92f9eb527eb14df",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00379e": {
+  "en": "That dungeon over there|has got to be a great one!",
+  "source_sha256": "e16cfd105b60eb520fdb36bd9c7253c56408f977c02cf749d61a55faa46e8633",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0037cd": {
+  "en": "...I think you're pointing at the town.",
+  "source_sha256": "030fd67fbb6be697198ea24812eb6f430371d7773895ad333743a62f81e1cb0a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0037f0": {
+  "en": "The dungeon's...|over that way.",
+  "source_sha256": "947fa5af93f0fc08166b997a40556b511e84782fe3a3dc501bed2f0cbdd7edb6",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00380f": {
+  "en": "Shall I change course, then?",
+  "source_sha256": "26e26f55ad270c1635c3664e34b18b189a18cd4196ba77f3ee00cde63d916f7f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003828": {
+  "en": "Oh, wait!",
+  "source_sha256": "5b9075d6087fdae7d159cdd3c9271ebb5cf7354ca9c502ab5923422373306f95",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003835": {
+  "en": "Let's stop in town first.",
+  "source_sha256": "2347e2374d82d2ca5b2a5573e175e6c26da5b2947eabfc7e1131188ac838f98e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003858": {
+  "en": "I'd like to sell the treasure|from that last dungeon.",
+  "source_sha256": "3a9d8858c3724ad73c375cf85a417a9b0bdda3155e31a46dd084d61df2ac6dc4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003885": {
+  "en": "Who'd buy it?",
+  "source_sha256": "e9ca13617f88c55a07865fab1ecb3aa4dd912b916cd76c5df0797882da7f4664",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003892": {
+  "en": "Fried tofu and whatnot...|It's all junk.",
+  "source_sha256": "325a1401fe55acf204301fefe9ae4179cd70d8ac1e36a33764fa433a0da60586",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0038bd": {
+  "en": "Treasure?",
+  "source_sha256": "0cfe3af26b278f9ee4263b4b7fa87a1c0baeeb4adc5649014a18b286e9a3e5d9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0038ca": {
+  "en": "I don't remember finding|anything worth much.",
+  "source_sha256": "b601febeffbd57f5282e169fed0f55daaf8b0e64dfe0fae064b481c920ead0b5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0038fd": {
+  "en": "That's the fun of it!|You see how much you can get.",
+  "source_sha256": "6befe3a1b34c75577b50d7c91992a91d80fb9706b9eb8a3449dfb5692cdffc9d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003926": {
+  "en": "Come on, let's go!",
+  "source_sha256": "d05c500ca0f09b5e7cccbb08fc4192eba87ba5a1bafcc09e8a83e7d1d14e69f3",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003939": {
+  "en": "Aye!",
+  "source_sha256": "2a139c2097d4a833055614538c72252681902b01c1ba52265d1ab715b01edd0f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003942": {
+  "en": "But it's a great dungeon...",
+  "source_sha256": "161d740086b0344e234128cd7480d2868d405ae0fc3e5dd7702af3bd9fba055b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00395d": {
+  "en": "Well... What's the plan?",
+  "source_sha256": "8f8d1c2ad68c4ab61db4d12f4ed9d86af139a83a85b51eb85431da75d87e87b5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003976": {
+  "en": "Let's see.|We asked around,|but we didn't hear about|many good places.",
+  "source_sha256": "b745064f83c40380b6c587424e0a86792baa4f6fa4f6fc47db52c06f8f0a3d52",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0039b9": {
+  "en": "The only one would be...",
+  "source_sha256": "560aca087792328a08f1d021f26a507b7662c5190786d66f9dbdf91410bb0e0e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0039cc": {
+  "en": "Isle Temple?",
+  "source_sha256": "4045c913a227b83f80e7dda3266084d768c5789971f875d925e9d76e649f79f8",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0039df": {
+  "en": "A temple...",
+  "source_sha256": "9182967b0ee3de9ba033264966f80e4839a2567c936afbf786bfe537043830a0",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0039ee": {
+  "en": "We've never seen ruins like that.",
+  "source_sha256": "fa5ccfa9957b27a206835d4b85eb26491439c6e5cb976a46b99244ac6a6289b9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003a0d": {
+  "en": "Come to think of it, no.",
+  "source_sha256": "bfce938e1c19e301de6e6801b9785e5b17a3fb542dc3bb601efe0793280a36bf",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003a22": {
+  "en": "Do you think we'll anger the gods|if we mess the place up?",
+  "source_sha256": "8dd8b02ddecbc172e7675951c22feb52c839bc78b3677ac9050d2521c3256c53",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003a4f": {
+  "en": "I wonder.",
+  "source_sha256": "ea453b568a76bcede4bf34541ccc0863e506d6b7201128598aaad6d6b6982876",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003a5c": {
+  "en": "My teacher always said,|\"Honor the gods.\"|But also, \"Believe only what|you see with your own eyes.\"",
+  "source_sha256": "b9725bd23bd45136fcc480374067c7c6f5d3d060d5b66db3928dbcc1da107a2a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003ac1": {
+  "en": "Heh... And I bet you've never|laid eyes on a god.",
+  "source_sha256": "79d52462d5f6ad17b916c31b492708b12438cb6a6ecbd476e3de27c8562ca739",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003af2": {
+  "en": "Um...|Shall we set off for the|Floating Isle Temple now?",
+  "source_sha256": "3bda031d6aeed7d3e06b94b3ba08071587195f8e0b6f08c5f57166eec195651d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003b31": {
+  "en": "Yeah.|They say it's halfway up a cliff.|Watch out for high winds.",
+  "source_sha256": "109111b61d2abb967bec2b2e5bff6d6c8cbced709b17254513155b5e232b8a05",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003b6c": {
+  "en": "...Huh?|This direction...|Could it be...?",
+  "source_sha256": "0d316dd6813f3cd29de385b5c3db27f62387db59023e412536ad86c9121c0edb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003b99": {
+  "en": "Take her with us?!|Are you serious, Til?",
+  "source_sha256": "dd0661f768c62541da02a0e53ca139634a7e8a88f0abb38ce57c565502f972e5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003bc6": {
+  "en": "Not forever.|Just until we find somebody|who knows her...",
+  "source_sha256": "20c529f095d724d34b26e0c8782201e66c65a7eb747e98478fdb32f94eb3867c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003c15": {
+  "en": "Well, as far as town, maybe...",
+  "source_sha256": "c5e61f731889711ed7191ba856daae86fb0952592fd0dff4dc2ef90a54442aed",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003c32": {
+  "en": "Hello there!",
+  "source_sha256": "94d864dc853aceca3424ab7fe121db445a1daac3d7055510e0a7462c0e231341",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003c41": {
+  "en": "...Who are you?",
+  "source_sha256": "4660d40713e28d6da12a583350dbf0b21649852922cfa9a253ca367292543133",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003c54": {
+  "en": "Um, well...|My name's Freemel.|Nice to meet you, Sheel.",
+  "source_sha256": "6591575736c1b3330a40cd741a22c1cc675cb9976e9e09bdd1271dd7e472a2da",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003c97": {
+  "en": "You're floating...",
+  "source_sha256": "f74487e934a80a117c68f714bc0d300e3646a6ffa04b01059de11c3dac071654",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003ca6": {
+  "en": "Whoa, hey!|N-not there...!",
+  "source_sha256": "1ac49b8d45b5b7ca8481a671387ba2efdb7da89fe0e26fac945cae149165dd39",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003cd1": {
+  "en": "Well...|They seem to be getting along.|Why not?",
+  "source_sha256": "0ccb6267ddc136825bbec3260ae87c49a12689f2704f46eb2e98506fdfdedee1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003d0c": {
+  "en": "Well, sure... I wouldn't feel|right leaving her here either.|But still...",
+  "source_sha256": "cfcfa37b272bd51aef68092be674ce0062b48acf22f9247a3aed06cb55e851e5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003d57": {
+  "en": "Why are you floating?",
+  "source_sha256": "d92a5d81b81a50879c576be0824d1d05026ee9414ee9cbe62d02f5dcadce3ee9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003d6c": {
+  "en": "D-don't touch me there...!",
+  "source_sha256": "cc17f77101cdbbd737f0d62adba401f5a1dc352400dba89505c147a4348de6b7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003d89": {
+  "en": "Welcome back!",
+  "source_sha256": "d5b362afd167a1a67f2fd1f947ff4cbe6bdde373e3336511fe1bd212e4a85584",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003d9c": {
+  "en": "Thank goodness you're both safe!|I was just going to leave Sheel here|and go back to look for you.",
+  "source_sha256": "e6862b4c5bb0519a304697e725c7d3f8edd2ff537fe4164cb94ff14acaf20079",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003df3": {
+  "en": "I heard this awful noise.|I was worried about you!",
+  "source_sha256": "66f8b0e41c2b0c45e9e2ef0400e18ed5608fb417da8838bcaa8d8780dbd60d09",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e1a": {
+  "en": "Yeah...|It was even worse inside.",
+  "source_sha256": "e20449b24f7d7bc7107610056bde73343763ce0237d1a6cf57424476effc711d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e3d": {
+  "en": "Trouble in there?",
+  "source_sha256": "664d613be06d720d9e324d49b3266b322f5b386d666b680c97e537155e18c846",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e54": {
+  "en": "Nothing...|Nothing at all.",
+  "source_sha256": "a4f67a387b93d43040d3c7dd94fda531308334eff5454db10ab1bffac6d0cf2e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e6f": {
+  "en": "...Sheel?",
+  "source_sha256": "1c79d00d596017cb051e6829e6aa44cf2da8beda64288e365466630acf041d5d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e84": {
+  "en": "What?",
+  "source_sha256": "ba3528a3ea15de3ef4fd22c2c10d4301106000dd519f1d1aa450759db3fdbb1d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e8b": {
+  "en": "Hey...",
+  "source_sha256": "918215096923d756a4a30643ae472386c61e6a93e89271316b1d17f4c7bcad47",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003e96": {
+  "en": "What are you...",
+  "source_sha256": "2c3cf3bb394cbe161177dab38df47cc94511d52e7ea719db68252e4ae5b24fdb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003ea7": {
+  "en": "What is it?",
+  "source_sha256": "33ff66eeb2c85e4a97fcb456e14a708456cfe8d93338f56a96d4ec272d918b39",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003eb2": {
+  "en": "No...",
+  "source_sha256": "4f87628364a66cdd860756a3ed13f8e2559e2019c586f0d7072dcb9aea46d67f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003ebf": {
+  "en": "It's nothing.|Sorry.",
+  "source_sha256": "7e2cc145828bd8a1a054b9ff7f568fcaeda19f5a10cb68b70fb0295705c1b32f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003eda": {
+  "en": "...Well, let's head back.",
+  "source_sha256": "509a367bc16a3349677bf1eb64b0a370e82cbe632cfe0f5e7f74b3932eda5d6c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003eef": {
+  "en": "Freemel!",
+  "source_sha256": "1f7e97e75a96c150dea718baf4c3a50e56d90ac8fa4c6219bd4d45459451f2eb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003efe": {
+  "en": "All right, then.|I'll take us to town.",
+  "source_sha256": "0bf7019bccb4c53dc9c17bbb68e3f8613f44705c81f3a7f5139c87cef739272e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f24": {
+  "en": "OK!",
+  "source_sha256": "86f546d9c04699aea4c2bbbde00eb8cc58422a5b77ca5a49ffc1eb70e6e78850",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f2d": {
+  "en": "Shall we head into town for a bit?",
+  "source_sha256": "0914a9eab1589c59138f242d7d9447b6ea59d7fdc1d8fc5f348fb271f4c196a5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f48": {
+  "en": "Yeah...",
+  "source_sha256": "0b28802cb892fe12036ffc322ec9b60cba4e0356b4937d6bd2cec683a80dcf5a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f53": {
+  "en": "Sure, let's go.",
+  "source_sha256": "d6de84ec24b0f4fb8c794bd2b1f8362ad42cad1c86b34e1f2d17b880db6d1b7c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f68": {
+  "en": "Have fun♪",
+  "source_sha256": "2eea1af1bd490f281ce2db5ec158b5c29a3515e714013cc91aa3a2cacdcef8b9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003f7f": {
+  "en": "What's wrong, Sheel?|We're leaving.",
+  "source_sha256": "21c9890022cebf965613ff5968894f0776b48394633b5d127a97d4a702ec9c4b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003fa0": {
+  "en": "Are you feeling sick?",
+  "source_sha256": "8a643dc1e8ae68a799539aa316e90f0935718a7f2d248699737eabfc94c131b2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003fb5": {
+  "en": "No... But...",
+  "source_sha256": "6200c48fbf61e00003319e8d823695be079d8c8f772c03ae12e5a2168fe89aee",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003fcc": {
+  "en": "Can I stay here today...?",
+  "source_sha256": "7a0cd1b821ccdea7c29bf4bd51eeacbe8a94f02bf79f05773eb6f736eb593143",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:003feb": {
+  "en": "Of course you can...|Are you sure you're okay?",
+  "source_sha256": "c52ca301e6df1af11eb64a905d38125277721622a30e40507e7ac495f5870a1c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004012": {
+  "en": "All right.",
+  "source_sha256": "83491cac4fb8188d2de06a9b536b0760431c43ac598321bad1ad68c3f0b364dd",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00401d": {
+  "en": "You'll hold down the fort, then.",
+  "source_sha256": "42776da2440126a6ab232328f5c2ee0faec3ba8916308adf3ad53f89aca0ec25",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00403c": {
+  "en": "See you.",
+  "source_sha256": "df1bdb36a052a7b7efc3caa7aa24a8cbabcd33ad5015eb0d2d25677474d448d3",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004047": {
+  "en": "We'll be back soon.|Freemel, take good care of her.",
+  "source_sha256": "7a786873c035b6ff48a1bc0b7349365a7f945eee7f12160ef52cdbb88f3ecc48",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00407e": {
+  "en": "...Okay!",
+  "source_sha256": "032e4032a0afe27cee489c2dbd5c7725adeeeac7ef5b0004131fc59ab9f7d317",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00408b": {
+  "en": "See you later...",
+  "source_sha256": "ed87766b374ad91bc6502f04aaa3c66d3e26d267f4f12672767c6c736006cf1f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0040a2": {
+  "en": "Who's calling?",
+  "source_sha256": "decdb4e59ab5cf5c39bc2c07f2433890e990b9653d9e202905ff7a06f1742b28",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0040b3": {
+  "en": "Sorry! Did we keep you waiting?",
+  "source_sha256": "28639ab93e9034c041653fbcf4920233d16b4b5072861daab5e7f081f8bdc7d7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0040d6": {
+  "en": "Sheesh.",
+  "source_sha256": "2126f48583f1295c2c3d584004e6cf9993a3c4de88b62413d4e76f23d5ff6ecf",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0040e1": {
+  "en": "It's all Aria's fault.|She took forever.",
+  "source_sha256": "e48393ba014b9cecd7be83afcc3849e62f8a5acdd4c0ccc4a9f5e762bdcbc646",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00410c": {
+  "en": "I could say|the very same thing about you.",
+  "source_sha256": "c9a9fcd568c14153a3860ea073a6c0cad1cbbed033e07bdf410967bc3137bd9e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004135": {
+  "en": "Sheel?",
+  "source_sha256": "f5808aab00ae214eb3d43b9d557cde7b12963d99ddce45e11d52115b6b2de669",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004142": {
+  "en": "Hey, come on.|Have you gone quiet on us again?",
+  "source_sha256": "0a48c35fe2b1ec17d96e698d859c17469e404ee7dee34e86d4e7b09a218ddff9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00416b": {
+  "en": "Sheel... What's wrong?",
+  "source_sha256": "81487b56c765dca12c05af734ee98d4484ad5d568bfb939e5d352f4cc75d0336",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004188": {
+  "en": "Someone's... calling me.",
+  "source_sha256": "a5628a1548a1cbee1490f7a91e481ba32a33bff47080c0bbe5993a2208edf9a8",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00419d": {
+  "en": "I have to go.",
+  "source_sha256": "9f336102b6e249d86db96039d8a9144da1951915272ac8443f1d609836f78c4f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0041aa": {
+  "en": "Take me there, Til.",
+  "source_sha256": "8ac02f6c1ed34ac9a7efd2623d3a312d595f56447517be33985521be13029dd5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0041c1": {
+  "en": "There.|The tower.",
+  "source_sha256": "d45bece86cf25b39cb8e9aba4ae1bdd522e8f0abd2da056725b679412121cfd0",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0041d4": {
+  "en": "Tower?|The Tower of Chaos?",
+  "source_sha256": "ba182c63fdcc6be92e7062733ad6b13685f933af36aa464cb1a4d2765c1d6152",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0041f1": {
+  "en": "What are you talking about, Sheel?",
+  "source_sha256": "f2f7b2194fc20aa7203e82b20212a1a657c7e8ecad5545e7d68d65dacf02fdbf",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00420c": {
+  "en": "You always feel sick|when you go there.",
+  "source_sha256": "875f0acc62f9e1b324007ea652a0dc19c90524ee70cbedc7e88f724c8bb8b9a9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00423f": {
+  "en": "Yeah.|You'll just end up unable to move again.",
+  "source_sha256": "05422681235cfe9447676f5de082d51852338bc88db02569a46ea380dd2cc8aa",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004266": {
+  "en": "But I have to go!",
+  "source_sha256": "fea12acb28b224fff7d0ab9781f1799e2520eb3affefb06be555ab6eccf35202",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004283": {
+  "en": "Please...",
+  "source_sha256": "e5c7a1ea55e683b495ec66594f7e7656a1a86680e4a0e9e56c06dee43debcb1d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004292": {
+  "en": "Sheel...",
+  "source_sha256": "1b52353595323d9a13a026cec52ee55b09b7d6a7f262f9358b990f3030eb9f3b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0042a1": {
+  "en": "I can feel it...",
+  "source_sha256": "d5805f97371b1f900d76dbfedc782b540e5a94cde9970e2ff83bdb825c581fc4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0042b0": {
+  "en": "This presence...|Is that my big sister, Fraheart?!",
+  "source_sha256": "b7bcd1f2711ba9f0c75383ece7f8647526ec65a124b0c8bd15cd1615c3298f2e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0042d9": {
+  "en": "That's the one!",
+  "source_sha256": "871e2b6f995673346d5431e7f83d1863be4b10492888d509a76d33f78a430ee6",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0042e6": {
+  "en": "Can you tell|where she's headed?",
+  "source_sha256": "4ebe01cd4173a8408cac5cfab713d46e336ea8dfaf951137ac092ba301ba7c63",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00430f": {
+  "en": "Of course I can.",
+  "source_sha256": "86feedf0ca2de8521a987a0f22ca26ff9f5d60d85bd0412229b21fb36d77c8f1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00431e": {
+  "en": "My sister Fraheart|is in the Sea of Chaos now...",
+  "source_sha256": "31d6ef6ba8ba50e1e7dad7776beb0e4d9e12ea2370fb9ef0c6b97e7caee75341",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00434f": {
+  "en": "Chaos Sea?",
+  "source_sha256": "e8745a4fa38ad7869978a135d8a57ed5068ca11918b5d735361c5dedb4b69170",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00435c": {
+  "en": "Yes.",
+  "source_sha256": "7017897ce9b520fe6fbec52fbf8b4c692ae6871232252e47b889f376848d823c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004363": {
+  "en": "Long, long ago...|a great battle was fought there.",
+  "source_sha256": "1cf073bbc2d970771b24e7068ca84bd35bb97ca672c02ce6b19b62aff5268293",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004396": {
+  "en": "An ancient fort...|One where we sealed our foes, the gods of Chaos...",
+  "source_sha256": "499b4fee3e449bfddf200a9c82fe38bb9cdaccc9c5d85a0cff3e34e15f08fdfe",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0043d7": {
+  "en": "That's where|my sister is headed.",
+  "source_sha256": "c06e42b0bc7b9eb7389edd3c6446128eacec8c4005a347e9d92a260c2435adbc",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004408": {
+  "en": "And Sheel's somewhere like that...",
+  "source_sha256": "f4b18b2d8369e1357c4d54395cbbcd3365a455fce71f0ae2363db4cc39f969af",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004423": {
+  "en": "Can you fly us that far?",
+  "source_sha256": "1a58d7b92a3289ab9561e5dc2e5d7dfe6874b335fbff7f75120cd5be4bb56ceb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00443a": {
+  "en": "I, too, am a weapon|forged in the great war|of old...",
+  "source_sha256": "9b6fb5d63a1146e4306048f77ba477783eeb20a84dd87fbdecf027dee259cca2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00446d": {
+  "en": "Of course|I shall take you there.",
+  "source_sha256": "6f4755354d0d2229a3e88d33b9973a35049bad82b701c21e95ba6c1051fe17a4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00448c": {
+  "en": "Heh...",
+  "source_sha256": "6ac56982132825801706e73c0f7a158b23d35d22e7dd3aab2b2b9be9dd9f9b2b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004497": {
+  "en": "Then let's go!|To that fortress!",
+  "source_sha256": "b2166cdf0ea340ce71bb1195964e1f5ac16828807412ecaac60baca4aacfc150",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0044c2": {
+  "en": "Heh heh heh...",
+  "source_sha256": "03822f3ca4a4d03ef4b290c6d6fd3d024ea732904331b65f9ba6c2e18b04e568",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0044d3": {
+  "en": "Of all the places to hide...|That one brings back memories.",
+  "source_sha256": "4ba5e936e2a1ad4cc1d582614f61c8632878f6f12c1b84a823d81cc49cf69710",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004502": {
+  "en": "Right, Fraheart?",
+  "source_sha256": "6b1986329c9aba5e89c30125e87ffc1269d2dcb8ce27bece2ba7c6da1fe05dce",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004515": {
+  "en": "It's been a thousand cycles|already, hasn't it...?",
+  "source_sha256": "f563b3306a82862257b92f6ba643e90051e3c420585ee8eac5126dce36266bad",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004542": {
+  "en": "Since the war...",
+  "source_sha256": "9acd73cf6f54cd994f20eea06661a1d7c225127a4d195daf39e6f2359325fe2c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004553": {
+  "en": "That fortress used to be impregnable.|We sealed away the gods of Chaos there.",
+  "source_sha256": "2f93f67ddeda3615106bad0d50f4684227b1b2b69afd8172d04cc22ab8f6828c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004594": {
+  "en": "And now those bastards|are using it as a hideout...",
+  "source_sha256": "5d944e740b660d3290a042c258c9c56ce42102bfcbda17d561f930132bbbd5bb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0045c5": {
+  "en": "What a joke.",
+  "source_sha256": "0f31aeb3a705cbb3ae7a7b82d6344cb9d591565d31616995d9f1695c67e5d914",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0045da": {
+  "en": "Lord.",
+  "source_sha256": "a2dc7f37bfeb1528181cbb34b05dad13b17f6786cd5ddc47447d0aeaa64cc5ce",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0045e3": {
+  "en": "Something is approaching.",
+  "source_sha256": "86a1a098edc1a2f92a4a4220ff559f0a5e91a92509ac446a211113da294aa099",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0045fc": {
+  "en": "Hm?",
+  "source_sha256": "c722cf2a9a292d5a0c73035a293d6e8cf70a6e626c1f57249279ad017b8d69b5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004605": {
+  "en": "This presence...",
+  "source_sha256": "78eb22e54e7438b5fc9d5cd7290d342eb3a7d68752a8ab91e64d4a39dd457241",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004616": {
+  "en": "Why, is that Freemel?",
+  "source_sha256": "532569d85fb0082eb5803625d80582b998a6ec607db768623fa4e2ee3882beea",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00462b": {
+  "en": "Freemel...|I've heard that name somewhere.",
+  "source_sha256": "38ea9aade7bab31da59b4dec784a3f3e742e6407035facd4f65da1032282e223",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004652": {
+  "en": "My records say she was the last ship|of Lord Norngest, an immortal|like yourself, my lord.",
+  "source_sha256": "e35e9307b261c3c1acbdff31ff92a33764c031236e1af49147a2c1eef33ecfa3",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0046a1": {
+  "en": "Norngest!|Ha! That smug bastard!",
+  "source_sha256": "4919c07666275f4a11937ab9f58b9e3def32a3cc1d0035a6bf320421e9d2f66b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0046cc": {
+  "en": "My records list her as an F-line warship like me.|Like you, she served in|the Immortal Legion.",
+  "source_sha256": "451d657841b8256b0045dbf6ef8a95a7355488d8ae89e572d6abd6c11e15ce50",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004725": {
+  "en": "Hah! We used to work together!",
+  "source_sha256": "261a30f9e63a8fd6f039bd89df35939542fb650ae9bdf07190067ea4456d5a6d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004742": {
+  "en": "Is she coming all this way to help us?|What a pain in the ass...",
+  "source_sha256": "71c648ddb93630d1c0a45e35ace97abca8fc522da0a930ddc6a4e19d73265cb9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004771": {
+  "en": "Shoot her down, Fraheart!",
+  "source_sha256": "f44c73d90b79a6e18a0a2be3398ea5693c0cba2e06fbead1bdfaf287d3e9d8ad",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004792": {
+  "en": "Oh?|But...",
+  "source_sha256": "2a92a12f27b5c8afdd4c527d52ec0fcb89ca8ef52c85c97ad2e4a6f74bb9ed26",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0047a9": {
+  "en": "I have a report here|that Lord Norngest recently|ended his own existence.",
+  "source_sha256": "1da0208047a094b1b97ef0c7f3d1f4341a89c5bd36209a9dd89094eae506b14c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0047e6": {
+  "en": "It seems the ship|has a new registered owner.",
+  "source_sha256": "474ed40593f75d9efcf6a7cbaf04a9a13c03612f226f838419d22225f03ea153",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00480d": {
+  "en": "So some other bastard|has taken over, eh?",
+  "source_sha256": "6423f4d33030677b7038fa725f494078683dc6ad36027ff1d21a3dba121080e1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00483c": {
+  "en": "Shall I shoot her down anyway?",
+  "source_sha256": "4518939b65bcc015795a59b4fe99c5d22bcf4205078d4961360a54b9d0887a7b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004853": {
+  "en": "...Nah.",
+  "source_sha256": "5f2861f8d91ce91d540fadfd3d6426124024b8c8536595b9a2dcc6c0c82a28be",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004860": {
+  "en": "That might make things|more fun later.",
+  "source_sha256": "57b892fb0a22747f658be5d436d499af88ec7dc6803c9900259e4668b827755f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00488b": {
+  "en": "Let's hope they crash the party.|Heh heh heh...",
+  "source_sha256": "83f144f98c6187bacf1bce61e788f34906ea50f4f048776a62a8eda54aed0bfd",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0048b0": {
+  "en": "Did you find Sheel?",
+  "source_sha256": "982daf062863add280606c183e444efde5c086059d63c9b16f6457f70c3fa8f7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0048cd": {
+  "en": "No...|Not yet...",
+  "source_sha256": "6de68dc151ede538bc6bb415aa2f8a294e018dc8a2aa7d99c5c58a2a5fb0b6a5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0048e4": {
+  "en": "For now,|could you take us back down?",
+  "source_sha256": "9a910a6563489be61aec127a4dbeb46e10d93e358891c8a04683f99e0b2ebfde",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004909": {
+  "en": "Yes...|But what about Sheel?",
+  "source_sha256": "28b0ac1d661ab4eaf6d828595b053d7685b9a4c55769ac6c1aa4b32186359bc4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00492a": {
+  "en": "We'll find her.|First we've got business on the ground.",
+  "source_sha256": "f232bb340588d63966076b05f215134559e56786ff1a082c1bc6e66bb1c9b9a8",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00495f": {
+  "en": "Let's go.",
+  "source_sha256": "b26d196fbb1ae391310f635103dc38f09623602f8283259c40ca54aa9f24fad5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00496c": {
+  "en": "Okay...",
+  "source_sha256": "737b1dfc314a0215442a37cbac91b16dac4ac4ac66dd5afe52b5e906e6dc6a6a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004977": {
+  "en": "Yes?|Shall I take you to Sheel?",
+  "source_sha256": "46b00a2833990a989838e570ff111a7239be4cb26997ecc96c05d1395079dc48",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00499a": {
+  "en": "Yeah, take us there.",
+  "source_sha256": "43bd523ed7bfb767fc48d20c6d3ab2f0364827abd45d432ade1c58d49e49f657",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0049ad": {
+  "en": "This time...",
+  "source_sha256": "e70cd7542a64af2874911c0ad22efc44c7b220aacd5263d19622b0d549cb27e1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0049bc": {
+  "en": "Sheel...",
+  "source_sha256": "1b52353595323d9a13a026cec52ee55b09b7d6a7f262f9358b990f3030eb9f3b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0049cb": {
+  "en": "Right...|We have to find Sheel.",
+  "source_sha256": "49fd1d3de153126af4ce1e450cfb01f2f0257ba3c1585b1b8328b236aa5885cb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0049f0": {
+  "en": "Welcome back♪|Any luck?",
+  "source_sha256": "596aa4d264acd31440f6dee6a3ebe9d7323dce95b094d932db5d6667db10f3f2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004a1f": {
+  "en": "Hmm...",
+  "source_sha256": "4d80d1388a722fcd5e6ea94cd5c9821a0c946fca3150f2eb71783d90b54e76f6",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004a2c": {
+  "en": "We haven't found|anything to brag about yet...",
+  "source_sha256": "b15eea5db665011e6beddc4dcdac3ca347f3c7d847c4e409797eaed5118b7ea5",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004a55": {
+  "en": "Welcome back♪|How was town?",
+  "source_sha256": "d97e87cdf1093d8dcd8709ecf066ba99ae1bbf60f704af7fde4ca7410521c200",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004a7c": {
+  "en": "It's tiny.",
+  "source_sha256": "e349a82adec9d104d7dd98def8a6698927035f426458967f2889330f274e48e2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004a8d": {
+  "en": "Still, I think we'll be|staying here for a while.",
+  "source_sha256": "c66fc85c5f1df204f1cf208f3b29e7e4eef8ebd46fcced8d6dd92f263e6ddc6d",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ac2": {
+  "en": "Welcome back, Master♪|How did it go? Shall we fly again?",
+  "source_sha256": "32b0d49e535e1eefef025194dfb1626354d0ebedb43035395dc6c32b7898ba6e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004afd": {
+  "en": "No...|We haven't picked a destination yet.",
+  "source_sha256": "11c93b80e02a8964a1032fdfd5ec009199d7cc4718c7942c7a03aa8c7d124bb7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004b28": {
+  "en": "Give us a little longer, Freemel.",
+  "source_sha256": "96ef838a794570295da7264c69c0a6d9de59b5e0a9540253c934605a035199e8",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004b4b": {
+  "en": "Okay♪",
+  "source_sha256": "e10474a901914afde891e33f575146a21cf687bec7cce3ab5ccfc541c8214e12",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004b56": {
+  "en": "Welcome back♪",
+  "source_sha256": "0b4fa502dde593ad609049b0b8cb1f42e6e8392416644ad5eb502bc8fdb69ed2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004b6f": {
+  "en": "Thanks, I'm back!",
+  "source_sha256": "53c0e9e1b7c67d50951e815fa35adabd41bf3d858f10283b8d561d8eeb3e7eac",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004b80": {
+  "en": "Welcome back♪|Did anything exciting happen?",
+  "source_sha256": "a41c93248e6ea37cb75116585e10563483b86915a8467abdcb3d5133876d176a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004bb5": {
+  "en": "Everyday life isn't usually|all that exciting.",
+  "source_sha256": "bc87c58f050ac7beea49351b210cd0b199b214a9241003ecca97aafa15af28d4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004bea": {
+  "en": "Welcome back, Master♪|Any luck?",
+  "source_sha256": "32ae07bb7db23750e41d336c42d8febc5a20a55047c639f5a20f4feeed8f0c46",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c23": {
+  "en": "Nah, I just came back for a breather.",
+  "source_sha256": "29b2cdb27951e9e8a1e97a7c25a62d295fe84c9ddfff6c93f78c778463ba309e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c44": {
+  "en": "Welcome back♪",
+  "source_sha256": "acb6a9b55f4bfd5b8f02956deac51b1da2783ca0b3550b5d605520d3408df9e7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c57": {
+  "en": "Thanks, I'm back!",
+  "source_sha256": "53c0e9e1b7c67d50951e815fa35adabd41bf3d858f10283b8d561d8eeb3e7eac",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c68": {
+  "en": "Welcome back too, Sheel.",
+  "source_sha256": "7b5926822e0c1d50057e3a45309b652a0fb900036df6c0c55ee33cee3a10d8e4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c7f": {
+  "en": "...Okay.",
+  "source_sha256": "d8c5c174466e887ed63c1c662f80ce5db3e9d19bf589e08c3ed4cd450a38cdbc",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004c8a": {
+  "en": "Welcome back♪|Did anything exciting happen?",
+  "source_sha256": "a41c93248e6ea37cb75116585e10563483b86915a8467abdcb3d5133876d176a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004cbf": {
+  "en": "Everyday life isn't usually|all that exciting.",
+  "source_sha256": "bc87c58f050ac7beea49351b210cd0b199b214a9241003ecca97aafa15af28d4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004cf4": {
+  "en": "...Really?",
+  "source_sha256": "83d4ed3218d223c71df46013671eee6b67035e8bb30e7e4bfc69f9c9ea4733ed",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004d01": {
+  "en": "Oh...",
+  "source_sha256": "422dd8eda475b5248e6e91c233389a8c8e14c8bf4c5523b6ffd3ae37af9067fb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004d0c": {
+  "en": "I suppose you might|find it exciting.",
+  "source_sha256": "f6d3d636b8616b06d01efacf160fec69a855dc8d19cd8ffce5287d2e7783e7f7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004d31": {
+  "en": "Even the most ordinary things|seem new to you.",
+  "source_sha256": "05fb7401383e6606fc2fd45f99a98acffeab4f77755aaaebe083702177a24e33",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004d5c": {
+  "en": "Welcome back, Master♪|Any luck?",
+  "source_sha256": "32ae07bb7db23750e41d336c42d8febc5a20a55047c639f5a20f4feeed8f0c46",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004d95": {
+  "en": "Nah, I just came back for a breather.",
+  "source_sha256": "29b2cdb27951e9e8a1e97a7c25a62d295fe84c9ddfff6c93f78c778463ba309e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004db6": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004dbf": {
+  "en": "You should get some rest too.",
+  "source_sha256": "65e8dae40011706f40c47dbac7c27d169719058b6b43cd47554e16f4fcd64188",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004dd4": {
+  "en": "Okay...",
+  "source_sha256": "94f8b31db7e9f73ab527a0d33926f635d0d096f493e66db750b0a2d9e831b66b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ddf": {
+  "en": "Well, Til, Rufrain...|Good night.",
+  "source_sha256": "de2a72910a84f622a06a2e60bf641f2879a18bf18fbe2499621cae31d4a109ed",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e08": {
+  "en": "Good night!",
+  "source_sha256": "33334962032ccfe6bb95a8db699cb72308d3786501c3af1976a6308d8406f58e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e19": {
+  "en": "Good night, Aria.",
+  "source_sha256": "cf9a427f0bbcc22393dd22352dc3c02c7a8e2fa81f25002be612cf0f027b72ba",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e34": {
+  "en": "Good night to you too.",
+  "source_sha256": "206ed04bd3f91be0aca7782dcee90cabf6bc79509cbb56a7bfa2617372a3e4ad",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e4b": {
+  "en": "See you, Aria.",
+  "source_sha256": "00793719e4d15bdc570ce96dd8841b375de89ad08693ded361d5df722a4b4496",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e5c": {
+  "en": "Do I sleep here...?",
+  "source_sha256": "f3b844de4cef05fe69c69cb88e6ebd13532221522e261be7812aef0d36d91fe7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e75": {
+  "en": "I'm not sleeping|with Til...?",
+  "source_sha256": "f9b96064da2b3a7f59ca6ccf5fb5598cc6ddbd324de11bd41a73011c92c78717",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004e9e": {
+  "en": "Of course not!",
+  "source_sha256": "a44f3dca2dbc0762130aed425c60855734e6d70728f17acbff7e91b1600f5781",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004eb5": {
+  "en": "Come on, let's go!",
+  "source_sha256": "345185f199aef3656811dd3502455c477dab4640ed97d51d0fadafa4dad38cb7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ec8": {
+  "en": "Good night, Sheel.",
+  "source_sha256": "532b9ea0bdb1c0fcbd948153c6572e0e10c50a3516d366e5d0182660e04b24dd",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004edd": {
+  "en": "Good night to you too, Sheel.",
+  "source_sha256": "3bcaff0812ffb036dfd61e1cdbc1034296f274a42f46cf72ee11549d7c213ba1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ef4": {
+  "en": "...",
+  "source_sha256": "92dace278f641e72f1074a413c0cd2c183ccc67580c873ba4ee3123857fd0a33",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004efb": {
+  "en": "N-not that way!|You're sharing a room with me!",
+  "source_sha256": "5c4e7750751307aad66742867c04d028e2d11c906c016bdffce32194c98364d1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f36": {
+  "en": "I am...?",
+  "source_sha256": "de269fd312eaea26cc645e7dc866c3f351f7d16a56be601d9632e26a29d3ecac",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f43": {
+  "en": "Yes, you are!",
+  "source_sha256": "e944335e1a3e524f8e2876e1879823dfb85ed1abe30f97fa410f2d8d14f43416",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f52": {
+  "en": "...Is this where we sleep?",
+  "source_sha256": "447549e6cf1c69516c5719884a11f2a45ed3a73da5db41296e23e62bcfd66d4b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f6d": {
+  "en": "I sleep here.|You're over there.",
+  "source_sha256": "a7c54105e3db7598349e5a09620fff0c616dd1d4ccee59afae6fa959cfa468b3",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f8a": {
+  "en": "I see...",
+  "source_sha256": "d8f8bc7adc5982deb007184aca466f027650545ac72562f724b4377c60d37de7",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004f95": {
+  "en": "Come on, Sheel.|Let's go to bed too.",
+  "source_sha256": "2562f9715ebab4e30af04fb0a2aa720b0adb179eaf572e8ed6581d1fb270d037",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004fb8": {
+  "en": "Morning!",
+  "source_sha256": "8c6ef238abae432e6b2d4b68bd21b074d151c08a8d07d452f5255ab97c9b7fc1",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004fc3": {
+  "en": "Good morning♪",
+  "source_sha256": "3c95ddd3dc7e88b1d587ea2c9893f24af6ce4ac4239e4e2ab90449058b7f1267",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004fdc": {
+  "en": "Good morning.",
+  "source_sha256": "74be118d34959e9341d7b9aedf8174eadd9583bc9fcd1fa3cef4c4132c11fdd9",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ff1": {
+  "en": "Hi!",
+  "source_sha256": "ff2ad15f4627c84fd8eb9a9292478af61a25a65901e51b04ed59194f3c3196db",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:004ffa": {
+  "en": "Hey...",
+  "source_sha256": "3655b42e735b4efa0c528e2d408f36c4270e4d3342d9fdaefc3bb6b1a890f680",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005005": {
+  "en": "What's wrong, Rufrain?|You look half dead.",
+  "source_sha256": "cd9e44702ad342083ee6d39ce89b2e821fb4029eeec0f822aca4bc602372545f",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00502a": {
+  "en": "Are you all...|sleepy?",
+  "source_sha256": "4f91cab53bc29fb091c43ebc407c7aea12ba9a5b1549778a0666470e38745891",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005043": {
+  "en": "Sleep poorly?",
+  "source_sha256": "99bc42d506cf0b22a6f3b077a4f1d566524898dbdb09edcf9b841aade6373810",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005056": {
+  "en": "I've got low blood pressure...",
+  "source_sha256": "1f78207ba2cc542a64f419b6535601ac72e14cdac70042c93d2254ea1b570691",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005071": {
+  "en": "Me...|In the morning...",
+  "source_sha256": "49f078890136b31bc2f49fe4d649bd25c474328c6b77c5594f5dd5eb42163c16",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00508c": {
+  "en": "We'd better get going.",
+  "source_sha256": "cd2c4b07063dbc30aa3cdf7595e521c462b2f280293c743ebd95be6539cdbe35",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0050a3": {
+  "en": "Yeah...|Time to hit the road...",
+  "source_sha256": "edee03752f40f7199846df10426f51b97e051e994b85ff7378e885d9d16cd675",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0050ca": {
+  "en": "Right.",
+  "source_sha256": "c5ca45dd89d4d43bf00f8f6a0166fc1f6d7544dc864db289a117d3ba4da0dfeb",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0050d3": {
+  "en": "Have a good trip♪",
+  "source_sha256": "32f30386a2937da11ce3ae45fa43ce73a3a13b408e50328bb238b3522e0dc990",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0050ea": {
+  "en": "...",
+  "source_sha256": "92dace278f641e72f1074a413c0cd2c183ccc67580c873ba4ee3123857fd0a33",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0050f1": {
+  "en": "C-come on, Sheel, you go too!",
+  "source_sha256": "0a733e8052ab70a0813c7f6c1ffa5709052fff0fe6ae454d59e28bb43ab1b727",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005110": {
+  "en": "I'm off...",
+  "source_sha256": "6a6559d3a2657660e79ade68d10948da249f61668d1d1f3131c973fe481e2355",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005123": {
+  "en": "Hey! Where do you think you're going?!",
+  "source_sha256": "52b22ba736098d83f359c9c3d1c34e381e96bcc39ca5282cb81daaa3d3b58105",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005144": {
+  "en": "No boys allowed!|That's the girls' bedroom!",
+  "source_sha256": "b81effac95a9eb15e8395a4d20b834d89d9bee526b793eec743f09a1494227be",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005171": {
+  "en": "Watch where you're going!",
+  "source_sha256": "150dea9d52ced52fddfb81e5c8e40561eba75ddd18e55f5ec673cd6a1cea640e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00518a": {
+  "en": "The... player?",
+  "source_sha256": "53b83017e073c3f6bd0c9ed6a52a24ea6a187f8b83f6b50a1acabf9b17f811e2",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00519d": {
+  "en": "What's that?",
+  "source_sha256": "9220ce788a4a74b4dd0cbf67f1a19403d2c8f601192bfd5f65859f188ae26f7b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0051ac": {
+  "en": "D-don't say creepy things|like that, Sheel.",
+  "source_sha256": "ce3cdff2d376d2a8c226f809bb8f6d872e7747cab93f56abe24937ff49352aac",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0051d3": {
+  "en": "Of course nobody's watching us!",
+  "source_sha256": "b4a49c76771a0833efb7a51cb85026e0c3922b00c356f4202cd1fea4da98c6bd",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0051f4": {
+  "en": "Oh, come on!|You know better than that.",
+  "source_sha256": "b8c20ec5cfd85f9f3974d4855d5f9a63b3570f61afffea9058505cc603d281e6",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00520f": {
+  "en": "The girls sleep here.|Til and Rufrain sleep over there.",
+  "source_sha256": "e23c754c2abdf6d3084d8cb8cac424b32a034ffa7a9cb71e4c6375061e37a62b",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00523a": {
+  "en": "Look, even Sheel's mad at you!",
+  "source_sha256": "3a9e969b11f4379006a932a4ba58478309eaad85a0370ebd5355be626eefc888",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00525b": {
+  "en": "This is|Til and Rufrain's bedroom.",
+  "source_sha256": "660d8546ff605c42a8e9f452d07f3d9fd17e5a49ae201308760d99e1bcddd4ec",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005284": {
+  "en": "S-sorry!|I didn't mean to...",
+  "source_sha256": "3c3e1914d9ff701b403895bcc679cde66447da3b6d17ff2cd70e728b3e5ee2d8",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0052a9": {
+  "en": "You think so?",
+  "source_sha256": "0644c829f7bdcb3001d05acfaafbd9ac34fe2979e022f8001cdb172572547c88",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0052b6": {
+  "en": "Yeah,|I know that, but...",
+  "source_sha256": "b865cc184017df94fd59a9c993ee1f8f18343edc599ce2535292b13fd3db4dae",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0052db": {
+  "en": "It's not my fault.",
+  "source_sha256": "47c4d4488a0022a62d7ebd4edf87ec1c50ae3c504bae428d5acbe1971a967bc4",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:0052ec": {
+  "en": "The player|keeps clicking there!",
+  "source_sha256": "19ab92f1726fa1b0b08a365d975c66c5bea8245d39b2540ffe480373e6787d0a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00531b": {
+  "en": "That's a secret.",
+  "source_sha256": "afebd4d07cfa671eef69e298cea0508355e160794392b1df198316436ddfc37a",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:00532e": {
+  "en": "Well,|I wouldn't be so sure.",
+  "source_sha256": "4cfe8da4d044bfad588ee0ff212ac8e66dd0af71e7a06faf5a58068f739d3d0c",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005345": {
+  "en": "A real man|clicks anyway, right?",
+  "source_sha256": "9e6b1b7d47049466b15a876cf017d5dc4afcdee74fee67c3e70e75461efcd00e",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005376": {
+  "en": "...Over there.",
+  "source_sha256": "4776a307d5ac12c7681966dafc2e89799af416fc80d32a7491c090e265668f19",
+  "status": "alternate"
+ },
+ "AREA7B.OVR:005383": {
+  "en": "Is someone watching us...?",
+  "source_sha256": "e88ac0c01b179117ea10de247ae7e1cf591fceeff853e18afd3723c272165e6c",
+  "status": "alternate"
+ }
+}

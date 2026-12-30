@@ -1,0 +1,1016 @@
+{
+ "AREA3A.OVR:007576": {
+  "en": "What do you lot want?",
+  "source_sha256": "75b25f0d67bf0f7cf3f2c39fd1d14d98d4583e5ad904a40299c9f6438bdc0186",
+  "speaker_id": "3.15",
+  "status": "draft"
+ },
+ "AREA3A.OVR:007585": {
+  "en": "Are you looking for work as miners?",
+  "source_sha256": "df36fd4d49adfb14c935aac4012fc71d99713bfc849a2b4eeb5479f93c017b5e",
+  "speaker_id": "3.15",
+  "status": "draft"
+ },
+ "AREA3A.OVR:0077c6": {
+  "en": "Hey!|Thanks, all of you!",
+  "source_sha256": "90e67e5c2c70d4790e1fba227b3d35dbb2a50a894d10499c641fcf0d410f8740",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:0077e9": {
+  "en": "Thanks to you,|it looks like every miner trapped|inside made it out alive!",
+  "source_sha256": "10781115a1ba3fe4705dd977b3b1a1fcfe81988b1ffaf5b4bb51264b2b3fcf55",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:007832": {
+  "en": "Well...|You have my thanks.",
+  "source_sha256": "3add7b0db0e62f343c3bc3113534cf6a74f414a74956d09095083f81920bb8cc",
+  "speaker_id": "3.15",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00784b": {
+  "en": "Don't mention it.|You already thanked us inside.",
+  "source_sha256": "869266ee4e60aa3934bd4bf10998851b30a585c1c373ece9f5d722a7ecd22036",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007878": {
+  "en": "Thanks for earlier.",
+  "source_sha256": "bc1fab4c3eb947e808d692dd1c2a9ccc4c02e1abfdc0d4e622ccde09fe79eefa",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00788f": {
+  "en": "But I did a head count,|and we're still short|a few miners.",
+  "source_sha256": "42b7d7fe5567351541ca112aae0976f0e7e58af9cffa7fac9c02f8abc3aa7e97",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:0078ce": {
+  "en": "They might still be in there...",
+  "source_sha256": "f9704216fccf0b82d49ff20e75a0b09a6ffb60f94d151ec570324943b216c19c",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:0078f1": {
+  "en": "I see...",
+  "source_sha256": "d8e11f75d649db5ce138021d61a934ab191f822f35f16fa796c4dc63fc68982d",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0078fe": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007907": {
+  "en": "Well, there's nothing we can do.",
+  "source_sha256": "1de9efb4f55ffce1b883423235dd72a76c5c5a5c6b594fee676abfe230efebbc",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007922": {
+  "en": "That's awfully blunt...",
+  "source_sha256": "2e14e688ec62fb0dcbfd9f9a527b1e31c2bc9ab52ed5f4a91c7330b0e19293f1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00793f": {
+  "en": "But I suppose|you're right.",
+  "source_sha256": "0b81356f1daf04a8a33b91591a65fe7b89610a7661ad5789477a58ef851ba69e",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00795a": {
+  "en": "Thanks, all of you!",
+  "source_sha256": "a6f6cade15ef4dfb2c822a960006fba705b62f1c7312cde5a730c1f486640180",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:007975": {
+  "en": "There might still be|someone in there.",
+  "source_sha256": "52b0909882880c901e707df464f6a845f7ca0fcd46614aface74d238e51b2c9f",
+  "speaker_id": "3.14",
+  "status": "draft"
+ },
+ "AREA3A.OVR:007eee": {
+  "en": "...Huh?",
+  "source_sha256": "c493c5c188a6966d293ad264db9c37467740b4da125294918ac159ef6321e901",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007efb": {
+  "en": "Hmm...",
+  "source_sha256": "ddad52e0c8589181517ddce289f7e718a272486634502118b67672660a934750",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f08": {
+  "en": "Why does it keep springing back?",
+  "source_sha256": "f9817af21480842fb8453488362935f39150e30fc02f6271956470717ae23fbc",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f1d": {
+  "en": "...What?!",
+  "source_sha256": "fe06070fc6b55fee734d483816881c9bae1729bbbef82a2b2391e7282a012a60",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f2a": {
+  "en": "Oh, what now?!",
+  "source_sha256": "734cae80ae741019d106940339afba449c09c794191fbb13a041cb2298a7171d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f3f": {
+  "en": "This thing's all wobbly.",
+  "source_sha256": "e5c2cfcf420b43fb916031fb18bb07081babf015eb625a097b123288eecdfd45",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f56": {
+  "en": "There's no resistance at all.",
+  "source_sha256": "07201c4cc61dbdbdb7869c05fa03ba0a598c3c69418792a0a8d60f90acadfa4c",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f67": {
+  "en": "?!",
+  "source_sha256": "1c806d509a5ed0069c61ecf49d5832353a451b92495dd64b953bddedb1caab6e",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f6e": {
+  "en": "What the...?",
+  "source_sha256": "f7bbdc0249da4a47389f338dc305ee96500a69c494d4a54b7440deb52acf6e80",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f7d": {
+  "en": "Oh, great.|This thing's useless.",
+  "source_sha256": "4215bf8acc06c9c5460a078a80fed01c587934b912bad4525f17643b3803ac95",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007f98": {
+  "en": "Somebody ought to fix it already!|...I guess it's a bit late now.",
+  "source_sha256": "3fb2bcf991b0158639fd2bd5a78e5365ef173e6ab25f41bcbe24d7e51edbe3d8",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007fc9": {
+  "en": "...",
+  "source_sha256": "8c42100ab33afa8d9f12dde41127389f439c6935df7bd1c5969b6ceefabe358a",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007fd2": {
+  "en": "Huh?",
+  "source_sha256": "1fdd15121f40630aadd15f29eab929dfe4f387ba6ec36e07cafc3022c856cbb8",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007fdb": {
+  "en": "Maybe it really is broken...",
+  "source_sha256": "c0c1549006040f419c1c05da0d14146adff068f1052c84391a3a372429854a41",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:007ffa": {
+  "en": "This button...|There's no resistance.",
+  "source_sha256": "d4ba0480d1cd074d4a6e91b104939c9dafcd6364b8822bbf21d78966776a5313",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00801d": {
+  "en": "It's no use.|Nothing's happening.",
+  "source_sha256": "9c1f12bf8d030ec85b629404b998045a6f47087348eb74a7daebcf6d0358231d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008040": {
+  "en": "This thing's broken.|...Probably.",
+  "source_sha256": "2af5876d028f90fd349e77a3388a734460f27413c543b4ce47e1455a1fd71878",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00805f": {
+  "en": "No response, huh...",
+  "source_sha256": "1efe7ee0a99c85db9f774e2453764fd5560c2eb538f0495e78c4843deae6b0c1",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008070": {
+  "en": "What's this...?",
+  "source_sha256": "430d650df32ebc2424a2c9371471ba808c9459a8dfdec423de037280290e0fb4",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00807f": {
+  "en": "It's broken, isn't it?",
+  "source_sha256": "6e676a59d0fe0255736c298fcec503a415f5b45973ea135c76aca1321979ef8b",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00808e": {
+  "en": "Oh...?",
+  "source_sha256": "65ad340fa46625527a31fe3fe50b4c1d8f9e222e33602b77276e8be408bbfbc8",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00809b": {
+  "en": "Hmm...|There's nothing I can do with it like this.",
+  "source_sha256": "7ee40f7ae53715f0a0d55fd51f411364ef6ed399423825e083d405918dfa62d1",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0080ca": {
+  "en": "There's no point|checking it again.",
+  "source_sha256": "da75736f02aaa540df808f41b68c23dc22dc50f043929df3515fa38f84851635",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0080eb": {
+  "en": "What's this...?",
+  "source_sha256": "279e345f51bf38a932e3c8849ffdc514f7280aad467852ae3a6f4246a1e70b1d",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0080fe": {
+  "en": "I don't know.|A box, maybe?",
+  "source_sha256": "3b4a34a3c2c91c5a89f5d09778f6b5426847a9cadd701c069975faade82be754",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00811b": {
+  "en": "A box...?",
+  "source_sha256": "4364f9a05a56303a6e2252b216863ed6b80c55af6eafd2cb2765e0460331e273",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008128": {
+  "en": "It's called an elevator.",
+  "source_sha256": "c1d3b1fcc64249f704e91cdc37f56aa39009dcd15ffc209be8e886a2fe3886ab",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008149": {
+  "en": "It's a weird contraption. You get in a box|and it takes you up and down.",
+  "source_sha256": "ccc4bbcaa2f28f503d4e45bd4f9e0b8b15715e9ab7d740084730b4c5d7d9cb61",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008184": {
+  "en": "By the looks of it,|this lever makes it move.",
+  "source_sha256": "4ffc81b6480f55601043da9cbe5120b75f5122fa5f8fc774d1f3888fbb84d57a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0081b3": {
+  "en": "Wow...",
+  "source_sha256": "57c5c747f7a622d7019fa118599596915aef7dbd664701c2eb480417bca4f020",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0081c0": {
+  "en": "You know a lot, Rufrain.",
+  "source_sha256": "b5361f4ff6728e86ac06e50ab4d0649c3104dae4903bf6da928634baedac6d72",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:0081df": {
+  "en": "Yeah, I saw one like it once|on some rich guy's|big airship...",
+  "source_sha256": "5b37fa660ad3b3370ba8395282ec438778fbb71afcd53ad5bee0539031b2194a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008226": {
+  "en": "Some rich guy's airship?|Why were you on board?",
+  "source_sha256": "597818c11f86af87a88d2f0442dbc3f9df1a9f137adbc1dfbd4c62259b5d9794",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:008257": {
+  "en": "Oh!|Don't tell me it was back when you were a sky pirate...",
+  "source_sha256": "0ac978bfa82bfecdb196a958f058871a23bea72dc44a167aa334290ebae4995d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00827c": {
+  "en": "Heh...|Ancient history.",
+  "source_sha256": "c698235929826c7a4cfe945cb4e67477da564bdb9ce3da9a9236338c1d97843c",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009e7e": {
+  "en": "Hey! The rescue party's here!",
+  "source_sha256": "4a508c20f946a762581ee3e104de90b7adc3b48cd88000b85780d3313bd21923",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009e95": {
+  "en": "Oh, we're saved!",
+  "source_sha256": "2e33a1a2d70b2f110970aeea9c3b57b12b5e0951f97fe9df450b76bd66278e69",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009ea8": {
+  "en": "...Who's that?",
+  "source_sha256": "db5db9d8d539822478453bd3170546aa451ecbde04b684d5ee4e2f252cd79e5f",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009eb5": {
+  "en": "You don't have to hide.",
+  "source_sha256": "c2475074a59a7f9f781b0eddaef683a9cd679aa7a3d9370e4cfe221b634f42bf",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009ed4": {
+  "en": "Are you okay?|Is anyone hurt?",
+  "source_sha256": "a8539d4802eb4faabce8fd983d1dff6fa28d1b722af8c001a14cf278bf43f415",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009eef": {
+  "en": "Yeah, we're fine.",
+  "source_sha256": "f87aed8a60b1b35dbd6ee0a616c887690be996e56a664a99b436353b1373354e",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009f00": {
+  "en": "We tried to get out|on our own,|but the door wouldn't open...",
+  "source_sha256": "0a0ae84b55813aa6f9cd4bb4cd6b99f649970372e71c1142abd2bc456a7aa4b9",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009f39": {
+  "en": "Those crates fell against it.",
+  "source_sha256": "23ce5e10c2ad6eb0a7f1f0279a98f4706ff5833d25a4cd4bf25135ac68747f78",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009f52": {
+  "en": "Anyway, you saved us.",
+  "source_sha256": "fbad04abd17c627492a070af03c95ab7f7d3848426cb3fd192233156a64ad70a",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009f69": {
+  "en": "Here, take this.|It's the least we can do.",
+  "source_sha256": "6880cbe1aa15c74e6db1bed720441d3689bc3235dc55fd8e2e7f9751c91a082d",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009f92": {
+  "en": "...What's this?",
+  "source_sha256": "f82c5edf8438ff881e608a9482b1660282c2b1a13b7e69a3fb0bb267ceec2549",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:009fa5": {
+  "en": "It's {i058}.",
+  "source_sha256": "40c20c5753f4106119511ce4b064f8f1e73e93a2feaeafcf1981cca27aef086e",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009fae": {
+  "en": "Try it.|It's good.",
+  "source_sha256": "ddf820f1eba5ab0fe4f440129938bad07898c6edb0a879fe4d5d59088f372f08",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009fc7": {
+  "en": "It's raw, though.",
+  "source_sha256": "06ccc1ce292b63a423dc82b94679f7df65e4c1e325b8223dcb3f1860b60511ae",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:009fe9": {
+  "en": "See you around.|Thanks again.",
+  "source_sha256": "62f6cb81bac408c452551a3a258e2fc76906015ddbed0eca956bf665a66bac76",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a006": {
+  "en": "I'll never forget this.",
+  "source_sha256": "203f8ef2f295e4e1bbec17247ac032252477404f05e6a5b15e2b7b8564fda1a6",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a01b": {
+  "en": "Someone's asleep over there.",
+  "source_sha256": "4f3d60a9f5f99c2c9746256d6ec2844892678bf9eb5941fcedf3971b4c63af17",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a02e": {
+  "en": "...Who's that?",
+  "source_sha256": "db5db9d8d539822478453bd3170546aa451ecbde04b684d5ee4e2f252cd79e5f",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a03b": {
+  "en": "I wonder...",
+  "source_sha256": "16b401a3a16db695afa27eca9d299a19daf287c75bcce2a658f65ac26dbaa769",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a048": {
+  "en": "Um...|What are you doing?",
+  "source_sha256": "6b3a7a41cf83c66d6eecbecd867cb7ded6d2f95753d259502ae7c193163bb446",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a065": {
+  "en": "Ugh...|H-help us...",
+  "source_sha256": "fa695e35b69089f5b554575404924a5b02ddf9720845ac2a34d0b08551fd83f2",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a084": {
+  "en": "We've been trapped here all this time...|Help us...",
+  "source_sha256": "63340902dd8850b3f6803e40ec4847ce68a652ba1bf3a248b9e6f58142ee3f61",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a0b5": {
+  "en": "You've been in here|ever since the eruption?!",
+  "source_sha256": "fcc0b1c9dafbc8a6210d7da3f4b70406332d0adef8fb509550681b2349080278",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a0e4": {
+  "en": "Yeah...|I can't...",
+  "source_sha256": "1c58fc0b345fc93c66cc2a3847da7bdc806e4596541f7a3673f34c83f41b2d79",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a0fb": {
+  "en": "Now that we're safe...|I'm blacking out...",
+  "source_sha256": "95de789c894f41d6cd9d439e75b208a884a392c60f399a593057b1d11fccdd45",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a11a": {
+  "en": "Both of you!|Stay with me!",
+  "source_sha256": "2ee33a8d99c5136b9e0b40f84cc62989fda9db224c6b6aeca0a4c61dd4a59a56",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a137": {
+  "en": "Aria!",
+  "source_sha256": "d572544440cd2e9b6ea9d9b1db430c472433c532250242214a1186e254498be4",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a142": {
+  "en": "Oh, all right.",
+  "source_sha256": "76f6cf3ed26aa3ffd6402996596d6c4add31b430a394aabd9cc6598252e119de",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a157": {
+  "en": "Oh...|Light...!",
+  "source_sha256": "5b1d78d6bf6e65fdf9ea955179b288190ccfda5bac5fc0a407f1067b7f78dd45",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a170": {
+  "en": "I can feel|my strength coming back...",
+  "source_sha256": "217852a75451a562a3e98ed1b59124c4eda922f2f40e267d1ebcb390bde3d0ca",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a191": {
+  "en": "Well?|Can you move now?",
+  "source_sha256": "b8b03dc5aac850cf76fa8db6c291552279ae44a3795db56ef4c5541dcc92dc4e",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a1b0": {
+  "en": "Oh...|You saved us...",
+  "source_sha256": "a8f43e7f5d7720f4b046a8980712eda8e9aaad686e5068d9780689a441357211",
+  "speaker_id": "3.9",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a1c9": {
+  "en": "Damn it...|I'm never setting foot in a mine again...",
+  "source_sha256": "20fde0445dd007255da5639d1d2d57532e6111cdf228155344c8711585c7c7f2",
+  "speaker_id": "3.10",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a1f8": {
+  "en": "Still...|I can't believe those two|lasted this long.",
+  "source_sha256": "d59534f582d8ebfdedf03072c1ab4841e8ed5f08fb5dac803ce742bc9eed4091",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a225": {
+  "en": "What did they do for food?",
+  "source_sha256": "6977353f4d410c29c9375f3dc72c8702d18019df3643ae35afaba969e7ed3eaf",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a246": {
+  "en": "Potato...|peels...?",
+  "source_sha256": "28a57926be55e83ce9eaa75a2822cf3610f1a8174ce9517e0499665a4608f1e8",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a263": {
+  "en": "What's this?",
+  "source_sha256": "43166c510065328f173a5205b4b6389c2db3729a156ad6632e62487e7891288e",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a270": {
+  "en": "Potato peels...?",
+  "source_sha256": "0d8aa4941a6575de9d84591776e0ae248649e543aa0d8828bb42cce30471aaeb",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a287": {
+  "en": "What's this stuff?",
+  "source_sha256": "fa5958c6fd3f8a28e40eff383cd6786223afeaeb1e81cdef6c94f812a5da8784",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00a298": {
+  "en": "Potato peels, huh...?",
+  "source_sha256": "be019affabbacc1fdaa7b4e0b728ea98d5dba49bd527ba041e51a60404a9b4d7",
+  "speaker_id": 0,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00aef6": {
+  "en": "Huh?|There's a note.",
+  "source_sha256": "d212005b6abdcd9c2daf7a61d3d7c52f1e20f592baf6bc851989e66a04186b31",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00af09": {
+  "en": "It says \"Mine!\"|It must belong to someone here.",
+  "source_sha256": "3d1be22975eaa83e1c5a4858d641c775166e024c7052b6f5e1fecf7dc12d8cef",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00af3e": {
+  "en": "We can't take this.|It belongs to somebody...",
+  "source_sha256": "9cd6946979a2e8389e2b2d803fe5c7a7dbd5dfe6e2caaf56d6f38075834db682",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00af67": {
+  "en": "Is this the chest|that miner told us about?",
+  "source_sha256": "b5311515fe2e3439f83ffdf40df12d49d5aa96adb7d56a9c8b1fb60277125a7f",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00af94": {
+  "en": "There, it's open.",
+  "source_sha256": "98c6b60fe2ff52d7f1c9ed082d547e1e6ca7a07f7d0fe9c7777e3426113f8abb",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00afa3": {
+  "en": "Oh, a note.",
+  "source_sha256": "524d4349f752a6c21e5368612bae6c9ede46fc33609243f41033ffd6742a94fd",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00afb6": {
+  "en": "\"Mine!\"...?",
+  "source_sha256": "b929048d0fdf0a213d895efbeed67013d02b8008a7f81db0a5a1aef700b20453",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00afcb": {
+  "en": "Well, even so...",
+  "source_sha256": "893bbcffc8174c3a60b7538c099275c9657c05875dc1ee4f71568e0397c13c3b",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00afe8": {
+  "en": "If we leave it here,|it'll just get buried...",
+  "source_sha256": "531859aee9741cf4341e0def35e17a5e8fcd66f92b3907b10e2e8f15f5c3f529",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b013": {
+  "en": "I wonder what's inside...",
+  "source_sha256": "ba3fb9dba285aa59b89aeaead3174960790540b06c40e73ba9ad5e15fd47c38c",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b032": {
+  "en": "Just a peek...",
+  "source_sha256": "67356f8f2733f7676eecba846e3169dae1d21ba8a74f1457fcca90524baec0f2",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b045": {
+  "en": "Oh...?|It's locked.",
+  "source_sha256": "58154e2a890f8ff2b3854ed155b3f72d4466df064e6f9cd94b3588b9ad4d2f9f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b064": {
+  "en": "I don't think I can open it.",
+  "source_sha256": "2fc315c9723119677af16484ec3fd50059f339abda7234f69e247db73835e748",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b07b": {
+  "en": "Oh well.",
+  "source_sha256": "d0f24acde2ff2784dcbc19a1d4d4b52b2f8f2a8e2890c037a4a1659ff02f5f83",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b090": {
+  "en": "A note and a lock,|but no sign of the owner...",
+  "source_sha256": "5b6cd2d9f6b1da9e78da7a6168d850936886c4383945ae0a55df6e788c8c1810",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b0b7": {
+  "en": "What a waste of a treasure chest.|It's just a big piece of junk now.",
+  "source_sha256": "5cf54839d697ccb661e108af32fe3babc3b15db0fcb07cb7c8903fdf32338131",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b0ee": {
+  "en": "This is it.|That miner's chest...",
+  "source_sha256": "815450e547fdd6e9d6af8390a71a9b22e3bf48760171567498c7a1f2211c0f92",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b111": {
+  "en": "It's open!",
+  "source_sha256": "b5cba7fa522cac617431a72f0739234d9e6a72b81570de9e80e48c73ba935ec4",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b11c": {
+  "en": "Huh...?|It says \"Mine!\"",
+  "source_sha256": "a4f235e31bc139cbd35e566fdc9b50e3b075c9554f9fef366223ca905a7d0f32",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b13d": {
+  "en": "Sure, sure.|Now, what's inside?",
+  "source_sha256": "c7e447390ccb8ef6e9c5e38906ebcdf1530784b105af8a802bf9a2e37e15c932",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b164": {
+  "en": "Huh?! The damn thing's locked.",
+  "source_sha256": "13d6383ef10da4a39e62db49491c7da61cf6e48d2a5e6c004b1fe1ae658eb02b",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b183": {
+  "en": "...Tch.",
+  "source_sha256": "96c32b0b74de8f374bdcd16678c1ec5ea537e9ebba82d0957eb127939534a3be",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b18e": {
+  "en": "Well, then.|I'll just have to pick it.",
+  "source_sha256": "15ecfaa1a0d00bad38515315bd760a4bda29b07398a14fd74b96c25bf2c2adf6",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b1b1": {
+  "en": "What a cheap lock...",
+  "source_sha256": "ede15596207f0bda0887cba9db8ec0110746a5cf076efb15984733d09173208c",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b1c4": {
+  "en": "Unless you get a decent one,|there's no point locking it at all.",
+  "source_sha256": "42862fc8a3e622bbf0561ac8365771c70220783013b0fcc48a19e274c1330304",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b1fd": {
+  "en": "So this is|that miner's chest.",
+  "source_sha256": "6ffae78beb8d72fc25212b020e430d100f57c8ab91663d59a9d494eb68b00de6",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b21a": {
+  "en": "I could pick locks like this|all day long.",
+  "source_sha256": "721e4506111ec7b633b6947d2d293e2a4401f9693c06c49b38b092c82e180166",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b247": {
+  "en": "But just this once,|I'll use the key.",
+  "source_sha256": "3a33c8dc94e884f7392b6f26702b3b18905ea82cd9b458e582f3e11ae6a4bca1",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00b26a": {
+  "en": "...Heh.",
+  "source_sha256": "918d54f770e9d9a14214c64b0f79149973adc97235766d597cdab36356a35afa",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00bc12": {
+  "en": "...?",
+  "source_sha256": "fec3a674662e49bbff24e1d339c1582845e97d2efd2c3c931e2d3deedcde5909",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00bc1f": {
+  "en": "Something's off about this wall...",
+  "source_sha256": "9edca0cfff92b30d825990b8ecc63d5f3e3a2926bf49fe431511f30b0c451109",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00bc3a": {
+  "en": "Oh, this is...",
+  "source_sha256": "8b4d37d9c0ce8bf84bf692021711cd4d0af54a5b0f85947c835ec76032a55d1c",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00bc4b": {
+  "en": "Let's see...",
+  "source_sha256": "5fc928175199e136dd8d6023bb63e8759bb149fc7e0a93f705e14eae102bd484",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00bc56": {
+  "en": "That should let us through.",
+  "source_sha256": "65ff2783304595193ffdd527e0671116543899d5bc24289bae2565bfc3d34aad",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c0d6": {
+  "en": "Who are you lot?",
+  "source_sha256": "072fec8738fc06896e4f6108f5ace5420647d8a3827302fa864f942e156a0122",
+  "speaker_id": "3.22",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c0e9": {
+  "en": "This volcano just erupted!|It's dangerous here!|Go on, get out!",
+  "source_sha256": "f9d91f60106b3bf8434af43234596089c8734bd58c13addf5215c07c32748958",
+  "speaker_id": "3.22",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c12e": {
+  "en": "It's... a little hot.",
+  "source_sha256": "2561699d17e2433dbb73acdab7aa971db66fe6036fce640d5db7a6ccde5446b8",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c149": {
+  "en": "Is it burning...?",
+  "source_sha256": "1aa77567f17f0190cc8ad49cc114eb9261a401a40f294baf57eb715c6acf6b85",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c15c": {
+  "en": "Are there still people inside?",
+  "source_sha256": "ec29d36ef76dec51424a5fabd99d5c29e3a1432f1569604046540e3e5abdf3ab",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c173": {
+  "en": "I don't know...|I think most of them got out...",
+  "source_sha256": "dee488594a6f87b09bc2d4654915455e654b8fe11df82390c80f36caee48f81a",
+  "speaker_id": "3.22",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c19e": {
+  "en": "I see...",
+  "source_sha256": "d8f8bc7adc5982deb007184aca466f027650545ac72562f724b4377c60d37de7",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c1a9": {
+  "en": "What'll happen...|to the people inside?",
+  "source_sha256": "be07573adb4259e89deee0d29c0af804715c8cd10d834108b7ed03addb8ff8e4",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c1c6": {
+  "en": "The people inside...",
+  "source_sha256": "65d5b63e6ae6beb7aa3c55f974cd27cb111431531b604a6b2520ce837a640e7e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c1d5": {
+  "en": "Let's go in there...|and save them!",
+  "source_sha256": "a53258c617c47608c80650733b11a42c45cd3a07d54ba7d810202259b2656096",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c1f4": {
+  "en": "You can't!",
+  "source_sha256": "dd6b1376e989ffc9477e35eb5a55c75faf3b6756d54e534fde066a921ac71450",
+  "speaker_id": "3.22",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c1ff": {
+  "en": "Do you know what you're saying?!|There's lava everywhere in there!",
+  "source_sha256": "4ccae5b2b1da469e5ea6da156fe55ac298cd445e7e0b3b454ffad5b2822fc23e",
+  "speaker_id": "3.22",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c238": {
+  "en": "We'll be fine.|Right?",
+  "source_sha256": "480be4d1e62399acc9b312022f1467938fd24f521e513ff864c2c3d4f7815d3e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c24d": {
+  "en": "Well...",
+  "source_sha256": "362d86018749cf346d92b2455284b5fad2ac2355d7042529fc4105dbbbc0423f",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c25c": {
+  "en": "But if it gets too dangerous,|we're coming straight back out.",
+  "source_sha256": "18dc435d3fc68750f562daf5545caffc259782ef64324c4501b634a57db47d83",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c287": {
+  "en": "Sheesh.|You're a bunch of bleeding hearts...",
+  "source_sha256": "b205e8779107d81f9324de367626c0153eda7b43a23e05cace677af0bea6ef72",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c2a6": {
+  "en": "All right!",
+  "source_sha256": "02aa241b63eeb51501d11a4205d4712a554efeecc28bbf97d5cba70fc7982c76",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c2b1": {
+  "en": "Let's go,|Sheel.",
+  "source_sha256": "26df848ac02822f6a28aca69a2ad292816011f391b560ea429a1aea7e854d231",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c2d2": {
+  "en": "...Okay.",
+  "source_sha256": "d8c5c174466e887ed63c1c662f80ce5db3e9d19bf589e08c3ed4cd450a38cdbc",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c2dd": {
+  "en": "Thank you!",
+  "source_sha256": "fb38c7f6fdfc8d77af68df5ae03834cb22fbab8c177ef36a256a868e5dd80189",
+  "speaker_id": "3.24",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c2ee": {
+  "en": "Oh...|I won't forget this for a while.",
+  "source_sha256": "3a18733b29dc7168030d15b5a8e7a9672d39c39ddaccb1524b9c1a5ea9fc8f9c",
+  "speaker_id": "3.23",
+  "status": "draft"
+ },
+ "AREA3A.OVR:00c317": {
+  "en": "Uh, sure.",
+  "source_sha256": "9c385ad0e052ba1599d5bbc770c2a9b818e77d297690d60c5f7db3660cc3d4d7",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00ca6e": {
+  "en": "What's this...?",
+  "source_sha256": "279e345f51bf38a932e3c8849ffdc514f7280aad467852ae3a6f4246a1e70b1d",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00ca81": {
+  "en": "I don't know.|A box, maybe?",
+  "source_sha256": "3b4a34a3c2c91c5a89f5d09778f6b5426847a9cadd701c069975faade82be754",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00ca9e": {
+  "en": "A box...?",
+  "source_sha256": "4364f9a05a56303a6e2252b216863ed6b80c55af6eafd2cb2765e0460331e273",
+  "speaker_id": 8,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00caab": {
+  "en": "It's called an elevator.",
+  "source_sha256": "c1d3b1fcc64249f704e91cdc37f56aa39009dcd15ffc209be8e886a2fe3886ab",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cacc": {
+  "en": "It's a weird contraption. You get in a box|and it takes you up and down.",
+  "source_sha256": "ccc4bbcaa2f28f503d4e45bd4f9e0b8b15715e9ab7d740084730b4c5d7d9cb61",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cb07": {
+  "en": "By the looks of it,|this lever makes it move.",
+  "source_sha256": "4ffc81b6480f55601043da9cbe5120b75f5122fa5f8fc774d1f3888fbb84d57a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cb36": {
+  "en": "Wow...",
+  "source_sha256": "57c5c747f7a622d7019fa118599596915aef7dbd664701c2eb480417bca4f020",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cb43": {
+  "en": "You know a lot, Rufrain.",
+  "source_sha256": "b5361f4ff6728e86ac06e50ab4d0649c3104dae4903bf6da928634baedac6d72",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cb62": {
+  "en": "Yeah, I saw one like it once|on some rich guy's|big airship...",
+  "source_sha256": "5b37fa660ad3b3370ba8395282ec438778fbb71afcd53ad5bee0539031b2194a",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cba9": {
+  "en": "Some rich guy's airship?|Why were you on board?",
+  "source_sha256": "597818c11f86af87a88d2f0442dbc3f9df1a9f137adbc1dfbd4c62259b5d9794",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cbda": {
+  "en": "Oh!|Don't tell me it was back when you were a sky pirate...",
+  "source_sha256": "0ac978bfa82bfecdb196a958f058871a23bea72dc44a167aa334290ebae4995d",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cbff": {
+  "en": "Heh...|Ancient history.",
+  "source_sha256": "c698235929826c7a4cfe945cb4e67477da564bdb9ce3da9a9236338c1d97843c",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00ceee": {
+  "en": "Wow, what a big statue!",
+  "source_sha256": "11c4fbaeb58c499eac2f1a34a27f5cb33f24a444abf9995eba43320c8175032d",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cf05": {
+  "en": "Hmm.",
+  "source_sha256": "61235c2cdccd94da709b021b1b1ad2b58569511e0fbd49ba8a581e8c10e491a6",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cf0e": {
+  "en": "What's something like this|doing in a mine?",
+  "source_sha256": "8dc2a075b6790c7219aa8b4508b5389cdf552bf28298accf455a25ebed6d4c83",
+  "speaker_id": 2,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cf37": {
+  "en": "Did they dig this thing|out of the ground?",
+  "source_sha256": "d0e0f17b0f9ad80e4ba79b620f2a1c363682b4fd132735a991a78799759b568f",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cf64": {
+  "en": "It's well made, but...",
+  "source_sha256": "5ae68ac2694e941f12e6d64cb60c5c59703d835940916b0b28f7f92cf5b720e9",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cf7f": {
+  "en": "It's too big.|There's no way|we can take it home.",
+  "source_sha256": "71692ec60969acd0b67a1740242bc0552f52e4ce3ad714b673b0f92fe6b45fa6",
+  "speaker_id": 4,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cfae": {
+  "en": "What's this...|A button?",
+  "source_sha256": "052f5e0dbbdbc5a3c5774feaed6015a4925e202c2039021c97d8d3a6dfd64c3c",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00cfcd": {
+  "en": "Huh? Did it disappear?",
+  "source_sha256": "b19646c383e2cb196aaadf6d320f97c95527be8ab4c2c6187222338806e35f5e",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00d084": {
+  "en": "The statue's gone!|I wonder why.",
+  "source_sha256": "a5ba48c3409c23533deb07a6a27b954d88a4c596085b71b15e1404b4bb140c8b",
+  "speaker_id": 1,
+  "status": "draft"
+ },
+ "AREA3A.OVR:00d0a7": {
+  "en": "Honestly, Til!|Think before you act for once!",
+  "source_sha256": "a9dccb716be2433c0de935fb7fa1caf4a9f9c0bdd8f3c982ece3e006512ba2df",
+  "speaker_id": 2,
+  "status": "draft"
+ }
+}

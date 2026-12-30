@@ -1,0 +1,4 @@
+LICENSE-TOOLS.md -text
+LICENSE-TEXT.txt -text
+*.py text eol=lf
+*.ttf binary

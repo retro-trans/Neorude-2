@@ -1,0 +1,57 @@
+{
+ "chaos.00": {
+  "en": "%\"I will cease to exist.\"",
+  "source_sha256": "ba820c731f9ad03319b1aba50179fcdc3b086b0968e57236ab75000ccc5cee80",
+  "status": "draft"
+ },
+ "chaos.01": {
+  "en": "The battle ends.|My world tilts.|The Black Warrior smiles in mockery|as he seals away all that I am.|My strength and awareness fade.",
+  "source_sha256": "394795b7cab6d4e7eae2b644a8e68d342b0d8c58ca7591a0344a142376c584f1",
+  "status": "draft"
+ },
+ "chaos.02": {
+  "en": "\"I will cease to exist.\"",
+  "source_sha256": "460d7db142d85bb7ca184186d655f84f6bf5c03421a0f00f686f26b29d3bfa43",
+  "status": "draft"
+ },
+ "chaos.03": {
+  "en": "\"But I... I cannot|allow my existence to end.\"",
+  "source_sha256": "bfa407d88a5f27ef723817f29270001a04db148eeeed11df0085ce664905c7e6",
+  "status": "draft"
+ },
+ "chaos.04": {
+  "en": "\"I need a new body|to take in my being.\"",
+  "source_sha256": "d1d6caaf324e3a3e0567faaa9e7f9b0d78e799a831b99f8280d4792ad12a7bfd",
+  "status": "draft"
+ },
+ "chaos.05": {
+  "en": "\"My new body.\"",
+  "source_sha256": "ad302ebcdd125de6532df61a94a6322581a9c115347f6611a848dddc98d3ded5",
+  "status": "draft"
+ },
+ "chaos.06": {
+  "en": "\"A body.\"",
+  "source_sha256": "cea0cc929d859a38f7e8cbe15dd3dc6953519e5865f9007ee28a2404e43c293e",
+  "status": "draft"
+ },
+ "chaos.07": {
+  "en": "And fading Chaos found a new body.",
+  "source_sha256": "c88dbe7c634d7e78c6a83805d356214b3df5b831162d35328070267860d8d3b6",
+  "status": "draft"
+ },
+ "chaos.08": {
+  "en": "A sealer offered in sacrifice.",
+  "source_sha256": "a84899da0faf37585e520388ec6b67fa2c33985be7aab879f8b270eebed2b2e3",
+  "status": "draft"
+ },
+ "chaos.09": {
+  "en": "A girl named Sheel.",
+  "source_sha256": "d5600380f981255beeff5e21e0c11c0a3bb6621b0d267aeef4a5a273001123cf",
+  "status": "draft"
+ },
+ "chaos.10": {
+  "en": "",
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "draft"
+ }
+}
