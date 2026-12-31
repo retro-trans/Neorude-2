@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+First public English patch for the Japanese PlayStation disc SLPS-01112. Includes the translated events, alternate records, menus, books, opening and ending captions, and Fusion Pixel lettering from 0.3.5. The game image is unchanged. Added Retro Trans Automatic support, a full xdelta patch and verification records.
+
 ## Repository setup
 
 Added build and review instructions, licensing and the project preview. The builder creates its output directory and finds xdelta3 on PATH or in work/source. The game content remains at 0.3.5.

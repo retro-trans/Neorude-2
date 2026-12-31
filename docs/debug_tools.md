@@ -1,4 +1,4 @@
-# Neorude 2 • English test build 0.3.5
+# Neorude 2 • English test build 0.8.0
 
 Japanese PlayStation SLPS-01112, single MODE2/2352 track. Revision identified by the source SHA-256 in build.json. No independent pressing number established. Run from project root with Python 3.11 and xdelta3 on PATH. Do not use Python optimization, which disables assertions.
 

@@ -1,6 +1,6 @@
-# English test build 0.3.5
+# English release 0.8.0
 
-Neorude 2, Japan, PlayStation SLPS-01112. Use the single original MODE2/2352 track identified below. The patch and test image are local. No release has been created.
+Neorude 2, Japan, PlayStation SLPS-01112. Use the single original MODE2/2352 track identified below. The patched BIN matches local build 0.3.5 byte for byte. Only the delta and verification files ship.
 
 ## What was inserted
 
@@ -41,11 +41,6 @@ No full beginning-to-end playthrough or original hardware run has been completed
 
 ## Reconstructing the image
 
-    xdelta3 -d -s "Neorude 2 (Japan).bin" work/output/Neorude2-0.3.5.xdelta Neorude2-0.3.5.bin
+    xdelta3 -d -s "Neorude 2 (Japan).bin" work/output/Neorude2-0.8.0.xdelta Neorude2-0.8.0.bin
 
-Use the generated CUE beside the matching BIN. The original SHA-256 is 9d6582d7186a2eb4c4032c3fd298d2a52e8877d96a94559cbb9fba78134c30cf. The output SHA-256 is ec266730b0e5338487613fd0fe1b14d68a01450030f2464f20c203156244deeb. The patch SHA-256 is e437a9de2c8bcc8341902e6c75801460d2752012a9ee560c8c384723cf99c0cd.
-
-
-
-
-
+Use the generated CUE beside the matching BIN. The original SHA-256 is 9d6582d7186a2eb4c4032c3fd298d2a52e8877d96a94559cbb9fba78134c30cf. The output SHA-256 is ec266730b0e5338487613fd0fe1b14d68a01450030f2464f20c203156244deeb. See [release checksums](https://github.com/retro-trans/Neorude-2/releases/download/v0.8.0/SHA256SUMS.txt) for the published patch.

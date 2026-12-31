@@ -8,25 +8,27 @@ We need readers to check character voices and testers to play the later battles,
 
 ## Play it
 
-**No patch has been published yet.** Local test build 0.3.5 translates dialogue, choices, inventory, books, menus and save screens. It adds English subtitles to the opening and ending. You can build it from your own disc using the instructions below.
+[Download v0.8.0](https://github.com/retro-trans/Neorude-2/releases/tag/v0.8.0), the first public English patch. It translates dialogue, choices, inventory, books, menus and save screens. It adds English subtitles to the opening and ending. You can build it from your own disc using the instructions below.
 
 ### Apply
 
-| Original disc | Patch generated locally |
-| --- | --- |
-| Neorude 2 (Japan), SLPS-01112, single MODE2/2352 track | `work/output/Neorude2-0.3.5.xdelta` |
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the Automatic catalog, select your clean BIN, choose **Latest** and patch to a new file.
 
-To apply a locally built patch separately, create an empty folder containing the original BIN, the patch and the generated `Neorude2-0.3.5.cue`. Run this command there and open the generated CUE in your emulator.
+| Original disc | Full patch |
+| --- | --- |
+| Neorude 2 (Japan), SLPS-01112, single MODE2/2352 track | [Neorude2-0.8.0.xdelta](https://github.com/retro-trans/Neorude-2/releases/download/v0.8.0/Neorude2-0.8.0.xdelta) |
+
+For manual installation, place the patch beside your original BIN and run this command. With either method, copy your original CUE beside the new BIN under a new name and change its FILE entry to match the new BIN filename. Open that CUE to play. Keep the original pair intact.
 
 ```powershell
-xdelta3 -d -s "Neorude 2 (Japan).bin" Neorude2-0.3.5.xdelta Neorude2-0.3.5.bin
+xdelta3 -d -s "Neorude 2 (Japan).bin" Neorude2-0.8.0.xdelta Neorude2-0.8.0.bin
 ```
 
 | File | SHA-256 |
 | --- | --- |
 | Original BIN | `9d6582d7186a2eb4c4032c3fd298d2a52e8877d96a94559cbb9fba78134c30cf` |
 | Patched BIN | `ec266730b0e5338487613fd0fe1b14d68a01450030f2464f20c203156244deeb` |
-| Local 0.3.5 patch | `e437a9de2c8bcc8341902e6c75801460d2752012a9ee560c8c384723cf99c0cd` |
+| Release patch | [SHA256SUMS.txt](https://github.com/retro-trans/Neorude-2/releases/download/v0.8.0/SHA256SUMS.txt) |
 
 Back up your memory card and boot the new disc before choosing Continue. A 0.3.1 save loaded in 0.3.2. Compatibility with all earlier saves is unverified. Avoid carrying emulator save states across builds.
 
@@ -98,7 +100,7 @@ Supply your own copy of the game. Noncommercial forks and further translations a
 
 ## Status
 
-Build 0.3.5 includes 4,025 selected area events and choices, 464 alternate records, 59 timed commands, 97 items, 107 pages, 78 text textures and 22 video cues. Whether the game displays all alternate records remains unknown.
+Build 0.8.0 includes 4,025 selected area events and choices, 464 alternate records, 59 timed commands, 97 items, 107 pages, 78 text textures and 22 video cues. Whether the game displays all alternate records remains unknown.
 
 The area scripts went through accuracy, editorial and proofreading passes with AI assistance. Human proofreading coverage has not been measured. Other text received technical checks and spot review.
 

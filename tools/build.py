@@ -1,6 +1,6 @@
 from extract import *
 import subprocess,shutil
-out=Path('work/output/Neorude2-0.3.5')
+out=Path('work/output/Neorude2-0.8.0')
 key='/OVR/DEMO.OVR'
 def crc_table():
     for b in range(256):
@@ -187,7 +187,7 @@ def build(write):
     with subprocess.Popen([x,'-d','-c','-s',src,patch],stdout=subprocess.PIPE) as p:
         assert hashlib.file_digest(p.stdout,'sha256').hexdigest()==digest
         assert p.wait()==0
-    dump('docs/build.json',dict(version='0.3.5',source=SHA,output=digest,changes=log,alternates=altlog,dialogue=events,inventory=inventory,books=booklog,field=extra,shared=sharedlog,ui=textures,movies=movies,system=system,scenes=nrs.checked,scene_samples=nrs.samples))
+    dump('docs/build.json',dict(version='0.8.0',source=SHA,output=digest,changes=log,alternates=altlog,dialogue=events,inventory=inventory,books=booklog,field=extra,shared=sharedlog,ui=textures,movies=movies,system=system,scenes=nrs.checked,scene_samples=nrs.samples))
     print(digest)
 if __name__=='__main__':build('--write' in sys.argv)
 
